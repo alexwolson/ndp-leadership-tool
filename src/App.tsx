@@ -3,6 +3,7 @@ import { useAppState } from './context/AppState'
 import Landing from './components/Landing'
 import CompassQuestion from './components/CompassQuestion'
 import PairwiseCard from './components/PairwiseCard'
+import FinalRanking from './components/FinalRanking'
 
 export default function App() {
   const { screen } = useAppState()
@@ -10,5 +11,6 @@ export default function App() {
   if (screen === 'landing') return <Landing />
   if (screen === 'compass') return <CompassQuestion />
   if (screen === 'pairwise') return <PairwiseCard />
-  return <div className="p-8 text-gray-500">Screen: {screen}</div>
+  if (screen === 'ranking') return <FinalRanking />
+  return null
 }
