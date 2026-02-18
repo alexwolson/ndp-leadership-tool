@@ -19,45 +19,51 @@ async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true })
 
   const browser = await chromium.launch()
-  const context = await browser.newContext()
+  try {
+    const context = await browser.newContext()
 
-  for (const candidate of CANDIDATES) {
-    console.log(`\nScraping ${candidate.name} (${candidate.url})...`)
-    const page = await context.newPage()
+    for (const candidate of CANDIDATES) {
+      console.log(`\nScraping ${candidate.name} (${candidate.url})...`)
+      const page = await context.newPage()
+      try {
+        await page.goto(candidate.url, { waitUntil: 'networkidle' })
 
-    await page.goto(candidate.url, { waitUntil: 'networkidle' })
+        // Save visible text
+        const text = await page.evaluate(() => document.body.innerText)
+        const txtPath = join(OUTPUT_DIR, `${candidate.id}.txt`)
+        writeFileSync(txtPath, text, 'utf-8')
+        console.log(`  Saved text (${text.length} chars) → ${txtPath}`)
 
-    // Save visible text
-    const text = await page.evaluate(() => document.body.innerText)
-    const txtPath = join(OUTPUT_DIR, `${candidate.id}.txt`)
-    writeFileSync(txtPath, text, 'utf-8')
-    console.log(`  Saved text (${text.length} chars) → ${txtPath}`)
+        // Find and download PDFs
+        const hrefs: string[] = await page.evaluate(() =>
+          Array.from(document.querySelectorAll('a[href]'))
+            .map(a => (a as HTMLAnchorElement).href)
+        )
+        const pdfLinks = extractPdfLinks(hrefs)
+        console.log(`  Found ${pdfLinks.length} PDF link(s)`)
 
-    // Find and download PDFs
-    const hrefs: string[] = await page.evaluate(() =>
-      Array.from(document.querySelectorAll('a[href]'))
-        .map(a => (a as HTMLAnchorElement).href)
-    )
-    const pdfLinks = extractPdfLinks(hrefs)
-    console.log(`  Found ${pdfLinks.length} PDF link(s)`)
-
-    for (const pdfUrl of pdfLinks) {
-      const filename = getPdfFilename(candidate.id, pdfUrl)
-      const pdfPath = join(OUTPUT_DIR, filename)
-      const response = await fetch(pdfUrl)
-      if (!response.ok) {
-        console.warn(`  Skipping ${pdfUrl} — HTTP ${response.status}`)
-        continue
+        for (const pdfUrl of pdfLinks) {
+          const filename = getPdfFilename(candidate.id, pdfUrl)
+          const pdfPath = join(OUTPUT_DIR, filename)
+          const response = await fetch(pdfUrl)
+          if (!response.ok) {
+            console.warn(`  Skipping ${pdfUrl} — HTTP ${response.status}`)
+            continue
+          }
+          const buffer = Buffer.from(await response.arrayBuffer())
+          writeFileSync(pdfPath, buffer)
+          console.log(`  Saved PDF → ${pdfPath}`)
+        }
+      } catch (err) {
+        console.error(`  Failed to scrape ${candidate.name}: ${err}`)
+      } finally {
+        await page.close()
       }
-      const buffer = Buffer.from(await response.arrayBuffer())
-      writeFileSync(pdfPath, buffer)
-      console.log(`  Saved PDF → ${pdfPath}`)
     }
-
-    await page.close()
+  } finally {
+    await browser.close()
   }
 
-  await browser.close()
   console.log('\nDone.')
 }
 
