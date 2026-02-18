@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:ui": "vitest --ui",
-    "extract-positions": "tsx scripts/extract-positions.ts"
+    "extract-positions": "tsx scripts/extract-positions.ts",
+    "compute-info-gain": "tsx scripts/compute-info-gain.ts"
   },
   "dependencies": {
     "react": "^19.2.0",
