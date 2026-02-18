@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    { "id": "davies", "name": "Don Davies", "website": "https://dondavies.ndp.ca" },
+    { "id": "green", "name": "Matthew Green", "website": "https://matthewgreen.ndp.ca" },
+    { "id": "ashton", "name": "Niki Ashton", "website": "https://nikiashton.ndp.ca" }
+  ],
+  "questions": [
+    "The federal government should implement universal pharmacare immediately.",
+    "Canada should increase its NATO military spending commitments.",
+    "Canada should maintain a consumer carbon tax as a climate policy tool.",
+    "The federal government should directly build and own public housing.",
+    "Canada should implement an annual wealth tax on net assets over $10 million.",
+    "Canada should pursue Indigenous resource co-governance agreements.",
+    "Canada should ban new fossil fuel infrastructure projects.",
+    "Canada should adopt a shorter standard work week (e.g. 4 days).",
+    "Canada should expand public dental care to all Canadians.",
+    "The NDP should support a coalition government with the Liberal Party."
+  ]
+}
