@@ -83,7 +83,7 @@ describe('computeAlignmentScores', () => {
 
   it('treats unknown position as no contribution (neither penalises nor rewards)', () => {
     const issues: Issue[] = [
-      { id: 'q1', question: 'Q1', informationGain: 1, positions: { a: 'unknown' as Position, b: 'agree' } },
+      { id: 'q1', question: 'Q1', informationGain: 1, positions: { a: 'unknown', b: 'agree' } },
     ]
     const answers: Record<string, CompassAnswer> = {
       q1: { position: 'agree', importance: 'normal' },
