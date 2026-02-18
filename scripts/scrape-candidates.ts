@@ -11,7 +11,7 @@ const CANDIDATES: Array<{ id: string; name: string; url: string; gotoOptions?: P
   { id: 'ashton',    name: 'Rob Ashton',        url: 'https://robashton.ca' },
   { id: 'johnston',  name: 'Tanille Johnston',   url: 'https://tanille.ca' },
   { id: 'lewis',     name: 'Avi Lewis',          url: 'https://lewisforleader.ca' },
-  { id: 'mcpherson', name: 'Heather McPherson',  url: 'https://heathermcpherson.ca' },
+  { id: 'mcpherson', name: 'Heather McPherson',  url: 'https://www.heathermcpherson.ca' },
   { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca', gotoOptions: { waitUntil: 'domcontentloaded' as const, timeout: 60000 } },
 ]
 
@@ -75,7 +75,7 @@ async function main() {
         await downloadPdfs(candidate.id, extractPdfLinks(homeLinks))
 
         // Pass 2: internal sub-pages
-        const internalLinks = extractInternalLinks(candidate.url, homeLinks)
+        const internalLinks = extractInternalLinks(page.url(), homeLinks)
         console.log(`  Found ${internalLinks.length} internal link(s)`)
 
         for (const subUrl of internalLinks) {
