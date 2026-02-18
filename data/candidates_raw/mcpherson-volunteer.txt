@@ -1,0 +1,23 @@
+FR
+Sign up to Volunteer
+Will you volunteer?
+
+First Name
+Last Name
+Email *
+required
+Cell Phone
+Address *
+required
+Unit
+City *
+required
+Province *
+required
+Postal Code *
+required
+SAVE VOLUNTEER INFO
+
+Authorized by the official agent for Heather McPherson.
+
+Heather McPherson’s views and positions shared during this campaign and on this site are her own and don’t necessarily represent those of the Party or the NDP Caucus.
