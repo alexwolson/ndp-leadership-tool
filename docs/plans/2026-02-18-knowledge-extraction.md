@@ -4,9 +4,9 @@
 
 **Goal:** Build an AI-assisted pipeline that extracts policy positions from scraped candidate source material, produces human-reviewable intermediate JSON artifacts, and generates the final `src/data/issues.ts` file consumed by the vote compass app.
 
-**Architecture:** Four phases separated by two human review gates. Phases 1 and 3 dispatch parallel API calls (one per file and one per candidate respectively). Phase 2 is a single synthesis call. Phase 4 is a pure-computation script. PDFs are passed directly to the Claude API as base64 document blocks — no PDF parsing library needed. All scripts use `@anthropic-ai/sdk` and `tsx`.
+**Architecture:** Four phases separated by two human review gates. Phases 1–3 are executed by Claude Code using the Task tool to dispatch sub-agents — no SDK scripts. Sub-agents use the Read and Write tools natively (including PDF reading). Phase 4 is a pure-computation npm script. Prompt templates for each phase are stored as markdown files so future sessions know exactly what to dispatch.
 
-**Tech Stack:** TypeScript, tsx (already installed), `@anthropic-ai/sdk` (already installed), Node.js built-in `fs`
+**Tech Stack:** TypeScript, tsx (already installed), Node.js built-in `fs` (Phase 4 only). Phases 1–3 require no additional dependencies — they run as Claude Code sub-agents.
 
 ---
 
@@ -180,444 +180,287 @@ git commit -m "chore: create output directories for knowledge extraction pipelin
 
 ---
 
-## Task 4: Phase 1 script — extract-topics.ts
+## Task 4: Phase 1 prompt template — extract-topics
 
-Reads each file in `data/candidates_raw/`, calls Claude to extract raw policy stances with verbatim evidence, writes one JSON per file to `data/raw-topics/`.
+Documents the prompt Claude Code dispatches to each sub-agent when running Phase 1. One agent per file in `data/candidates_raw/`. The agent reads the file and writes its JSON output to `data/raw-topics/`.
 
 **Files:**
-- Create: `scripts/extract-topics.ts`
-- Modify: `package.json`
+- Create: `scripts/prompts/phase1-extract-topics.md`
 
-### Step 1: Create the script
+### Step 1: Create the prompt template
 
-Create `scripts/extract-topics.ts`:
+Create `scripts/prompts/phase1-extract-topics.md`:
 
-```ts
-import Anthropic from '@anthropic-ai/sdk'
-import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'fs'
-import { join, extname, basename, dirname } from 'path'
-import { fileURLToPath } from 'url'
+````markdown
+# Phase 1: Per-File Topic Extraction
 
-const __dirname = dirname(fileURLToPath(import.meta.url))
-const client = new Anthropic()
+**When dispatching this agent, substitute:**
+- `{FILENAME}` — e.g. `lewis.txt` or `lewis-platform.pdf`
+- `{CANDIDATE_ID}` — e.g. `lewis`
 
-const RAW_DIR = join(__dirname, '../data/candidates_raw')
-const OUTPUT_DIR = join(__dirname, '../data/raw-topics')
+---
 
-const CANDIDATES = ['ashton', 'johnston', 'lewis', 'mcpherson', 'mcquail']
+## Agent Task
 
-function getCandidateId(filename: string): string {
-  for (const id of CANDIDATES) {
-    if (filename.startsWith(id)) return id
-  }
-  throw new Error(`Cannot determine candidate ID from filename: ${filename}`)
-}
+You are extracting policy positions from a political candidate's source material.
 
-const SYSTEM_PROMPT = `You are extracting policy positions from a political candidate's source material.
+Read the file `data/candidates_raw/{FILENAME}`.
 
 For every specific, concrete policy position you find, extract an entry with:
-- label: a short descriptive label (e.g. "Halt new fossil fuel infrastructure")
-- stance: "supports", "opposes", or "unclear"
-- evidence: an array of one or more exact verbatim quotes from the source
-- explicitness: "explicit" if the candidate states the position directly, "implied" if you are inferring it
+- `label`: a short descriptive label (e.g. "Halt new fossil fuel infrastructure")
+- `stance`: `"supports"`, `"opposes"`, or `"unclear"`
+- `evidence`: an array of one or more **exact verbatim quotes** from the file
+- `explicitness`: `"explicit"` if the candidate states the position directly, `"implied"` if you are inferring it
 
-Rules:
+**Rules:**
 - Only include positions where you can provide an exact verbatim quote. If you cannot find a quote, do not include the topic.
 - Do not infer positions from general ideology or party affiliation — only from what is written.
 - Err on the side of including more topics. Recall matters more than precision at this stage.
 - Do not formulate questions. Do not classify as agree/disagree/neutral. Just extract raw stances.
 
-Respond with ONLY valid JSON. No markdown fences, no commentary.`
-
-async function extractFromTxt(candidateId: string, filename: string, filePath: string): Promise<object> {
-  const content = readFileSync(filePath, 'utf-8')
-
-  const message = await client.messages.create({
-    model: 'claude-opus-4-6',
-    max_tokens: 4096,
-    system: SYSTEM_PROMPT,
-    messages: [
-      {
-        role: 'user',
-        content: `Candidate ID: ${candidateId}\nSource file: ${filename}\n\nSource content:\n---\n${content}\n---\n\nRespond with JSON matching this schema:\n{"sourceFile":"${filename}","candidateId":"${candidateId}","topics":[{"label":"...","stance":"supports"|"opposes"|"unclear","evidence":["exact quote"],"explicitness":"explicit"|"implied"}]}`,
-      },
-    ],
-  })
-
-  const text = message.content[0].type === 'text' ? message.content[0].text : ''
-  return JSON.parse(text.trim())
-}
-
-async function extractFromPdf(candidateId: string, filename: string, filePath: string): Promise<object> {
-  const pdfData = readFileSync(filePath)
-  const base64 = pdfData.toString('base64')
-
-  const message = await client.messages.create({
-    model: 'claude-opus-4-6',
-    max_tokens: 4096,
-    system: SYSTEM_PROMPT,
-    messages: [
-      {
-        role: 'user',
-        content: [
-          {
-            type: 'document',
-            source: {
-              type: 'base64',
-              media_type: 'application/pdf',
-              data: base64,
-            },
-          } as any,
-          {
-            type: 'text',
-            text: `Candidate ID: ${candidateId}\nSource file: ${filename}\n\nExtract policy positions from the PDF above.\n\nRespond with JSON matching this schema:\n{"sourceFile":"${filename}","candidateId":"${candidateId}","topics":[{"label":"...","stance":"supports"|"opposes"|"unclear","evidence":["exact quote"],"explicitness":"explicit"|"implied"}]}`,
-          },
-        ],
-      },
-    ],
-  })
-
-  const text = message.content[0].type === 'text' ? message.content[0].text : ''
-  return JSON.parse(text.trim())
-}
-
-async function main() {
-  mkdirSync(OUTPUT_DIR, { recursive: true })
-
-  const files = readdirSync(RAW_DIR).filter(f => f.endsWith('.txt') || f.endsWith('.pdf'))
-
-  if (files.length === 0) {
-    console.error('No .txt or .pdf files found in data/candidates_raw/')
-    process.exit(1)
-  }
-
-  console.log(`Found ${files.length} file(s) to process.\n`)
-
-  for (const filename of files) {
-    const filePath = join(RAW_DIR, filename)
-    const candidateId = getCandidateId(filename)
-    const outputPath = join(OUTPUT_DIR, `${filename}.json`)
-
-    console.log(`Processing ${filename} (${candidateId})...`)
-
-    const isPdf = extname(filename).toLowerCase() === '.pdf'
-    const result = isPdf
-      ? await extractFromPdf(candidateId, filename, filePath)
-      : await extractFromTxt(candidateId, filename, filePath)
-
-    writeFileSync(outputPath, JSON.stringify(result, null, 2))
-    console.log(`  → ${outputPath}`)
-  }
-
-  console.log('\nPhase 1 complete. Review data/raw-topics/ then run: npm run synthesize-topics')
-}
-
-main().catch(err => {
-  console.error(err)
-  process.exit(1)
-})
-```
-
-### Step 2: Add the npm script
-
-In `package.json`, add to the `"scripts"` block:
+Write the result as JSON to `data/raw-topics/{FILENAME}.json` using this exact schema:
 
 ```json
-"extract-topics": "tsx scripts/extract-topics.ts"
+{
+  "sourceFile": "{FILENAME}",
+  "candidateId": "{CANDIDATE_ID}",
+  "topics": [
+    {
+      "label": "...",
+      "stance": "supports",
+      "evidence": ["exact verbatim quote"],
+      "explicitness": "explicit"
+    }
+  ]
+}
 ```
+````
 
-### Step 3: Verify the script compiles
+### Step 2: Commit
 
 ```bash
-npx tsc --noEmit
-```
-
-Expected: No TypeScript errors.
-
-### Step 4: Commit
-
-```bash
-git add scripts/extract-topics.ts package.json
-git commit -m "feat: add Phase 1 per-file topic extraction script"
+git add scripts/prompts/phase1-extract-topics.md
+git commit -m "feat: add Phase 1 topic extraction prompt template"
 ```
 
 ---
 
-## Task 5: Phase 2 script — synthesize-topics.ts
+## Task 5: Phase 2 prompt template — synthesize-topics
 
-Reads all `data/raw-topics/*.json` files and calls Claude once to deduplicate, group, and formulate balanced vote-compass questions. Output is the human-editable `scripts/candidate-questions.json`.
+Documents the prompt Claude Code dispatches to a single agent when running Phase 2. The agent reads all files in `data/raw-topics/` and writes the merged question list to `scripts/candidate-questions.json`.
 
 **Files:**
-- Create: `scripts/synthesize-topics.ts`
-- Modify: `package.json`
+- Create: `scripts/prompts/phase2-synthesize-topics.md`
 
-### Step 1: Create the script
+### Step 1: Create the prompt template
 
-Create `scripts/synthesize-topics.ts`:
+Create `scripts/prompts/phase2-synthesize-topics.md`:
 
-```ts
-import Anthropic from '@anthropic-ai/sdk'
-import { readFileSync, writeFileSync, readdirSync } from 'fs'
-import { join, dirname } from 'path'
-import { fileURLToPath } from 'url'
+````markdown
+# Phase 2: Topic Synthesis
 
-const __dirname = dirname(fileURLToPath(import.meta.url))
-const client = new Anthropic()
+**No substitutions required — dispatch this prompt as-is.**
 
-const RAW_TOPICS_DIR = join(__dirname, '../data/raw-topics')
-const OUTPUT_PATH = join(__dirname, 'candidate-questions.json')
+---
 
-async function main() {
-  const files = readdirSync(RAW_TOPICS_DIR).filter(f => f.endsWith('.json'))
+## Agent Task
 
-  if (files.length === 0) {
-    console.error('No files found in data/raw-topics/. Run extract-topics first.')
-    process.exit(1)
-  }
+You are synthesising raw policy topics from multiple candidates into a balanced list of vote-compass questions.
 
-  const allTopics = files.map(f =>
-    JSON.parse(readFileSync(join(RAW_TOPICS_DIR, f), 'utf-8'))
-  )
+Read all files in `data/raw-topics/`. Each file contains topics extracted from one candidate's source material.
 
-  console.log(`Synthesising ${files.length} topic file(s) into questions...\n`)
-
-  const message = await client.messages.create({
-    model: 'claude-opus-4-6',
-    max_tokens: 4096,
-    system: `You are synthesising raw policy topics from multiple candidates into a balanced list of vote-compass questions.
-
-Your job:
+**Your job:**
 1. Group similar topics across candidates (e.g. "fossil fuel moratorium" and "ban new pipelines" are the same topic)
 2. For each group, formulate ONE neutral declarative question — present tense, framed as a policy statement (e.g. "Canada should immediately halt approval of new fossil fuel infrastructure projects.")
-3. Assign a kebab-case id to each question (e.g. "fossil-fuel-ban")
-4. Write a brief rationale explaining why the question was included
-5. List which source files mentioned the topic in "sourcedFrom"
+3. Assign a kebab-case `id` to each question (e.g. `"fossil-fuel-ban"`)
+4. Write a brief `rationale` explaining why the question was included
+5. List which source files mentioned the topic in `sourcedFrom`
 
-Target 15–25 questions. Prioritise topics where at least two candidates have taken explicit positions. Deprioritise topics mentioned by only one candidate unless the topic is unusually significant.
+**Target 15–25 questions.** Prioritise topics where at least two candidates have taken explicit positions. Deprioritise topics mentioned by only one candidate unless the topic is unusually significant.
 
 Do NOT assign positions to any candidate. Do NOT reference specific candidate stances in the question text — questions must be neutrally framed.
 
-Respond with ONLY valid JSON. No markdown fences, no commentary.`,
-    messages: [
-      {
-        role: 'user',
-        content: `Synthesise the following raw topic extractions into a question list.\n\nRespond with JSON matching this schema:\n{"questions":[{"id":"kebab-case-id","question":"Canada should ...","rationale":"...","sourcedFrom":["lewis.txt"]}]}\n\nRaw topic data:\n${JSON.stringify(allTopics, null, 2)}`,
-      },
-    ],
-  })
-
-  const text = message.content[0].type === 'text' ? message.content[0].text : ''
-  const result = JSON.parse(text.trim())
-
-  writeFileSync(OUTPUT_PATH, JSON.stringify(result, null, 2))
-  console.log(`Wrote ${result.questions.length} questions to ${OUTPUT_PATH}`)
-  console.log('\n*** HUMAN REVIEW REQUIRED ***')
-  console.log('Edit scripts/candidate-questions.json:')
-  console.log('  - Remove low-quality or duplicate questions')
-  console.log('  - Rephrase any question that is not neutrally framed')
-  console.log('  - Add any important topics the agent missed')
-  console.log('\nWhen done, run: npm run classify-positions')
-}
-
-main().catch(err => {
-  console.error(err)
-  process.exit(1)
-})
-```
-
-### Step 2: Add the npm script
-
-In `package.json`, add to the `"scripts"` block:
+Write the result to `scripts/candidate-questions.json` using this exact schema:
 
 ```json
-"synthesize-topics": "tsx scripts/synthesize-topics.ts"
+{
+  "questions": [
+    {
+      "id": "kebab-case-id",
+      "question": "Canada should ...",
+      "rationale": "...",
+      "sourcedFrom": ["lewis.txt", "mcpherson.txt"]
+    }
+  ]
+}
 ```
 
-### Step 3: Verify the script compiles
+After writing the file, print a summary: how many questions were generated, and the first 5 question texts.
+````
+
+### Step 2: Commit
 
 ```bash
-npx tsc --noEmit
-```
-
-Expected: No TypeScript errors.
-
-### Step 4: Commit
-
-```bash
-git add scripts/synthesize-topics.ts package.json
-git commit -m "feat: add Phase 2 topic synthesis script"
+git add scripts/prompts/phase2-synthesize-topics.md
+git commit -m "feat: add Phase 2 topic synthesis prompt template"
 ```
 
 ---
 
-## Task 6: Phase 3 script — classify-positions.ts
+## Task 6: Phase 3 prompt template — classify-positions
 
-Reads the approved `scripts/candidate-questions.json` and all source files for each of the five candidates. Makes one API call per candidate to classify their position on each question. Writes five files to `scripts/candidate-positions/`.
+Documents the prompt Claude Code dispatches per candidate when running Phase 3. One agent per candidate. The agent reads all of the candidate's source files plus the approved question list, then writes its position classifications to `scripts/candidate-positions/<id>.json`.
 
 **Files:**
-- Create: `scripts/classify-positions.ts`
-- Modify: `package.json`
+- Create: `scripts/prompts/phase3-classify-positions.md`
 
-### Step 1: Create the script
+### Step 1: Create the prompt template
 
-Create `scripts/classify-positions.ts`:
+Create `scripts/prompts/phase3-classify-positions.md`:
 
-```ts
-import Anthropic from '@anthropic-ai/sdk'
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'fs'
-import { join, extname, dirname } from 'path'
-import { fileURLToPath } from 'url'
+````markdown
+# Phase 3: Per-Candidate Position Classification
 
-const __dirname = dirname(fileURLToPath(import.meta.url))
-const client = new Anthropic()
+**When dispatching this agent, substitute:**
+- `{CANDIDATE_ID}` — e.g. `lewis`
 
-const RAW_DIR = join(__dirname, '../data/candidates_raw')
-const QUESTIONS_PATH = join(__dirname, 'candidate-questions.json')
-const OUTPUT_DIR = join(__dirname, 'candidate-positions')
+---
 
-const CANDIDATES = ['ashton', 'johnston', 'lewis', 'mcpherson', 'mcquail']
+## Agent Task
 
-const SYSTEM_PROMPT = `You are classifying one candidate's positions on a pre-defined set of policy questions.
+You are classifying one candidate's positions on a pre-defined set of policy questions.
 
-For each question, determine the candidate's position:
-- "agree" — the candidate has expressed support for the policy statement
-- "disagree" — the candidate has expressed opposition to the policy statement
-- "neutral" — the candidate has explicitly addressed the topic but taken no clear directional position
-- "unknown" — the candidate's source material does not address this topic
+**Candidate ID:** `{CANDIDATE_ID}`
 
-For "agree", "disagree", and "neutral": you MUST provide an exact verbatim quote as evidence. If you cannot find a quote, use "unknown" instead.
-For "unknown": set evidence and confidence to null.
+1. Read `scripts/candidate-questions.json` to get the approved question list.
+2. Read all files in `data/candidates_raw/` whose name starts with `{CANDIDATE_ID}` (both `.txt` and `.pdf` files).
+3. For each question, determine the candidate's position using **only** the source material you read:
 
-Do not infer positions from party affiliation, general ideology, or positions on related topics. Only classify what is explicitly or near-explicitly stated.
+| Position | Meaning |
+|---|---|
+| `"agree"` | Candidate has expressed support for the policy statement |
+| `"disagree"` | Candidate has expressed opposition to the policy statement |
+| `"neutral"` | Candidate explicitly addressed the topic but took no clear directional stance |
+| `"unknown"` | Source material does not address this topic |
 
-Respond with ONLY valid JSON. No markdown fences, no commentary.`
+**Rules:**
+- For `agree`, `disagree`, or `neutral`: you **MUST** provide an exact verbatim quote as evidence. If you cannot find a quote, use `"unknown"` instead.
+- For `unknown`: set `evidence` and `confidence` to `null`.
+- Do not infer positions from party affiliation, general ideology, or positions on related topics.
 
-type ContentBlock =
-  | { type: 'text'; text: string }
-  | { type: 'document'; source: { type: 'base64'; media_type: 'application/pdf'; data: string } }
-
-async function classifyCandidate(candidateId: string, questions: any[]): Promise<object> {
-  mkdirSync(OUTPUT_DIR, { recursive: true })
-
-  // Collect all source files for this candidate
-  const files = readdirSync(RAW_DIR).filter(f => f.startsWith(candidateId))
-
-  if (files.length === 0) {
-    throw new Error(`No source files found for candidate: ${candidateId}`)
-  }
-
-  const contentBlocks: ContentBlock[] = []
-
-  for (const filename of files) {
-    const filePath = join(RAW_DIR, filename)
-    const isPdf = extname(filename).toLowerCase() === '.pdf'
-
-    if (isPdf) {
-      const pdfData = readFileSync(filePath)
-      contentBlocks.push({
-        type: 'document',
-        source: {
-          type: 'base64',
-          media_type: 'application/pdf',
-          data: pdfData.toString('base64'),
-        },
-      })
-      contentBlocks.push({
-        type: 'text',
-        text: `[The above document is from file: ${filename}]`,
-      })
-    } else {
-      const text = readFileSync(filePath, 'utf-8')
-      contentBlocks.push({
-        type: 'text',
-        text: `[Source file: ${filename}]\n${text}`,
-      })
-    }
-  }
-
-  const questionList = questions
-    .map((q, i) => `${i + 1}. [${q.id}] ${q.question}`)
-    .join('\n')
-
-  const schema = JSON.stringify({
-    candidateId,
-    positions: questions.map(q => ({
-      questionId: q.id,
-      position: 'agree|disagree|neutral|unknown',
-      evidence: 'exact verbatim quote or null',
-      confidence: 'explicit|implied|null',
-    })),
-  }, null, 2)
-
-  contentBlocks.push({
-    type: 'text',
-    text: `Candidate ID: ${candidateId}\n\nClassify this candidate's position on each question below. Use only the source material provided above.\n\nQuestions:\n${questionList}\n\nRespond with JSON matching this schema:\n${schema}`,
-  })
-
-  const message = await client.messages.create({
-    model: 'claude-opus-4-6',
-    max_tokens: 4096,
-    system: SYSTEM_PROMPT,
-    messages: [{ role: 'user', content: contentBlocks as any }],
-  })
-
-  const text = message.content[0].type === 'text' ? message.content[0].text : ''
-  return JSON.parse(text.trim())
-}
-
-async function main() {
-  if (!existsSync(QUESTIONS_PATH)) {
-    console.error('scripts/candidate-questions.json not found. Run synthesize-topics first and complete human review.')
-    process.exit(1)
-  }
-
-  const { questions } = JSON.parse(readFileSync(QUESTIONS_PATH, 'utf-8'))
-  console.log(`Classifying positions for ${CANDIDATES.length} candidates across ${questions.length} questions.\n`)
-
-  for (const candidateId of CANDIDATES) {
-    console.log(`Processing ${candidateId}...`)
-    const result = await classifyCandidate(candidateId, questions)
-    const outputPath = join(OUTPUT_DIR, `${candidateId}.json`)
-    writeFileSync(outputPath, JSON.stringify(result, null, 2))
-    console.log(`  → ${outputPath}`)
-  }
-
-  console.log('\nPhase 3 complete.')
-  console.log('\n*** HUMAN REVIEW REQUIRED ***')
-  console.log('Review scripts/candidate-positions/*.json:')
-  console.log('  - Verify evidence quotes are accurate')
-  console.log('  - Correct any misclassified positions')
-  console.log('  - Pay extra attention to "implied" confidence entries')
-  console.log('\nWhen done, run: npm run compute-info-gain')
-}
-
-main().catch(err => {
-  console.error(err)
-  process.exit(1)
-})
-```
-
-### Step 2: Add the npm script
-
-In `package.json`, add to the `"scripts"` block:
+Write the result to `scripts/candidate-positions/{CANDIDATE_ID}.json` using this exact schema:
 
 ```json
-"classify-positions": "tsx scripts/classify-positions.ts"
+{
+  "candidateId": "{CANDIDATE_ID}",
+  "positions": [
+    {
+      "questionId": "fossil-fuel-ban",
+      "position": "agree",
+      "evidence": "exact verbatim quote from source",
+      "confidence": "explicit"
+    },
+    {
+      "questionId": "nato-spending",
+      "position": "unknown",
+      "evidence": null,
+      "confidence": null
+    }
+  ]
+}
 ```
 
-### Step 3: Verify the script compiles
+After writing the file, print a summary: how many questions were classified as agree / disagree / neutral / unknown.
+````
+
+### Step 2: Commit
 
 ```bash
-npx tsc --noEmit
+git add scripts/prompts/phase3-classify-positions.md
+git commit -m "feat: add Phase 3 position classification prompt template"
 ```
 
-Expected: No TypeScript errors.
+---
 
-### Step 4: Commit
+## Task 6b: Document pipeline execution in CLAUDE.md
+
+Creates a CLAUDE.md file at the repo root so future Claude Code sessions know exactly how to execute each phase of the pipeline.
+
+**Files:**
+- Create: `CLAUDE.md`
+
+### Step 1: Create CLAUDE.md
+
+Create `CLAUDE.md` at the repo root:
+
+```markdown
+# NDP Leadership Tool
+
+## Knowledge Extraction Pipeline
+
+The pipeline extracts candidate policy positions from scraped source material and generates `src/data/issues.ts`.
+
+### Prerequisites
+
+- `data/candidates_raw/` must be populated (run `npm run scrape` first)
+- `ANTHROPIC_API_KEY` must be set in environment (for the final `compute-info-gain` step only)
+
+### Phase 1 — Extract topics (parallel, one agent per file)
+
+For each file in `data/candidates_raw/` (`.txt` and `.pdf`):
+1. Read `scripts/prompts/phase1-extract-topics.md`
+2. Substitute `{FILENAME}` and `{CANDIDATE_ID}` (candidate ID is the filename prefix before any `-`)
+3. Dispatch a general-purpose sub-agent with the substituted prompt
+4. Run all file agents in parallel
+
+Output: `data/raw-topics/<filename>.json` per file
+
+### Phase 2 — Synthesise topics (single agent)
+
+1. Read `scripts/prompts/phase2-synthesize-topics.md`
+2. Dispatch one general-purpose sub-agent with the prompt as-is
+
+Output: `scripts/candidate-questions.json`
+
+**⚠️ HUMAN REVIEW REQUIRED before Phase 3:**
+Edit `scripts/candidate-questions.json` — remove/rephrase/add questions as needed.
+
+### Phase 3 — Classify positions (parallel, one agent per candidate)
+
+Candidates: `ashton`, `johnston`, `lewis`, `mcpherson`, `mcquail`
+
+For each candidate:
+1. Read `scripts/prompts/phase3-classify-positions.md`
+2. Substitute `{CANDIDATE_ID}`
+3. Dispatch a general-purpose sub-agent with the substituted prompt
+4. Run all candidate agents in parallel
+
+Output: `scripts/candidate-positions/<id>.json` per candidate
+
+**⚠️ HUMAN REVIEW REQUIRED before Phase 4:**
+Review each file in `scripts/candidate-positions/` — verify evidence quotes, correct misclassifications, pay attention to `"implied"` confidence entries.
+
+### Phase 4 — Compute info gain (npm script)
 
 ```bash
-git add scripts/classify-positions.ts package.json
-git commit -m "feat: add Phase 3 per-candidate position classification script"
+npm run compute-info-gain
+```
+
+Output: `src/data/issues.ts` (auto-generated, do not edit manually)
+
+Commit the result:
+
+```bash
+git add data/raw-topics/ scripts/candidate-questions.json scripts/candidate-positions/ src/data/issues.ts
+git commit -m "data: run knowledge extraction pipeline and populate issues data"
+```
+```
+
+### Step 2: Commit
+
+```bash
+git add CLAUDE.md
+git commit -m "docs: add CLAUDE.md with pipeline execution instructions"
 ```
 
 ---
@@ -833,10 +676,12 @@ git commit -m "data: run knowledge extraction pipeline and populate issues data"
 ## Pipeline Summary
 
 ```
-npm run extract-topics        # Phase 1 — per-file topic extraction
-npm run synthesize-topics     # Phase 2 — deduplicate + formulate questions
+[Claude Code] Run Phase 1     # dispatch parallel sub-agents, one per file in data/candidates_raw/
+[Claude Code] Run Phase 2     # dispatch single synthesis sub-agent
 # ← human review of scripts/candidate-questions.json
-npm run classify-positions    # Phase 3 — per-candidate position classification
+[Claude Code] Run Phase 3     # dispatch parallel sub-agents, one per candidate
 # ← human review of scripts/candidate-positions/*.json
 npm run compute-info-gain     # Phase 4 — compute entropy, write src/data/issues.ts
 ```
+
+See `CLAUDE.md` for detailed execution instructions.
