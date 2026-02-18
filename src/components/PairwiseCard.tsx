@@ -1,5 +1,5 @@
 // src/components/PairwiseCard.tsx
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { issues } from '../data/issues'
 import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
@@ -18,20 +18,23 @@ const POSITION_COLOR: Record<Position, string> = {
   neutral: 'text-gray-600 bg-gray-50',
 }
 
+const IMPORTANCE_ORDER: Record<string, number> = { high: 0, normal: 1, low: 2 }
+
 export default function PairwiseCard() {
   const [agreedExpanded, setAgreedExpanded] = useState(false)
   const { sortState, compassAnswers, comparisonHistory } = useAppState()
   const dispatch = useAppDispatch()
 
+  useEffect(() => {
+    if (sortState && isComplete(sortState)) {
+      dispatch({ type: 'GO_TO', screen: 'ranking' })
+    }
+  }, [sortState, dispatch])
+
   if (!sortState) return null
 
-  if (isComplete(sortState)) {
-    dispatch({ type: 'GO_TO', screen: 'ranking' })
-    return null
-  }
-
   const comparison = getNextComparison(sortState)
-  if (!comparison) return null
+  if (!comparison) return null  // sort is complete, waiting for effect to fire
 
   const candA = candidates.find(c => c.id === comparison.a)!
   const candB = candidates.find(c => c.id === comparison.b)!
@@ -39,9 +42,15 @@ export default function PairwiseCard() {
   const done = comparisonHistory.length
 
   // Split issues into distinguishing vs agreed
-  const distinguishing = issues.filter(
-    i => i.positions[comparison.a] !== i.positions[comparison.b]
-  )
+  const distinguishing = issues
+    .filter(i => i.positions[comparison.a] !== i.positions[comparison.b])
+    .sort((a, b) => {
+      const impA = compassAnswers[a.id]?.importance ?? 'normal'
+      const impB = compassAnswers[b.id]?.importance ?? 'normal'
+      const impDiff = IMPORTANCE_ORDER[impA] - IMPORTANCE_ORDER[impB]
+      if (impDiff !== 0) return impDiff
+      return b.informationGain - a.informationGain
+    })
   const agreed = issues.filter(
     i => i.positions[comparison.a] === i.positions[comparison.b]
   )

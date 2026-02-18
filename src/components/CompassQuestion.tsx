@@ -5,7 +5,7 @@ import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
 import { computeAlignmentScores } from '../lib/scoring'
 import { initSortState } from '../lib/sort'
-import type { Position, Importance } from '../types'
+import type { Position, Importance, CompassAnswer } from '../types'
 
 const POSITIONS: { value: Position; label: string }[] = [
   { value: 'agree', label: 'Agree' },
@@ -46,16 +46,21 @@ export default function CompassQuestion() {
   }
 
   function proceed() {
+    // Build the most up-to-date answers including any pending answer for this issue
+    const updatedAnswers = answer.position !== null
+      ? { ...compassAnswers, [issue.id]: answer }
+      : compassAnswers
+
     if (isLast) {
-      finishCompass()
+      finishCompass(updatedAnswers)
     } else {
       setCurrentIndex(i => i + 1)
       setShowImportance(false)
     }
   }
 
-  function finishCompass() {
-    const scores = computeAlignmentScores(issues, compassAnswers, candidates)
+  function finishCompass(finalAnswers: Record<string, CompassAnswer>) {
+    const scores = computeAlignmentScores(issues, finalAnswers, candidates)
     dispatch({ type: 'SET_ALIGNMENT_SCORES', scores })
 
     // Seed sort with candidates ordered by alignment score (best first)

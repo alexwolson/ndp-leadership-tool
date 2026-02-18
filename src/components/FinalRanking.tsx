@@ -66,6 +66,7 @@ function SortableCandidate({
 export default function FinalRanking() {
   const { sortState, excluded } = useAppState()
   const dispatch = useAppDispatch()
+  const [copied, setCopied] = useState(false)
 
   const initialOrder = sortState?.sorted ?? candidates.map(c => c.id)
   const [order, setOrder] = useState<string[]>(initialOrder)
@@ -93,7 +94,13 @@ export default function FinalRanking() {
     const text = ranked
       .map((id, i) => `${i + 1}. ${candidates.find(c => c.id === id)?.name}`)
       .join('\n')
-    navigator.clipboard.writeText(text)
+    navigator.clipboard.writeText(text).then(() => {
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    }).catch(() => {
+      // Clipboard API not available (non-secure context or denied)
+      alert('Copy failed. Please copy the text manually.')
+    })
   }
 
   return (
@@ -158,10 +165,10 @@ export default function FinalRanking() {
             onClick={copyBallot}
             className="flex-1 bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-xl transition-colors"
           >
-            Copy Ballot to Clipboard
+            {copied ? 'Copied! ✓' : 'Copy Ballot to Clipboard'}
           </button>
           <button
-            onClick={() => dispatch({ type: 'GO_TO', screen: 'landing' })}
+            onClick={() => dispatch({ type: 'RESET' })}
             className="px-6 py-3 border border-gray-300 text-gray-600 hover:border-gray-400 rounded-xl transition-colors"
           >
             Start Over

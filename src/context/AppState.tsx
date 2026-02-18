@@ -20,6 +20,7 @@ type Action =
   | { type: 'INIT_SORT'; sortState: SortState }
   | { type: 'RECORD_COMPARISON'; result: ComparisonResult; nextSortState: SortState }
   | { type: 'TOGGLE_EXCLUDED'; candidateId: string }
+  | { type: 'RESET' }
 
 const initialState: State = {
   screen: 'landing',
@@ -56,6 +57,8 @@ function reducer(state: State, action: Action): State {
           ? state.excluded.filter(id => id !== action.candidateId)
           : [...state.excluded, action.candidateId],
       }
+    case 'RESET':
+      return initialState
     default:
       return state
   }
