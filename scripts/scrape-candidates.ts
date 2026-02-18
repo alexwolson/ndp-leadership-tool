@@ -65,6 +65,12 @@ async function main() {
         writeFileSync(homePath, homeText, 'utf-8')
         console.log(`  Saved home (${homeText.length} chars) → ${homePath}`)
 
+        // Wait for JS-rendered nav links before collecting (Squarespace/NationBuilder render nav dynamically)
+        try {
+          await page.waitForSelector('a[href^="/"], a[href^="http"]', { timeout: 5000 })
+        } catch {
+          // no linked anchors appeared — proceed with whatever is available
+        }
         const homeLinks = await getPageLinks(page)
         await downloadPdfs(candidate.id, extractPdfLinks(homeLinks))
 
