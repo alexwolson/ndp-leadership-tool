@@ -2,7 +2,7 @@ import { chromium } from 'playwright'
 import { writeFileSync, mkdirSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
-import { extractPdfLinks, getPdfFilename } from './scrape-utils.ts'
+import { extractPdfLinks, getPdfFilename, extractInternalLinks, slugFromUrl } from './scrape-utils.ts'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const OUTPUT_DIR = join(__dirname, '../data/candidates_raw')
@@ -14,6 +14,36 @@ const CANDIDATES: Array<{ id: string; name: string; url: string; gotoOptions?: P
   { id: 'mcpherson', name: 'Heather McPherson',  url: 'https://heathermcpherson.ca' },
   { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca', gotoOptions: { waitUntil: 'domcontentloaded' as const, timeout: 60000 } },
 ]
+
+async function downloadPdfs(candidateId: string, pdfLinks: string[]): Promise<void> {
+  for (const pdfUrl of pdfLinks) {
+    const filename = getPdfFilename(candidateId, pdfUrl)
+    const pdfPath = join(OUTPUT_DIR, filename)
+    try {
+      const response = await fetch(pdfUrl)
+      if (!response.ok) {
+        console.warn(`  Skipping PDF ${pdfUrl} — HTTP ${response.status}`)
+        continue
+      }
+      const buffer = Buffer.from(await response.arrayBuffer())
+      writeFileSync(pdfPath, buffer)
+      console.log(`  Saved PDF → ${pdfPath}`)
+    } catch (err) {
+      console.warn(`  Failed to download PDF ${pdfUrl}: ${err}`)
+    }
+  }
+}
+
+async function getPageText(page: import('playwright').Page): Promise<string> {
+  return page.evaluate(() => document.body.innerText)
+}
+
+async function getPageLinks(page: import('playwright').Page): Promise<string[]> {
+  return page.evaluate(() =>
+    Array.from(document.querySelectorAll('a[href]'))
+      .map(a => (a as HTMLAnchorElement).href)
+  )
+}
 
 async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true })
@@ -28,33 +58,37 @@ async function main() {
       console.log(`\nScraping ${candidate.name} (${candidate.url})...`)
       const page = await context.newPage()
       try {
+        // Pass 1: homepage
         await page.goto(candidate.url, candidate.gotoOptions ?? { waitUntil: 'networkidle' })
+        const homeText = await getPageText(page)
+        const homePath = join(OUTPUT_DIR, `${candidate.id}-home.txt`)
+        writeFileSync(homePath, homeText, 'utf-8')
+        console.log(`  Saved home (${homeText.length} chars) → ${homePath}`)
 
-        // Save visible text
-        const text = await page.evaluate(() => document.body.innerText)
-        const txtPath = join(OUTPUT_DIR, `${candidate.id}.txt`)
-        writeFileSync(txtPath, text, 'utf-8')
-        console.log(`  Saved text (${text.length} chars) → ${txtPath}`)
+        const homeLinks = await getPageLinks(page)
+        await downloadPdfs(candidate.id, extractPdfLinks(homeLinks))
 
-        // Find and download PDFs
-        const hrefs: string[] = await page.evaluate(() =>
-          Array.from(document.querySelectorAll('a[href]'))
-            .map(a => (a as HTMLAnchorElement).href)
-        )
-        const pdfLinks = extractPdfLinks(hrefs)
-        console.log(`  Found ${pdfLinks.length} PDF link(s)`)
+        // Pass 2: internal sub-pages
+        const internalLinks = extractInternalLinks(candidate.url, homeLinks)
+        console.log(`  Found ${internalLinks.length} internal link(s)`)
 
-        for (const pdfUrl of pdfLinks) {
-          const filename = getPdfFilename(candidate.id, pdfUrl)
-          const pdfPath = join(OUTPUT_DIR, filename)
-          const response = await fetch(pdfUrl)
-          if (!response.ok) {
-            console.warn(`  Skipping ${pdfUrl} — HTTP ${response.status}`)
-            continue
+        for (const subUrl of internalLinks) {
+          const slug = slugFromUrl(subUrl)
+          const subPage = await context.newPage()
+          try {
+            await subPage.goto(subUrl, candidate.gotoOptions ?? { waitUntil: 'networkidle' })
+            const subText = await getPageText(subPage)
+            const subPath = join(OUTPUT_DIR, `${candidate.id}-${slug}.txt`)
+            writeFileSync(subPath, subText, 'utf-8')
+            console.log(`  Saved ${slug} (${subText.length} chars) → ${subPath}`)
+
+            const subLinks = await getPageLinks(subPage)
+            await downloadPdfs(candidate.id, extractPdfLinks(subLinks))
+          } catch (err) {
+            console.error(`  Failed to scrape ${subUrl}: ${err}`)
+          } finally {
+            await subPage.close()
           }
-          const buffer = Buffer.from(await response.arrayBuffer())
-          writeFileSync(pdfPath, buffer)
-          console.log(`  Saved PDF → ${pdfPath}`)
         }
       } catch (err) {
         console.error(`  Failed to scrape ${candidate.name}: ${err}`)
