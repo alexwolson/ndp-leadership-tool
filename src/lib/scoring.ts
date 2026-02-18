@@ -1,7 +1,7 @@
 // src/lib/scoring.ts
 import type { Issue, CompassAnswer, Candidate, Position, Importance } from '../types'
 
-const POSITION_VALUE: Record<Position, number> = {
+const POSITION_VALUE: Record<Exclude<Position, 'unknown'>, number> = {
   agree: 1,
   neutral: 0,
   disagree: -1,
