@@ -10,12 +10,14 @@ const POSITION_LABEL: Record<Position, string> = {
   agree: 'Agrees',
   disagree: 'Disagrees',
   neutral: 'Neutral',
+  unknown: 'Not stated',
 }
 
 const POSITION_COLOR: Record<Position, string> = {
   agree: 'text-green-700 bg-green-50',
   disagree: 'text-red-700 bg-red-50',
   neutral: 'text-gray-600 bg-gray-50',
+  unknown: 'text-gray-400 bg-gray-50 italic',
 }
 
 const IMPORTANCE_ORDER: Record<string, number> = { high: 0, normal: 1, low: 2 }

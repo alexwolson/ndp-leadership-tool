@@ -28,7 +28,7 @@ export function computeAlignmentScores(
 
   for (const issue of issues) {
     const answer = answers[issue.id]
-    if (!answer || answer.position === null) continue
+    if (!answer || answer.position === null || answer.position === 'unknown') continue
 
     const weight = IMPORTANCE_WEIGHT[answer.importance ?? 'normal']
     const userVal = POSITION_VALUE[answer.position]
