@@ -10,7 +10,8 @@ export function getPdfFilename(candidateId: string, pdfUrl: string): string {
 
 export function extractInternalLinks(pageUrl: string, links: string[]): string[] {
   const origin = new URL(pageUrl).origin
-  const seen = new Set<string>()
+  const pageUrlNormalized = (() => { const u = new URL(pageUrl); u.hash = ''; return u.toString() })()
+  const seen = new Set<string>([pageUrlNormalized])
   const result: string[] = []
   for (const href of links) {
     try {

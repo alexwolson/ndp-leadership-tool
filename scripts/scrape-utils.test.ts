@@ -78,6 +78,14 @@ describe('extractInternalLinks', () => {
   it('returns empty array for empty input', () => {
     expect(extractInternalLinks('https://lewisforleader.ca', [])).toEqual([])
   })
+
+  it('excludes the current page url from results', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [
+      'https://lewisforleader.ca',
+      'https://lewisforleader.ca/',
+      'https://lewisforleader.ca/ideas',
+    ])).toEqual(['https://lewisforleader.ca/ideas'])
+  })
 })
 
 describe('slugFromUrl', () => {
