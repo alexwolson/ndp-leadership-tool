@@ -7,18 +7,20 @@ import { extractPdfLinks, getPdfFilename } from './scrape-utils.ts'
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const OUTPUT_DIR = join(__dirname, '../data/candidates_raw')
 
-const CANDIDATES = [
+const CANDIDATES: Array<{ id: string; name: string; url: string; gotoOptions?: Parameters<import('playwright').Page['goto']>[1] }> = [
   { id: 'ashton',    name: 'Rob Ashton',        url: 'https://robashton.ca' },
   { id: 'johnston',  name: 'Tanille Johnston',   url: 'https://tanille.ca' },
   { id: 'lewis',     name: 'Avi Lewis',          url: 'https://lewisforleader.ca' },
   { id: 'mcpherson', name: 'Heather McPherson',  url: 'https://heathermcpherson.ca' },
-  { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca' },
+  { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca', gotoOptions: { waitUntil: 'domcontentloaded' as const, timeout: 60000 } },
 ]
 
 async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true })
 
-  const browser = await chromium.launch()
+  const browser = await chromium.launch({
+    args: ['--disable-http2'],
+  })
   try {
     const context = await browser.newContext()
 
@@ -26,7 +28,7 @@ async function main() {
       console.log(`\nScraping ${candidate.name} (${candidate.url})...`)
       const page = await context.newPage()
       try {
-        await page.goto(candidate.url, { waitUntil: 'networkidle' })
+        await page.goto(candidate.url, candidate.gotoOptions ?? { waitUntil: 'networkidle' })
 
         // Save visible text
         const text = await page.evaluate(() => document.body.innerText)
