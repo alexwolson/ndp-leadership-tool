@@ -1,6 +1,6 @@
 // src/types.ts
 
-export type Position = 'agree' | 'disagree' | 'neutral'
+export type Position = 'agree' | 'disagree' | 'neutral' | 'unknown'
 export type Importance = 'low' | 'normal' | 'high'
 
 export type Candidate = {

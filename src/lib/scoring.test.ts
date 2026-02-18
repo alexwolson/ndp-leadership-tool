@@ -80,4 +80,18 @@ describe('computeAlignmentScores', () => {
     expect(scores['a']).toBe(50)
     expect(scores['b']).toBe(50)
   })
+
+  it('treats unknown position as no contribution (neither penalises nor rewards)', () => {
+    const issues: Issue[] = [
+      { id: 'q1', question: 'Q1', informationGain: 1, positions: { a: 'unknown' as Position, b: 'agree' } },
+    ]
+    const answers: Record<string, CompassAnswer> = {
+      q1: { position: 'agree', importance: 'normal' },
+    }
+    const scores = computeAlignmentScores(issues, answers, candidates)
+    // a has unknown position — q1 contributes nothing, a scores 50 (neutral baseline)
+    expect(scores['a']).toBe(50)
+    // b agrees with user on q1 — b scores above baseline
+    expect(scores['b']).toBeGreaterThan(50)
+  })
 })

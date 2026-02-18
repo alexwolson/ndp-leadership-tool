@@ -35,7 +35,7 @@ export function computeAlignmentScores(
 
     for (const c of candidates) {
       const candidatePos = issue.positions[c.id]
-      if (candidatePos === undefined) continue
+      if (candidatePos === undefined || candidatePos === 'unknown') continue
 
       const candidateVal = POSITION_VALUE[candidatePos]
       rawScores[c.id] += userVal * candidateVal * weight
