@@ -59,7 +59,7 @@ describe('extractInternalLinks', () => {
     ])).toEqual(['https://lewisforleader.ca/ideas'])
   })
 
-  it('filters out non-http schemes', () => {
+  it('filters out unparseable non-http schemes (mailto, tel)', () => {
     expect(extractInternalLinks('https://lewisforleader.ca', [
       'https://lewisforleader.ca/ideas',
       'mailto:avi@example.com',
@@ -92,5 +92,9 @@ describe('slugFromUrl', () => {
 
   it('joins segments with dashes for nested paths', () => {
     expect(slugFromUrl('https://lewisforleader.ca/platform/housing')).toBe('platform-housing')
+  })
+
+  it('handles trailing slash correctly', () => {
+    expect(slugFromUrl('https://lewisforleader.ca/ideas/')).toBe('ideas')
   })
 })

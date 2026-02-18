@@ -16,7 +16,6 @@ export function extractInternalLinks(pageUrl: string, links: string[]): string[]
     try {
       const url = new URL(href)
       if (url.origin !== origin) continue
-      if (!url.protocol.startsWith('http')) continue
       url.hash = ''
       const normalized = url.toString()
       if (seen.has(normalized)) continue
@@ -29,6 +28,8 @@ export function extractInternalLinks(pageUrl: string, links: string[]): string[]
   return result
 }
 
+// Note: slugs are not reversible — '/a-b' and '/a/b' both produce 'a-b'.
+// This is acceptable for generating unique-enough output filenames.
 export function slugFromUrl(url: string): string {
   const segments = new URL(url).pathname.split('/').filter(Boolean)
   return segments.length === 0 ? 'home' : segments.join('-')
