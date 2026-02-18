@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { extractPdfLinks, getPdfFilename } from './scrape-utils'
+import { extractPdfLinks, getPdfFilename, extractInternalLinks, slugFromUrl } from './scrape-utils'
 
 describe('extractPdfLinks', () => {
   it('returns only hrefs ending in .pdf', () => {
@@ -38,5 +38,59 @@ describe('getPdfFilename', () => {
   it('falls back to document.pdf when url has no filename', () => {
     expect(getPdfFilename('ashton', 'https://robashton.ca/'))
       .toBe('ashton-document.pdf')
+  })
+})
+
+describe('extractInternalLinks', () => {
+  it('keeps same-origin http links', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [
+      'https://lewisforleader.ca/ideas',
+      'https://lewisforleader.ca/about',
+    ])).toEqual([
+      'https://lewisforleader.ca/ideas',
+      'https://lewisforleader.ca/about',
+    ])
+  })
+
+  it('filters out external links', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [
+      'https://lewisforleader.ca/ideas',
+      'https://external.com/page',
+    ])).toEqual(['https://lewisforleader.ca/ideas'])
+  })
+
+  it('filters out non-http schemes', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [
+      'https://lewisforleader.ca/ideas',
+      'mailto:avi@example.com',
+      'tel:+16135551234',
+    ])).toEqual(['https://lewisforleader.ca/ideas'])
+  })
+
+  it('strips fragments and deduplicates', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [
+      'https://lewisforleader.ca/ideas#section1',
+      'https://lewisforleader.ca/ideas#section2',
+      'https://lewisforleader.ca/ideas',
+    ])).toEqual(['https://lewisforleader.ca/ideas'])
+  })
+
+  it('returns empty array for empty input', () => {
+    expect(extractInternalLinks('https://lewisforleader.ca', [])).toEqual([])
+  })
+})
+
+describe('slugFromUrl', () => {
+  it('returns home for root path', () => {
+    expect(slugFromUrl('https://lewisforleader.ca')).toBe('home')
+    expect(slugFromUrl('https://lewisforleader.ca/')).toBe('home')
+  })
+
+  it('returns the path segment for a single-level path', () => {
+    expect(slugFromUrl('https://lewisforleader.ca/ideas')).toBe('ideas')
+  })
+
+  it('joins segments with dashes for nested paths', () => {
+    expect(slugFromUrl('https://lewisforleader.ca/platform/housing')).toBe('platform-housing')
   })
 })
