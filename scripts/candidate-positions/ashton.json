@@ -2,60 +2,44 @@
   "candidateId": "ashton",
   "approaches": [
     {
-      "issueId": "non-market-housing-supply",
+      "issueId": "housing-supply-mechanism",
       "summary": [
+        "Ban corporate landlords and hedge funds from buying starter homes and affordable apartments",
         "Triple public, co-op, and non-profit housing to reach 20% of supply by 2040",
-        "Bring private land into public ownership, prioritizing transit-adjacent sites",
-        "Use public funds exclusively for affordable homes, not luxury investor units",
-        "Standardize modular, prefab, and mass-timber construction to lower costs"
+        "Bring private land into public ownership, prioritising transit-adjacent sites",
+        "National rent control, end renovictions, and ban rent-fixing algorithms"
       ]
     },
     {
-      "issueId": "rent-control-tenant-protection",
-      "summary": [
-        "Implement national rent control to stop rent-gouging",
-        "End renovictions and fixed-term lease tricks used to force tenants out",
-        "Enforce national standards against landlord harassment and illegal evictions",
-        "Use federal transfers to incentivize provinces to strengthen renter protections"
-      ]
-    },
-    {
-      "issueId": "public-ownership-expansion",
-      "summary": [
-        "Massive public investment in housing, transit, clean energy, and community infrastructure",
-        "Replenish Rapid Housing Initiative and Reaching Home through non-profit and Indigenous providers",
-        "Offer low-interest first-term mortgages through CMHC to displace investor financing",
-        "Support land trusts and equity co-ops as permanently affordable ownership pathways"
-      ]
-    },
-    {
-      "issueId": "union-rights-and-labour-law",
+      "issueId": "worker-power-mechanisms",
       "summary": [
         "Restore one-step union certification and crack down on union-busting",
-        "Repeal section 107 of the Canada Labour Code to protect the right to strike",
         "Expand sectoral bargaining so entire industries can negotiate wages collectively",
-        "Require worker seats on corporate boards"
+        "Require worker seats on corporate boards",
+        "Reform Bank of Canada mandate to target full employment, not just inflation"
       ]
     },
     {
-      "issueId": "federal-job-guarantee",
+      "issueId": "migrant-worker-rights",
       "summary": [
-        "Guarantee a job for everyone who wants one in housing, care, or environmental work",
-        "All guaranteed jobs to be union-backed with fair wages and safe conditions",
-        "Transform Bank of Canada mandate to target full employment, not just inflation",
-        "Attach job-protection conditions to all corporate subsidies"
+        "Repeal the Temporary Foreign Worker Program and replace it from the ground up",
+        "Give migrant workers open work permits and a clear path to permanent residency",
+        "Require union verification before employers can use any migrant worker program",
+        "Guarantee equal pay for equal work to stop migrant labour from suppressing wages"
       ]
     },
     {
-      "issueId": "ai-and-automation-governance",
+      "issueId": "climate-theory-of-change",
       "summary": [
-        "Ban rent-fixing algorithms and AI tools landlords use to coordinate rent hikes"
+        "Massive public investment in clean energy, transit, and infrastructure as job creation",
+        "Federal job guarantee deploying workers in environmental restoration and clean energy",
+        "Tie all public dollars to job protection and fair labour standards"
       ]
     },
     {
-      "issueId": "electoral-reform",
+      "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Commit to proportional representation to ensure every vote counts"
+        "Support proportional representation to ensure every Canadian vote is reflected in Parliament"
       ]
     }
   ]

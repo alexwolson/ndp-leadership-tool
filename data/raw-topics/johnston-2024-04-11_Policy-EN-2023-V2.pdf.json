@@ -3,7 +3,7 @@
   "candidateId": "johnston",
   "topics": [
     {
-      "label": "Green economy job creation and transition programs",
+      "label": "Green economy job creation with transition programs",
       "stance": "supports",
       "evidence": ["Investing in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development."],
       "explicitness": "explicit"
@@ -15,13 +15,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Buy Clean procurement policy prioritizing low-carbon products",
+      "label": "Buy Clean procurement policy for lower-carbon products",
       "stance": "supports",
       "evidence": ["Promoting a \"Buy Clean\" procurement policy that prioritizes lower-carbon products and resource such as steel, aluminum, cement and wood, measuring the full lifecycle carbon footprint, to increase use of locally produced materials."],
       "explicitness": "explicit"
     },
     {
-      "label": "Supporting workers' right to unionize and collective bargaining",
+      "label": "Worker unionization and collective bargaining rights",
       "stance": "supports",
       "evidence": ["Supporting workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work."],
       "explicitness": "explicit"
@@ -33,19 +33,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Federal minimum wage of at least $20/hour indexed to inflation",
+      "label": "Federal minimum wage of at least $20 per hour indexed to inflation",
       "stance": "supports",
       "evidence": ["Implementing a federal minimum wage of at least $20 per hour and indexed to inflation and banning scab labour in all disputes under federal jurisdiction."],
       "explicitness": "explicit"
     },
     {
-      "label": "Ban on scab labour",
+      "label": "Ban on scab labour in federal disputes",
       "stance": "supports",
       "evidence": ["Implementing a federal minimum wage of at least $20 per hour and indexed to inflation and banning scab labour in all disputes under federal jurisdiction."],
       "explicitness": "explicit"
     },
     {
-      "label": "Banning raw log exports",
+      "label": "Ban on raw log exports",
       "stance": "supports",
       "evidence": ["Banning raw log exports to protect Canadian jobs."],
       "explicitness": "explicit"
@@ -63,19 +63,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Strengthening VIA Rail with dedicated legislation and funding",
+      "label": "Strengthening VIA Rail with guaranteed funding",
       "stance": "supports",
       "evidence": ["Strengthening VIA Rail with its own legislation guaranteeing it ongoing capital and operating funding."],
       "explicitness": "explicit"
     },
     {
-      "label": "Progressive income tax system with 80% marginal rate over $1M",
+      "label": "Progressive income tax with 80% marginal rate above $1 million",
       "stance": "supports",
       "evidence": ["Implementing a marginal tax rate of 80% to annual personal income over $1,000,000. Ensuring that large profitable corporations pay a fair share of taxes."],
       "explicitness": "explicit"
     },
     {
-      "label": "Ultra-wealth tax of 1% on fortunes over $20 million",
+      "label": "1% annual ultra-wealth tax on fortunes over $20 million",
       "stance": "supports",
       "evidence": ["Applying a 1% annual ultra-wealth tax to fortunes over $20 million."],
       "explicitness": "explicit"
@@ -87,15 +87,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Pandemic and Disaster Excess Profit Tax",
-      "stance": "supports",
-      "evidence": ["Establishing a Pandemic and Disaster Excess Profit Tax of at least double the tax rate to be applied to increased corporate profits during times of crisis."],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Restoring corporate tax rate to 18%",
       "stance": "supports",
       "evidence": ["Restoring the corporate tax rate to 18%."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Pandemic and Disaster Excess Profit Tax",
+      "stance": "supports",
+      "evidence": ["Establishing a Pandemic and Disaster Excess Profit Tax of at least double the tax rate to be applied to increased corporate profits during times of crisis."],
       "explicitness": "explicit"
     },
     {
@@ -111,7 +111,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Protecting workers' pensions",
+      "label": "Protecting workers' pension funds in bankruptcy",
       "stance": "supports",
       "evidence": ["Implementing new measures to protect workers' pensions."],
       "explicitness": "explicit"
@@ -129,19 +129,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Moratorium on GMO crops pending regulatory review",
-      "stance": "supports",
-      "evidence": ["Imposing a moratorium on new genetically modified crops until a comprehensive review and reform of the regulatory system has been conducted."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Opposing privatization of public services",
-      "stance": "supports",
+      "label": "Opposition to privatization of public sector",
+      "stance": "opposes",
       "evidence": ["Opposing all forms of privatization and in supporting the delivery of all public services by public sector workers."],
       "explicitness": "explicit"
     },
     {
-      "label": "Halting public-private partnerships (PPP)",
+      "label": "Opposition to public-private partnerships (PPP)",
       "stance": "opposes",
       "evidence": ["Halting public private partnerships (PPP) which are wasteful and inefficient models for delivering public services."],
       "explicitness": "explicit"
@@ -153,9 +147,9 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Employer accountability for AI and algorithmic management tools",
+      "label": "Equal pay for work of equal value",
       "stance": "supports",
-      "evidence": ["Strong policies that hold employers accountable for the use of Artificial Intelligence (AI) and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces; requiring employers to ensure worker safety is not compromised and limit job loss."],
+      "evidence": ["Guaranteeing equal pay for work of equal value."],
       "explicitness": "explicit"
     },
     {
@@ -165,13 +159,25 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Equal pay for work of equal value",
+      "label": "Employer accountability for AI use in workplaces",
       "stance": "supports",
-      "evidence": ["Guaranteeing equal pay for work of equal value."],
+      "evidence": ["Strong policies that hold employers accountable for the use of Artificial Intelligence (AI) and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces; requiring employers to ensure worker safety is not compromised and limit job loss."],
       "explicitness": "explicit"
     },
     {
-      "label": "Binding greenhouse gas reduction targets",
+      "label": "Preventing abusive telecom and banking rates for consumers",
+      "stance": "supports",
+      "evidence": ["Preventing abusive rates for cable services, cell phones and banking."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Capping excessive interest rates on credit cards",
+      "stance": "supports",
+      "evidence": ["Granting federal financial regulators the power to identify and cap excessive interest rates on credit cards, store cards, alternative financial service loans and other forms of consumer credit."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Binding greenhouse gas emission reduction targets",
       "stance": "supports",
       "evidence": ["Establishing binding targets and clear standards to cut greenhouse gas emissions."],
       "explicitness": "explicit"
@@ -183,7 +189,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Transition away from fossil fuels to renewable energy",
+      "label": "Transition away from fossil fuel dependence to renewable energy",
       "stance": "supports",
       "evidence": ["Reshaping energy policy for the 21st century means moving away from fossil-fuel dependence toward a green energy future by investing in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy; and ensuring energy conservation in transportation and building methods."],
       "explicitness": "explicit"
@@ -207,55 +213,61 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Protecting fresh water from trade agreements and privatization",
-      "stance": "supports",
-      "evidence": ["Protecting our supplies of fresh water by excluding it from all international trade agreements, privatization and deregulation."],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Banning bulk water exports",
       "stance": "supports",
       "evidence": ["The duty of the federal government to exercise its jurisdiction and mandate to ban bulk water exports, including in any existing or future trade and investment agreements."],
       "explicitness": "explicit"
     },
     {
-      "label": "Water as a public resource and human right",
+      "label": "Excluding water from international trade agreements",
       "stance": "supports",
-      "evidence": ["Access to clean water for satisfying basic human needs is a human right.", "Water is a public resource, not a commodity."],
+      "evidence": ["Protecting our supplies of fresh water by excluding it from all international trade agreements, privatization and deregulation."],
       "explicitness": "explicit"
     },
     {
-      "label": "Strengthening laws to protect biodiversity and threatened species",
+      "label": "National Water Strategy",
+      "stance": "supports",
+      "evidence": ["Establishing and implementing a National Water Strategy, legislation and standards, in collaboration with the provinces, territories and Indigenous communities, and in consultation with the public in accordance with the following principles: i. Access to clean water for satisfying basic human needs is a human right. ii. Water is a public resource, not a commodity."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Protecting biodiversity and threatened species",
       "stance": "supports",
       "evidence": ["Strengthening laws to protect biodiversity and threatened species."],
       "explicitness": "explicit"
     },
     {
-      "label": "Protecting at least 10% of coastal and marine areas",
+      "label": "Moratorium on new genetically modified crops",
       "stance": "supports",
-      "evidence": ["Canada's commitment to protect at least 10% of coastal and marine areas by 2020 as committed to under the UN Convention on Biological Diversity."],
+      "evidence": ["Imposing a moratorium on new genetically modified crops until a comprehensive review and reform of the regulatory system has been conducted."],
       "explicitness": "explicit"
     },
     {
-      "label": "Food sovereignty and food as a human right",
+      "label": "Food labelling for GMO content",
       "stance": "supports",
-      "evidence": ["Food is a fundamental human right, not a commodity like any other.", "A comprehensive policy on food security and food sovereignty, in accordance with the following principles:"],
+      "evidence": ["Food labeling requirements that ensure that Canadians are able to make informed choices about what they eat, including whether it is genetically modified."],
       "explicitness": "explicit"
     },
     {
-      "label": "Universal public healthcare system",
+      "label": "International environmental agreements with binding regulations",
+      "stance": "supports",
+      "evidence": ["Adhering to international agreements to reverse climate change, including those with binding regulations."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Universal public health care",
       "stance": "supports",
       "evidence": ["The right of all Canadians to have universal access to high-quality public health care that is transferable between provinces and territories."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposing privatization of public healthcare",
+      "label": "Fighting privatization of health care services",
       "stance": "opposes",
       "evidence": ["Fighting the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act."],
       "explicitness": "explicit"
     },
     {
-      "label": "Expanding public healthcare to include dental, mental health, pharmaceutical, auditory and vision care",
+      "label": "Expanding public health care to include dental, mental, pharmaceutical, auditory and vision care",
       "stance": "supports",
       "evidence": ["Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."],
       "explicitness": "explicit"
@@ -267,9 +279,21 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Harm reduction approach to substance abuse and marijuana for medicinal purposes",
+      "label": "Harm reduction approach to substance abuse including marijuana",
       "stance": "supports",
       "evidence": ["Adopting a harm reduction approach to substance abuse and permitting the use of marijuana for medicinal purposes."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Comprehensive reproductive health policy",
+      "stance": "supports",
+      "evidence": ["Establishing a comprehensive policy on reproductive health."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Crown Corporation to manufacture vaccines and pharmaceuticals",
+      "stance": "supports",
+      "evidence": ["Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis."],
       "explicitness": "explicit"
     },
     {
@@ -285,25 +309,31 @@
       "explicitness": "explicit"
     },
     {
+      "label": "Minimum 4 hours of daily care in long-term care",
+      "stance": "supports",
+      "evidence": ["Implementing evidence-based national standards of care that are tied to funding, including a minimum 4 hours of daily care."],
+      "explicitness": "explicit"
+    },
+    {
       "label": "Eliminating tuition fees for post-secondary education",
       "stance": "supports",
       "evidence": ["Eliminating tuition fees and administrative fees by working in collaboration with provincial governments."],
       "explicitness": "explicit"
     },
     {
-      "label": "Eliminating student debt through 0% interest on student loans",
+      "label": "Eliminating student debt through 0% interest rates",
       "stance": "supports",
       "evidence": ["Eliminating student debt through 0% interest rates for student loans, and the creation of debt relief and forgiveness programs."],
       "explicitness": "explicit"
     },
     {
-      "label": "Halting privatization of education",
+      "label": "Halting further privatization of education",
       "stance": "supports",
       "evidence": ["Measures to halt further privatization of education."],
       "explicitness": "explicit"
     },
     {
-      "label": "Universal affordable child care",
+      "label": "Universal non-profit child care",
       "stance": "supports",
       "evidence": ["Ensuring federal funding provides high-quality, accessible, affordable, non-profit universal services.", "Establishing a law which will protect childcare by enshrining it in legislation, with a Canadian Early Childhood Learning and Care Act – to be a cornerstone of Canada, like the Canada Health Act."],
       "explicitness": "explicit"
@@ -311,7 +341,7 @@
     {
       "label": "National strategy to eliminate poverty",
       "stance": "supports",
-      "evidence": ["Launching a national strategy to eliminate poverty in Canada, including:"],
+      "evidence": ["Launching a national strategy to eliminate poverty in Canada, including: i. A focus on the core priorities of income security, housing and social inclusion; ii. A clear definition and measurement of poverty;"],
       "explicitness": "explicit"
     },
     {
@@ -321,21 +351,33 @@
       "explicitness": "explicit"
     },
     {
-      "label": "National housing strategy for secure, adequate, affordable housing",
+      "label": "National affordable housing strategy",
       "stance": "supports",
       "evidence": ["Implementing a national strategy to ensure secure, adequate, accessible and affordable housing for Canadians in partnership with provinces, municipalities, Indigenous communities, nonprofit and private sector housing providers and civil society organizations, including those that represent groups in need of adequate housing."],
       "explicitness": "explicit"
     },
     {
-      "label": "Strengthening Employment Insurance",
+      "label": "Social and cooperative housing support",
       "stance": "supports",
-      "evidence": ["Restoring the integrity of the EI program by amending the Employment Insurance Act with the following concrete measures:", "Eliminate the two-week waiting period;", "Bring the eligibility threshold back to a minimum of 360 working hours, regardless of the unemployment rate in the applicant's area;", "Increase the benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period"],
+      "evidence": ["Supporting social and cooperative housing, in cooperation with all levels of government."],
       "explicitness": "explicit"
     },
     {
-      "label": "Maintaining universality of Old Age Security (OAS)",
+      "label": "Employment Insurance reform including eliminating two-week waiting period",
+      "stance": "supports",
+      "evidence": ["Restoring the integrity of the EI program by amending the Employment Insurance Act with the following concrete measures: i. Eliminate the two-week waiting period; ii. Bring the eligibility threshold back to a minimum of 360 working hours, regardless of the unemployment rate in the applicant's area; iii. Increase the benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period;"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Universality of Old Age Security and Guaranteed Income Supplement",
       "stance": "supports",
       "evidence": ["Maintaining the universality of Old Age Security (OAS) and increasing funding for the Guaranteed Income Supplement (GIS)."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Prohibition of death penalty reinstatement",
+      "stance": "opposes",
+      "evidence": ["Prohibiting any reinstatement of the death penalty."],
       "explicitness": "explicit"
     },
     {
@@ -345,25 +387,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Handgun ban",
+      "label": "Enabling municipal and provincial handgun bans",
       "stance": "supports",
       "evidence": ["Stopping the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns."],
       "explicitness": "explicit"
     },
     {
-      "label": "Prohibiting reinstatement of the death penalty",
-      "stance": "opposes",
-      "evidence": ["Prohibiting any reinstatement of the death penalty."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Ending racial profiling",
-      "stance": "supports",
-      "evidence": ["Ending racial profiling and cancelling measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Repealing the Anti-Terrorism Act",
+      "label": "Ending racial profiling and cancelling Anti-Terrorism Act provisions",
       "stance": "supports",
       "evidence": ["Ending racial profiling and cancelling measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens."],
       "explicitness": "explicit"
@@ -375,13 +405,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Israel-Palestine: ending Israeli occupation and supporting two-state solution",
+      "label": "Two-state solution for Israel-Palestine with end to occupation",
       "stance": "supports",
       "evidence": ["Working with partners for peace in Israel and Palestine, respecting UN resolutions and international law, supporting peaceful co-existence in viable, independent states with agreed-upon borders, an end to Israeli occupation of Palestinian land, and an end to violence targeting civilians."],
       "explicitness": "explicit"
     },
     {
-      "label": "Suspending bilateral arms trade with Israel",
+      "label": "Suspending arms trade with Israel until Palestinian rights upheld",
       "stance": "supports",
       "evidence": ["Suspending the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld."],
       "explicitness": "explicit"
@@ -395,13 +425,7 @@
     {
       "label": "Nuclear disarmament",
       "stance": "supports",
-      "evidence": ["Actively supporting international efforts to promote nuclear disarmament."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Opposing nuclear arms build-up and ballistic missile defence",
-      "stance": "opposes",
-      "evidence": ["Standing against nuclear arms build-up and rejecting any ballistic missile defence program."],
+      "evidence": ["Actively supporting international efforts to promote nuclear disarmament.", "Standing against nuclear arms build-up and rejecting any ballistic missile defence program."],
       "explicitness": "explicit"
     },
     {
@@ -411,31 +435,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Peace-keeping as primary military priority",
+      "label": "Prioritizing peace operations for Canadian armed forces",
       "stance": "supports",
-      "evidence": ["Promoting peace building and peacekeeping as our military priorities and participating only in United Nations (UN) mandated operations.", "Peace building will be the top military priority of a New Democrat government."],
+      "evidence": ["Affirming that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies.", "Prioritizing peace operations for each of our armed forces."],
       "explicitness": "explicit"
     },
     {
-      "label": "Parliamentary vote required for military intervention",
+      "label": "Subjecting military interventions to Parliamentary vote",
       "stance": "supports",
       "evidence": ["Subjecting any proposed military intervention to a Parliamentary vote."],
       "explicitness": "explicit"
     },
     {
-      "label": "Prioritizing permanent immigration over temporary worker programs",
-      "stance": "supports",
-      "evidence": ["A Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Moratorium on deportations of non-status workers",
-      "stance": "supports",
-      "evidence": ["Implementing a regularization program that would allow for a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated through a transparent and impartial appeal process."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Family reunification as main immigration priority",
+      "label": "Prioritizing family reunification in immigration policy",
       "stance": "supports",
       "evidence": ["Promoting the reunification of families as the main priority of the Canadian immigration policy while respecting the diversity of family models according to the Charter of Rights and Freedoms."],
       "explicitness": "explicit"
@@ -447,25 +459,31 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Not negotiating investor-state dispute resolution in trade agreements",
+      "label": "Prioritizing permanent immigration over temporary worker programs",
+      "stance": "supports",
+      "evidence": ["A Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Investor-state dispute resolution mechanisms excluded from trade agreements",
       "stance": "opposes",
       "evidence": ["Not negotiating investor-state dispute resolution mechanisms into trade agreements, consistent with the policy of the Labor government and party of Australia."],
       "explicitness": "explicit"
     },
     {
-      "label": "Net neutrality",
+      "label": "Net neutrality protection",
       "stance": "supports",
       "evidence": ["Retaining Canada's strong net neutrality regime and rejecting all attempts to weaken net neutrality in Canada."],
       "explicitness": "explicit"
     },
     {
-      "label": "Parliamentary vote to ratify trade agreements",
+      "label": "Enforceable human rights and environmental standards in trade agreements",
       "stance": "supports",
-      "evidence": ["Subjecting all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process."],
+      "evidence": ["Promoting trade agreements that include enforceable standards for human, workers' and women's rights and environmental sustainability, and that protect public services."],
       "explicitness": "explicit"
     },
     {
-      "label": "Proportional representation electoral reform",
+      "label": "Mixed member proportional representation electoral reform",
       "stance": "supports",
       "evidence": ["Reforming Canada's electoral system through mixed member proportional representation."],
       "explicitness": "explicit"
@@ -477,15 +495,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Abolishing the Senate",
+      "label": "Abolishing the unelected Senate",
       "stance": "supports",
       "evidence": ["Abolishing the unelected and unnecessary Senate."],
       "explicitness": "explicit"
     },
     {
-      "label": "Honouring fixed election dates",
+      "label": "Indigenous self-government and land claims",
       "stance": "supports",
-      "evidence": ["Honouring fixed election dates unless government is clearly defeated in a non-confidence motion."],
+      "evidence": ["Working with First Nations, Inuit and Métis peoples to implement self-government.", "Establishing new procedures for land claims that respect Indigenous title and that are independent, efficient, just and equitable."],
       "explicitness": "explicit"
     },
     {
@@ -495,57 +513,33 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Indigenous right to self-government",
-      "stance": "supports",
-      "evidence": ["The inherent right to self-government and rights established in Treaties.", "Working with First Nations, Inuit and Métis peoples to implement self-government."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Implementing MMIWG Calls to Justice",
+      "label": "Coordinated federal response to violence against Indigenous women and girls",
       "stance": "supports",
       "evidence": ["Calling on the government to develop a coordinated federal response to violence against Indigenous Women, Girls, and Two-Spirit peoples including immediately adopting and implementing all 231 Calls for Justice from the Final Report of the National Inquiry into Missing and Murdered Indigenous Women and Girls."],
       "explicitness": "explicit"
     },
     {
-      "label": "Guaranteed abortion access as fully funded medical procedure",
+      "label": "Guaranteed funded access to abortion",
       "stance": "supports",
       "evidence": ["Guaranteeing that abortion is a fully funded, universally accessible medical procedure, and protecting the personal safety of physicians, personnel and patients at abortion clinics."],
       "explicitness": "explicit"
     },
     {
-      "label": "Comprehensive reproductive health policy",
-      "stance": "supports",
-      "evidence": ["Establishing a comprehensive policy on reproductive health."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Free access to menstrual products and contraception",
-      "stance": "supports",
-      "evidence": ["Establishing a health subsidy to the provinces for free access to menstrual products and contraception."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Same-sex marriage rights protection",
+      "label": "Protection of same-sex marriage and spousal benefits",
       "stance": "supports",
       "evidence": ["Halting any rollback of achieved rights, including spousal benefits and same-sex marriage."],
       "explicitness": "explicit"
     },
     {
-      "label": "Gender identity and expression as protected grounds in the Canadian Human Rights Act",
+      "label": "Gender identity and expression as protected grounds under Human Rights Act",
       "stance": "supports",
       "evidence": ["Including gender identity and expression as prohibited grounds for discrimination in the Canadian Human Rights Act."],
       "explicitness": "explicit"
     },
     {
-      "label": "Non-binary gender option on federal identification documents",
+      "label": "Non-binary gender option on federal identification",
       "stance": "supports",
       "evidence": ["Ensuring gender-appropriate federal identification documents, including a nonbinary gender option, are available and easily accessible; and, eliminating requirements for individuals to possess gender markers on their identification documents in order to board aircrafts, in order to allow provinces the freedom to remove gender completely on ID they issue."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Strengthening laws against hate crimes and hate propaganda",
-      "stance": "supports",
-      "evidence": ["Strengthening laws against hate propaganda and hate crimes."],
       "explicitness": "explicit"
     },
     {
@@ -555,27 +549,21 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Whistleblower protections for public employees",
-      "stance": "supports",
-      "evidence": ["Whistleblower laws that protect public employees reporting unethical practices."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Stopping the revolving door between politics and corporate lobbying",
-      "stance": "supports",
-      "evidence": ["Laws to stop the \"revolving door\" between political life, the public service, and corporate lobbying."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Protecting independence of the CBC/SRC and eliminating private advertising",
+      "label": "Protecting CBC/SRC independence with increased public funding",
       "stance": "supports",
       "evidence": ["Protecting the independence of the CBC/SRC by increasing public funding with the goal of eventually eliminating private advertising."],
       "explicitness": "explicit"
     },
     {
-      "label": "Publicly owned telecommunications crown corporation for internet access",
+      "label": "Publicly owned telecommunications crown corporation",
       "stance": "supports",
       "evidence": ["The creation of a publicly owned telecommunications crown corporation with the mandate to increase access to internet and cell phone service at affordable prices across the country."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Limiting foreign ownership of Canadian media",
+      "stance": "supports",
+      "evidence": ["Limiting the foreign ownership of Canadian media and telecommunications industries."],
       "explicitness": "explicit"
     },
     {
@@ -585,141 +573,81 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Limiting foreign ownership of Canadian media and telecommunications",
+      "label": "Whistleblower protections for public employees",
       "stance": "supports",
-      "evidence": ["Limiting the foreign ownership of Canadian media and telecommunications industries."],
+      "evidence": ["Whistleblower laws that protect public employees reporting unethical practices."],
       "explicitness": "explicit"
     },
     {
-      "label": "Restricting cross-media ownership and protecting against media concentration",
+      "label": "Laws to stop revolving door between politics and corporate lobbying",
       "stance": "supports",
-      "evidence": ["Restricting cross-media ownership and protecting against media concentration while accounting for regional realities."],
+      "evidence": ["Laws to stop the \"revolving door\" between political life, the public service, and corporate lobbying."],
       "explicitness": "explicit"
     },
     {
-      "label": "Stopping militarisation of development aid",
+      "label": "Recognizing Quebec's national character and asymmetrical federalism",
       "stance": "supports",
-      "evidence": ["Stopping the militarisation of development aid."],
+      "evidence": ["Affirming asymmetrical federalism, recognizing Quebec's need for appropriate tools to meet its unique challenges.", "Recognizing Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction."],
       "explicitness": "explicit"
     },
     {
-      "label": "Funding for global maternal health including safe abortion access",
-      "stance": "supports",
-      "evidence": ["Supporting funding through initiatives for global maternal mortality reduction that include funds for contraception and for the provision of safe abortion, as well as trained providers for contraception, abortion and pregnancy/childbirth care."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Ensuring Canadian companies operate abroad by same standards as in Canada",
-      "stance": "supports",
-      "evidence": ["Ensuring Canadian companies operate abroad under the same regulations they are held to in Canada ethically, socially and environmentally."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Quebec's right to asymmetrical federalism and withdrawal from federal programs",
-      "stance": "supports",
-      "evidence": ["Affirming asymmetrical federalism, recognizing Quebec's need for appropriate tools to meet its unique challenges.", "Recognizing that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Environmental rights enshrined in law",
-      "stance": "supports",
-      "evidence": ["The right of present and future generations of Canadians to a healthy environment.", "The federal government's duty to protect the environment."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Protecting health and safety of sex-trade workers",
-      "stance": "supports",
-      "evidence": ["Protecting the health and safety of sex-trade workers."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Crown Corporation to manufacture vaccines and pharmaceuticals",
-      "stance": "supports",
-      "evidence": ["Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Mental health and substance use services through universal public healthcare",
-      "stance": "supports",
-      "evidence": ["Making mental health and substance use healthcare services available to everyone in Canada through our universal, public healthcare system."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Reestablishing a Crown Corporation for vaccine and pharmaceutical manufacturing",
-      "stance": "supports",
-      "evidence": ["Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Balancing budgets with short-term deficits only for severe downturns",
-      "stance": "supports",
-      "evidence": ["Balancing budgets and confining short-term deficits to severe economic downturns and national security emergencies."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Parliamentary Budget Officer autonomy",
-      "stance": "supports",
-      "evidence": ["The autonomy of the Parliamentary Budget Officer."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Ensuring Canadian currency independence and opposing a common North American currency",
-      "stance": "opposes",
-      "evidence": ["A Canadian currency and opposing moves toward a common North American currency."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Cooperative and social economy enterprises",
-      "stance": "supports",
-      "evidence": ["Supporting cooperatives and social economy initiatives, including through working with regional development agencies to build new tools and models.", "Establishing a ministry of Cooperative and Community Economic Development."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Comprehensive Canadians with Disabilities Act",
+      "label": "Comprehensive disability rights legislation (Canadians with Disabilities Act)",
       "stance": "supports",
       "evidence": ["The creation and implementation of a comprehensive Canadians with Disabilities Act (CDA). Developed with broad and meaningful consultation with people living with disabilities and their families and other stakeholders, the Act will eliminate barriers and promote accessibility, effective participation, and equality of opportunity for persons living with disabilities."],
       "explicitness": "explicit"
     },
     {
-      "label": "Airline Passenger Bill of Rights",
+      "label": "Supporting development aid for global maternal health including contraception and safe abortion",
       "stance": "supports",
-      "evidence": ["Protecting the travelling public by enacting an Airline Passenger Bill of Rights."],
+      "evidence": ["Supporting funding through initiatives for global maternal mortality reduction that include funds for contraception and for the provision of safe abortion, as well as trained providers for contraception, abortion and pregnancy/childbirth care."],
       "explicitness": "explicit"
     },
     {
-      "label": "Capping excessive interest rates on credit cards and consumer credit",
-      "stance": "supports",
-      "evidence": ["Granting federal financial regulators the power to identify and cap excessive interest rates on credit cards, store cards, alternative financial service loans and other forms of consumer credit."],
+      "label": "Stopping militarisation of development aid",
+      "stance": "opposes",
+      "evidence": ["Stopping the militarisation of development aid."],
       "explicitness": "explicit"
     },
     {
-      "label": "Providing substantive support to workers transitioning to cleaner energy",
+      "label": "Making mental health and substance use services universal",
       "stance": "supports",
-      "evidence": ["Providing substantive support to workers in the transition to a cleaner energy economy."],
+      "evidence": ["Making mental health and substance use healthcare services available to everyone in Canada through our universal, public healthcare system."],
       "explicitness": "explicit"
     },
     {
-      "label": "Supporting renewable energy cooperatives",
+      "label": "Free menstrual products and contraception health subsidy",
       "stance": "supports",
-      "evidence": ["Providing substantive support to renewable energy co-operatives in recognition of the role they can play in tackling climate change."],
+      "evidence": ["Establishing a health subsidy to the provinces for free access to menstrual products and contraception."],
       "explicitness": "explicit"
     },
     {
-      "label": "Adhering to international climate agreements with binding regulations",
+      "label": "Parliamentary oversight of Canadian arms exports",
       "stance": "supports",
-      "evidence": ["Adhering to international agreements to reverse climate change, including those with binding regulations."],
+      "evidence": ["Creating Parliamentary Committee oversight of Canadian arms exports in which no party has a majority."],
       "explicitness": "explicit"
     },
     {
-      "label": "Demanding environmental standards in all trade agreements",
+      "label": "Subjecting international trade agreements to Parliamentary ratification",
       "stance": "supports",
-      "evidence": ["Demanding environmental standards in all trade agreements to which Canada is a signatory."],
+      "evidence": ["Subjecting all proposed international international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process."],
       "explicitness": "explicit"
     },
     {
-      "label": "Just transition to clean energy for workers and communities",
+      "label": "Regulating flow of international capital and reducing financial speculation",
       "stance": "supports",
-      "evidence": ["Ensuring a just transition to a cleaner energy supply, for workers and communities."],
+      "evidence": ["Regulating the flow of international capital and reducing financial speculation."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Protecting privacy and personal data through stronger Privacy Commissioner powers",
+      "stance": "supports",
+      "evidence": ["Increasing the powers of the Privacy Commissioner to protect identity and personal data."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposing common North American currency",
+      "stance": "opposes",
+      "evidence": ["A Canadian currency and opposing moves toward a common North American currency."],
       "explicitness": "explicit"
     }
   ]

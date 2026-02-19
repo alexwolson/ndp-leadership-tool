@@ -11,7 +11,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Bring private land into public ownership for affordable housing",
+      "label": "Expand public land ownership for affordable housing",
       "stance": "supports",
       "evidence": [
         "Bring more private land into public ownership for the construction of non-profit, affordable homes. Prioritize the land close to rapid public transit."
@@ -19,7 +19,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Use public funds for affordable homes rather than luxury investor units",
+      "label": "Use public funds for affordable housing, not luxury units",
       "stance": "supports",
       "evidence": [
         "Use public funds to build homes ordinary people can actually afford — not luxury units for investors."
@@ -35,7 +35,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Modernize zoning to allow gentle density (duplexes, triplexes)",
+      "label": "Zoning reform for gentle density (duplexes, triplexes)",
       "stance": "supports",
       "evidence": [
         "Modernize zoning to allow duplexes, triplexes, and gentle density in every community."
@@ -43,7 +43,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Indigenous Housing Strategy for urban, rural, and northern communities",
+      "label": "Indigenous housing strategy",
       "stance": "supports",
       "evidence": [
         "Invest in housing in Indigenous communities and in an Indigenous Housing Strategy for urban, rural, and northern communities."
@@ -51,7 +51,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Require Canadian materials (steel, cement, lumber) in federal housing construction",
+      "label": "Canadian materials requirement for housing construction",
       "stance": "supports",
       "evidence": [
         "Use Canadian steel, cement, lumber, and manufactured products."
@@ -59,7 +59,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Tie federal housing dollars to prevailing wages and apprenticeship requirements",
+      "label": "Prevailing wages and labour standards tied to federal housing funds",
       "stance": "supports",
       "evidence": [
         "Tie all federal housing dollars to prevailing wages, apprenticeship requirements, and strong labour standards."
@@ -67,23 +67,23 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Establish regional prefab plants and expand skilled trades training",
+      "label": "Regional prefab plants for local job creation",
       "stance": "supports",
       "evidence": [
-        "Establish regional prefab plants to create local jobs.Train tens of thousands of young workers for careers in the skilled trades and restore the Apprenticeship Completion Grant and the Apprenticeship Incentive Grant."
+        "Establish regional prefab plants to create local jobs."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Restore Apprenticeship Completion Grant and Apprenticeship Incentive Grant",
+      "label": "Skilled trades training and restoration of apprenticeship grants",
       "stance": "supports",
       "evidence": [
-        "restore the Apprenticeship Completion Grant and the Apprenticeship Incentive Grant."
+        "Train tens of thousands of young workers for careers in the skilled trades and restore the Apprenticeship Completion Grant and the Apprenticeship Incentive Grant."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Ban corporate landlords from buying affordable apartment buildings and starter homes",
+      "label": "Ban corporate landlords from buying affordable apartments and starter homes",
       "stance": "supports",
       "evidence": [
         "Ban big corporate landlords from buying affordable apartment buildings and starter homes when they hit the market."
@@ -91,7 +91,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support non-profits and co-ops to acquire affordable housing buildings",
+      "label": "Support non-profits and co-ops to acquire housing stock",
       "stance": "supports",
       "evidence": [
         "Support non-profits, co-ops, and community housing providers to acquire those buildings instead — keeping them affordable forever."
@@ -99,7 +99,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End federal subsidies and CMHC backing for landlords who renovict or price-gouge",
+      "label": "End federal subsidies for landlords who renovict or price-gouge",
       "stance": "supports",
       "evidence": [
         "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
@@ -107,7 +107,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ban rent-fixing algorithms and AI tools used by landlords to coordinate rent hikes",
+      "label": "Ban rent-fixing algorithms and AI tools used by landlords",
       "stance": "supports",
       "evidence": [
         "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
@@ -115,7 +115,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Restore one-step union certification",
+      "label": "One-step union certification",
       "stance": "supports",
       "evidence": [
         "Restore one-step union certification to make it easier for workers to organize."
@@ -123,7 +123,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Crack down on union-busting tactics",
+      "label": "Cracking down on union-busting",
       "stance": "supports",
       "evidence": [
         "Crack down on union-busting tactics."
@@ -139,7 +139,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Fair pay standards on government contracts and sectoral bargaining",
+      "label": "Fair pay standards on government contracts",
       "stance": "supports",
       "evidence": [
         "Deliver bigger paycheques by setting fair pay standards on government contracts and expanding sectoral bargaining so whole sectors can negotiate better wages."
@@ -147,7 +147,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Require worker seats on corporate boards",
+      "label": "Sectoral bargaining expansion",
+      "stance": "supports",
+      "evidence": [
+        "expanding sectoral bargaining so whole sectors can negotiate better wages."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Worker seats on corporate boards",
       "stance": "supports",
       "evidence": [
         "Require worker seats on corporate boards to ensure frontline workers have real influence over decisions that impact their jobs and pay."
@@ -171,15 +179,23 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Equal rights and protections for all workers regardless of status",
+      "label": "Equal pay for equal work across all workers",
       "stance": "supports",
       "evidence": [
-        "End divide-and-conquer tactics by guaranteeing equal rights, protections, and status for all workers."
+        "Stop the race to the bottom by ensuring equal, fair pay for everyone doing the same work."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Employer must prove inability to find Canadian workers before using foreign worker program",
+      "label": "Employer accountability for exploiting workers to drive down wages",
+      "stance": "supports",
+      "evidence": [
+        "Protect wages by holding employers accountable so no one can be exploited to drive down pay."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Union verification of Temporary Foreign Worker hiring process",
       "stance": "supports",
       "evidence": [
         "Keep jobs fair by requiring employers to prove they can't find qualified Canadian workers, with unions verifying the process."
@@ -187,7 +203,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Federal job guarantee / full employment commitment",
+      "label": "Federal job guarantee / full employment program",
       "stance": "supports",
       "evidence": [
         "If you're ready to work, there will be a place for you — building homes, caring for others, restoring the environment, or strengthening our communities."
@@ -195,16 +211,23 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Union-backed jobs with good wages as the standard for public spending",
+      "label": "Union-backed jobs as a floor for wages and working conditions",
       "stance": "supports",
       "evidence": [
-        "Raise the floor for everyone with good, union-backed jobs that lift wages and working conditions.",
+        "Raise the floor for everyone with good, union-backed jobs that lift wages and working conditions."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Conditionality of public dollars on protecting Canadian jobs",
+      "stance": "supports",
+      "evidence": [
         "Every public dollar comes with strings attached: corporations must protect Canadian jobs and treat workers with respect."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Transform Bank of Canada mandate to prioritize full employment over inflation",
+      "label": "Reform Bank of Canada mandate to prioritize full employment",
       "stance": "supports",
       "evidence": [
         "Transform the Bank of Canada's mandate to focus on full employment and creating good, well-paid jobs, not just protecting investors from inflation."

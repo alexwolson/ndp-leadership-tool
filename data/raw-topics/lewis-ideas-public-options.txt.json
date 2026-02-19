@@ -3,7 +3,7 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Public grocery option to cut food costs",
+      "label": "Public option for groceries",
       "stance": "supports",
       "evidence": [
         "A low-cost public alternative to the big grocery chains. By using a high volume, warehouse style model with subsidized rent and utilities, and backed up by networked local and regional food hubs to bring in local foods, grocery costs could be cut by as much as 30-40%."
@@ -27,7 +27,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Postal banking services",
+      "label": "Postal banking",
       "stance": "supports",
       "evidence": [
         "Banking services through the post office like France and Italy so all Canadians have access to affordable accounts, financial services and loans. Postal banking breaks the payday lenders' monopoly, keeps more money in the local economy and protects the most vulnerable."
@@ -38,7 +38,7 @@
       "label": "Public pharmaceutical manufacturer (Connaught 2.0)",
       "stance": "supports",
       "evidence": [
-        "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
+        "Canada once had a world-renowned public pharmaceutical company, Connaught Labs, until it was privatized by Brian Mulroney's government. We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
       ],
       "explicitness": "explicit"
     },
@@ -51,19 +51,18 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Breaking up corporate monopolies in groceries, telecom, and banking",
-      "stance": "supports",
+      "label": "Opposition to corporate monopolies and price gouging",
+      "stance": "opposes",
       "evidence": [
-        "It's time to take the power back from the price-fixing corporate cartels that have a stranglehold on our economy and put it in the hands of the people.",
-        "In so many sectors of our economy, the market is failing us. While families are forced to choose between groceries and rent, three grocery giants dominate our food system and make billions in profits. Three big telecom companies monopolize our phone and internet plans. Five big banks control our financial services sector."
+        "It's time to take the power back from the price-fixing corporate cartels that have a stranglehold on our economy and put it in the hands of the people."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Use of federal lands for public housing construction",
+      "label": "Use of federal lands for housing construction",
       "stance": "supports",
       "evidence": [
-        "cutting costs and speeding construction by using federal lands where appropriate, adopting modular and pre-fab designs, and using scalable, repeatable construction techniques to speed delivery."
+        "cutting costs and speeding construction by using federal lands where appropriate"
       ],
       "explicitness": "explicit"
     },
@@ -76,7 +75,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Reducing reliance on multinational pharma and foreign supply chains",
+      "label": "Reducing reliance on foreign pharmaceutical supply chains",
       "stance": "supports",
       "evidence": [
         "rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."

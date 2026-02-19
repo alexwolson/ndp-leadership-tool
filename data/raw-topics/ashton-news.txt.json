@@ -11,23 +11,15 @@
       "explicitness": "implied"
     },
     {
-      "label": "Opposing Trump's threats to Canadian sovereignty",
-      "stance": "supports",
-      "evidence": [
-        "When Donald Trump shares delusional maps from the Oval Office, showing the American flag covering Canada, Greenland, and Venezuela, it is more than a warning sign. It's aggression. These kinds of actions are dangerous, direct, and need serious response. Canada stands with Denmark, with the people of Greenland, with our allies, and with our NATO..."
-      ],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Proportional representation / electoral reform",
       "stance": "supports",
       "evidence": [
-        "I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard and represented in our elections. With democracy under threat around the world – including in Canada – we must urgently address the deficiencies that are eroding confidence..."
+        "Every Vote Should Count, That's Why Canada Needs Proportional Representation I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard and represented in our elections. With democracy under threat around the world – including in Canada – we must urgently address the deficiencies that are eroding confidence..."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Limiting excessive CEO pay",
+      "label": "Limiting CEO pay",
       "stance": "supports",
       "evidence": [
         "Wages haven't kept up, rents and groceries are through the roof, and people are being told to tighten their belts. Meanwhile, a small group of CEOs are paying themselves millions – sometimes hundreds of times more than the people who actually make their..."
@@ -35,7 +27,7 @@
       "explicitness": "implied"
     },
     {
-      "label": "Acknowledging climate crisis as real and urgent",
+      "label": "Addressing the climate crisis",
       "stance": "supports",
       "evidence": [
         "Let's be clear: the climate crisis is real, and in Canada, it's workers who are paying the price. From record wildfires and the current floods in British Columbia, to devastating floods in Quebec, to infrastructure failures that have cut communities off from the rest of the country, extreme weather is no longer a future threat. It is a lived reality..."
@@ -43,10 +35,26 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Addressing violence against women",
+      "label": "Defending Canadian sovereignty against U.S. annexation threats",
       "stance": "supports",
       "evidence": [
-        "Today, we honour the fourteen young women whose lives were stolen at École Polytechnique in Montréal on December 6, 1989, only because they were women. It was a violent act of misogyny. We say their names. We carry their memory. And we face the reality that violence against women—especially Black, Indigenous, racialized, disabled, 2SLGBTQ+, and..."
+        "When Donald Trump shares delusional maps from the Oval Office, showing the American flag covering Canada, Greenland, and Venezuela, it is more than a warning sign. It's aggression. These kinds of actions are dangerous, direct, and need serious response. Canada stands with Denmark, with the people of Greenland, with our allies, and with our NATO..."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to corporate welfare without worker protections",
+      "stance": "opposes",
+      "evidence": [
+        "What's happening at Algoma Steel is exactly what's wrong with this country: big corporations get money from the government while workers are left to fend for themselves.   A thousand steelworkers are being thrown out of their jobs while the federal and provincial governments keep shovelling public money into the pockets of corporate executives..."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public housing / reducing role of real-estate investors and corporate landlords",
+      "stance": "supports",
+      "evidence": [
+        "Canada's housing crisis is not an accident— the ruling class engineered it. It is the result of chronic underfunding, real-estate investors, corporate landlords, and decades of political decisions that put profits ahead of people. It is a class war.   Foreign investors and speculators have been allowed to run wild while families get pushed out of..."
       ],
       "explicitness": "implied"
     },
@@ -59,20 +67,12 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Opposing corporate welfare while workers face layoffs",
+      "label": "Action on violence against women, including marginalized groups",
       "stance": "supports",
       "evidence": [
-        "What's happening at Algoma Steel is exactly what's wrong with this country: big corporations get money from the government while workers are left to fend for themselves. A thousand steelworkers are being thrown out of their jobs while the federal and provincial governments keep shovelling public money into the pockets of corporate executives..."
+        "we face the reality that violence against women—especially Black, Indigenous, racialized, disabled, 2SLGBTQ+, and..."
       ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Opposing real estate investors and corporate landlords driving housing crisis",
-      "stance": "supports",
-      "evidence": [
-        "Canada's housing crisis is not an accident— the ruling class engineered it. It is the result of chronic underfunding, real-estate investors, corporate landlords, and decades of political decisions that put profits ahead of people. It is a class war. Foreign investors and speculators have been allowed to run wild while families get pushed out of..."
-      ],
-      "explicitness": "explicit"
+      "explicitness": "implied"
     }
   ]
 }

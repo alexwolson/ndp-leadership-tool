@@ -1,64 +1,59 @@
 {
   "issues": [
     {
-      "id": "non-market-housing-supply",
-      "problem": "Scaling up non-market housing",
-      "context": "Canada's housing shortage is broadly acknowledged, but candidates diverge sharply on the primary mechanism — from dedicated public builders and banning corporate landlords to emergency declarations that unlock federal land and coordination powers."
+      "id": "housing-supply-mechanism",
+      "problem": "How to fix housing affordability",
+      "context": "Every candidate agrees housing is unaffordable, but they differ sharply on the primary mechanism: some prioritize banning or taxing corporate landlords and speculators, others centre a new public builder at massive scale, and others frame the crisis as requiring an emergency declaration to unlock federal coordination powers."
     },
     {
-      "id": "rent-control-tenant-protection",
-      "problem": "Rent control and tenant power",
-      "context": "With rents rising sharply in major cities, candidates differ on whether and how to cap rents federally — ranging from national rent caps backed by anti-renoviction legislation to banning rent-fixing algorithms to broader corporate control restrictions."
+      "id": "fossil-fuel-transition-pace",
+      "problem": "Speed and scope of fossil fuel phaseout",
+      "context": "Candidates diverge on whether to approve new pipelines and LNG infrastructure during the transition. Some call for an immediate halt to all new fossil fuel approvals, while others focus on ending subsidies and supporting worker transitions without ruling out new projects."
     },
     {
-      "id": "fossil-fuel-infrastructure",
-      "problem": "New fossil fuel infrastructure approvals",
-      "context": "Whether the federal government should approve new pipelines, LNG terminals, and offshore oil projects is a live flashpoint. Candidates range from blanket prohibitions on new approvals to consent-based Indigenous rights frameworks to clean energy investment without explicit moratoriums."
+      "id": "worker-power-mechanisms",
+      "problem": "Strengthening workers vs. employers",
+      "context": "While all candidates support unions, they differ on the specific mechanisms: proposals range from sectoral bargaining and worker seats on corporate boards, to a National Worker Ownership Fund giving employees the right to buy their workplaces, to reforming the Bank of Canada's mandate to target full employment."
     },
     {
       "id": "public-ownership-expansion",
-      "problem": "Public ownership to fix broken markets",
-      "context": "Candidates diverge sharply on whether to build new public enterprises as a direct counter to corporate monopolies — from an expansive suite of public grocers, telecoms, and pharma manufacturers to postal banking alone to concentrating new public ownership only in housing and energy."
+      "problem": "Role of public enterprise in the economy",
+      "context": "Candidates split on whether to create new public enterprises to compete with corporate monopolies — including public grocery stores, telecom providers, and a pharmaceutical manufacturer — versus focusing public investment on housing and infrastructure without new Crown corporations in consumer markets."
     },
     {
-      "id": "wealth-and-capital-taxation",
-      "problem": "Taxing wealth and capital gains",
-      "context": "All candidates support higher taxes on the wealthy, but the specific mechanisms and aggressiveness differ — from annual wealth taxes and inheritance taxes to 80% marginal rates above $1M to closing loopholes and treating capital gains as ordinary income."
+      "id": "wealth-and-tax-policy",
+      "problem": "Taxing the wealthy and corporations",
+      "context": "All candidates favour higher taxes on the rich, but differ on the instruments: options include a progressive wealth tax, an inheritance tax, treating capital gains as employment income, an 80% marginal income tax rate over $1 million, or a windfall profits tax on fossil fuel companies specifically."
     },
     {
-      "id": "union-rights-and-labour-law",
-      "problem": "Strengthening union rights and coverage",
-      "context": "Candidates share pro-union values but differ on which legal levers to pull — one-step certification, sectoral bargaining, and worker board seats versus gig worker rights and buyout provisions versus minimum wage floors and scab labour bans."
+      "id": "migrant-worker-rights",
+      "problem": "Migrant workers and immigration system",
+      "context": "Candidates differ on the right framework for migrant labour: some call for repealing the Temporary Foreign Worker Program and replacing it with open permits and a path to permanency, while others advocate for a single-tier immigration system based on permanent residency, and others set numerical targets for annual immigration levels."
     },
     {
-      "id": "federal-job-guarantee",
-      "problem": "Federal job guarantee or employment floor",
-      "context": "Candidates differ on whether the federal government should guarantee employment directly. Approaches range from a full job guarantee paired with a Bank of Canada mandate change, to youth-focused job programs, to linking job creation to green investment rather than a federal employment floor."
+      "id": "climate-theory-of-change",
+      "problem": "Theory of change on climate",
+      "context": "Candidates disagree on the overarching climate strategy: a Green New Deal framing that links climate and economic crises with massive GDP-level public investment, a carbon market with binding targets, a jobs-first green economy built on worker transitions, or a community-scale, anti-growth regenerative approach."
     },
     {
-      "id": "clean-energy-transition-pace",
-      "problem": "Speed and scope of energy transition",
-      "context": "Beyond agreeing that fossil fuel subsidies should end, candidates diverge sharply on pace and scale — from a Green New Deal at 2% of GDP with windfall taxes on oil companies to binding GHG targets with a carbon market to redesigning the economy within planetary limits."
+      "id": "ai-and-technology-regulation",
+      "problem": "Governing AI and automation",
+      "context": "Candidates diverge on how aggressively to regulate artificial intelligence: some call for pausing AI data centre expansion and a humans-first AI policy to protect jobs, others emphasize employer accountability and union consent before AI deployment, and others frame AI primarily as a threat to planet and workers to be subordinated to public interest."
     },
     {
-      "id": "ai-and-automation-governance",
-      "problem": "Governing AI in the workplace",
-      "context": "Generative AI and algorithmic management are emerging as a live labour and housing issue. Candidates range from pausing AI data centre expansion and requiring worker consent before deployment to union involvement in AI decisions to banning rent-fixing algorithms specifically."
+      "id": "healthcare-expansion-scope",
+      "problem": "Expanding universal healthcare coverage",
+      "context": "All candidates support expanding medicare beyond hospital and doctor care, but differ on scope and mechanism: some propose truly universal head-to-toe coverage including vision, hearing, mental health, dental, and pharmacare under the Canada Health Act, while others prioritize a phased or cooperative approach with provinces."
     },
     {
-      "id": "electoral-reform",
-      "problem": "Proportional representation",
-      "context": "Electoral reform divides candidates on ambition and urgency — from explicit mixed-member proportional representation commitments with interim electoral cooperation to general PR support to silence on the issue in published platforms."
+      "id": "electoral-reform-and-cooperation",
+      "problem": "Electoral reform and inter-party strategy",
+      "context": "Candidates diverge on both the urgency of electoral reform and what to do in the meantime: some explicitly call for proportional representation and strategic cooperation with the Greens and Bloc until reform passes, while others support PR as a long-term goal without endorsing inter-party electoral deals."
     },
     {
-      "id": "post-secondary-costs",
-      "problem": "Eliminating post-secondary tuition and debt",
-      "context": "Post-secondary affordability is addressed differently — from eliminating all tuition and administrative fees with 0% interest on student debt to free education only for care workers and nurses to expanding trades apprenticeships rather than tackling university costs."
-    },
-    {
-      "id": "military-spending-and-nato",
-      "problem": "Defence spending and NATO commitments",
-      "context": "As pressure mounts to increase defence spending toward NATO's 2% GDP target, candidates differ — from explicit opposition to military spending increases to peacekeeping-first priorities with parliamentary vote requirements to caution about spending increases that come at the expense of public services."
+      "id": "ndp-party-rebuilding",
+      "problem": "How to rebuild the NDP",
+      "context": "Candidates offer distinct theories of party renewal: some emphasize shifting power and resources to grassroots Electoral District Associations and deepening ties with unions, others focus on re-democratizing the party's internal structures and returning to a class-based identity, and others prioritize broadening the coalition to include marginalized communities not currently reached."
     }
   ]
 }

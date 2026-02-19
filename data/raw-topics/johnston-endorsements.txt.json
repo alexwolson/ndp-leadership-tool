@@ -3,14 +3,6 @@
   "candidateId": "johnston",
   "topics": [
     {
-      "label": "Advocacy for Indigenous peoples at the federal level",
-      "stance": "supports",
-      "evidence": [
-        "Collectively, our support will give Tanille the strength and determination to speak on our behalf at the National Level."
-      ],
-      "explicitness": "implied"
-    },
-    {
       "label": "Advocacy for frontline healthcare workers",
       "stance": "supports",
       "evidence": [
@@ -27,18 +19,20 @@
       "explicitness": "implied"
     },
     {
-      "label": "Support for young people in politics",
+      "label": "Inclusion of young people in the party",
       "stance": "supports",
       "evidence": [
-        "I hate gatekeeping, and I want to foster a party that works for young people."
+        "I want to foster a party that works for young people."
       ],
       "explicitness": "implied"
     },
     {
-      "label": "Compassionate and progressive political approach",
+      "label": "Indigenous representation and leadership in federal politics",
       "stance": "supports",
       "evidence": [
-        "Tanille inspired me because of her compassionate and fearless politics. We need more voices like hers in our movement."
+        "The time is here to support our own as Great Leaders once advised us including Chief Dan George, George Manuel, Eugene Steinhaur, Walter Deiter and Grand Chief Dave Courchene Sr.",
+        "Collectively, our support will give Tanille the strength and determination to speak on our behalf at the National Level. Our time is here! Time for an Indigenous Woman to lead the Federal NDP.",
+        "An Indigenous, young, woman's voice and perspective is what the NDP needs and the country needs to hear."
       ],
       "explicitness": "implied"
     }

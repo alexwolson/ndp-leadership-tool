@@ -2,80 +2,90 @@
   "candidateId": "johnston",
   "approaches": [
     {
-      "issueId": "fossil-fuel-infrastructure",
+      "issueId": "fossil-fuel-transition-pace",
       "summary": [
-        "Oppose pipelines rejected by BC and Coastal First Nations",
         "Rescind all tax breaks and subsidies for fossil fuel industries",
-        "Discourage bulk exports of unprocessed fossil fuels",
-        "Transition energy policy toward solar, wind, wave, and geothermal"
+        "Create a revenue-generating carbon market with binding GHG reduction targets",
+        "Invest in solar, wind, wave, and geothermal to replace fossil fuel dependence",
+        "Discourage bulk exports of unprocessed fossil fuels and LNG"
+      ]
+    },
+    {
+      "issueId": "worker-power-mechanisms",
+      "summary": [
+        "Set federal minimum wage at $20/hr, indexed to inflation",
+        "Ban scab labour in all federally regulated disputes",
+        "Require union consent before employers deploy AI or algorithmic management tools",
+        "Support workers forming unions and securing collective bargaining rights"
       ]
     },
     {
       "issueId": "public-ownership-expansion",
       "summary": [
-        "Create a publicly owned telecom crown corporation for affordable internet",
-        "Re-establish Canada Post banking as a publicly owned basic banking service",
-        "Establish a crown corporation to manufacture vaccines and pharmaceuticals",
-        "Halt all public-private partnerships for public service delivery"
+        "Create a publicly owned telecom Crown Corporation for affordable internet and cell service",
+        "Re-establish postal banking through Canada Post for all Canadians",
+        "Re-establish a Crown Corporation to manufacture vaccines, pharmaceuticals, and medical devices",
+        "Protect existing Crown corporations from privatization; halt all PPPs"
       ]
     },
     {
-      "issueId": "wealth-and-capital-taxation",
+      "issueId": "wealth-and-tax-policy",
       "summary": [
-        "Set 80% marginal income tax rate on earnings above $1 million",
-        "Apply 1% annual wealth tax on personal fortunes over $20 million",
+        "80% marginal income tax rate on personal income over $1 million",
+        "1% annual ultra-wealth tax on fortunes over $20 million",
         "Restore corporate tax rate to 18% and close offshore tax havens",
-        "Impose excess profit tax at double the rate during crises"
+        "Excess profit tax at double the normal rate during pandemics and disasters"
       ]
     },
     {
-      "issueId": "union-rights-and-labour-law",
+      "issueId": "migrant-worker-rights",
       "summary": [
-        "Set federal minimum wage at $20/hour indexed to inflation",
-        "Ban scab labour in all federally regulated disputes",
-        "Abolish unpaid internships across federal jurisdiction",
-        "Enshrine proactive pay equity in law"
+        "Prioritize permanent immigration pathways over temporary foreign worker programs",
+        "Set annual immigration levels at 1% of population for workforce and family needs",
+        "Make family reunification the primary priority of Canadian immigration policy"
       ]
     },
     {
-      "issueId": "clean-energy-transition-pace",
+      "issueId": "climate-theory-of-change",
       "summary": [
-        "Establish binding GHG reduction targets and clear regulatory standards",
-        "Create a revenue-generating carbon market tied to government-set targets",
-        "Invest in solar, wind, wave, and geothermal with clean energy sharing across provinces",
-        "Provide substantive transition support for workers leaving fossil fuel industries"
+        "Establish binding GHG targets backed by a revenue-generating carbon market",
+        "Invest in green economy job creation with union-priority transition support programs",
+        "Adopt \"Buy Clean\" procurement policy measuring full lifecycle carbon footprint",
+        "Adhere to international climate agreements including those with binding regulations"
       ]
     },
     {
-      "issueId": "ai-and-automation-governance",
+      "issueId": "ai-and-technology-regulation",
       "summary": [
-        "Require worker and union engagement before any workplace AI deployment",
-        "Hold employers legally accountable for AI-driven job loss and safety impacts",
-        "Oppose government adoption of corporate-run AI without worker protections"
+        "Require employers to engage workers and unions before deploying AI in workplaces",
+        "Hold employers legally accountable for AI-driven job loss and worker safety",
+        "Subordinate AI and algorithmic management tools to people and planet over corporate profit"
       ]
     },
     {
-      "issueId": "electoral-reform",
+      "issueId": "healthcare-expansion-scope",
       "summary": [
-        "Reform federal elections through mixed-member proportional representation",
+        "Expand medicare to cover dental, mental health, pharmaceutical, auditory, and vision care",
+        "Re-establish a Crown Corporation to manufacture pharmaceuticals and vaccines in Canada",
+        "Eliminate profit from long-term care and build more publicly owned LTC homes",
+        "Make mental health and substance use services universal under public healthcare"
+      ]
+    },
+    {
+      "issueId": "electoral-reform-and-cooperation",
+      "summary": [
+        "Implement mixed member proportional representation electoral system",
         "Lower the voting age from 18 to 16",
-        "Abolish the unelected Senate"
+        "Abolish the unelected Senate",
+        "Open to confidence-and-supply or coalition deals with the Greens depending on seat counts"
       ]
     },
     {
-      "issueId": "post-secondary-costs",
+      "issueId": "ndp-party-rebuilding",
       "summary": [
-        "Eliminate all tuition and administrative fees in collaboration with provinces",
-        "Set student loan interest to 0% and create debt relief and forgiveness programs"
-      ]
-    },
-    {
-      "issueId": "military-spending-and-nato",
-      "summary": [
-        "Make peacekeeping and peace-building the primary military priority",
-        "Require a parliamentary vote before any military intervention",
-        "Oppose nuclear arms build-up and reject ballistic missile defence programs",
-        "Prohibit arms sales where there is any risk of human rights violations"
+        "Return to grassroots organizing and own past failures to reconnect with voters",
+        "Bring Indigenous peoples, 2SLGBTQIA+, disabled, seniors, and veterans fully into the NDP tent",
+        "Build the NDP as a movement rooted in equity, inclusion, and institutional change"
       ]
     }
   ]

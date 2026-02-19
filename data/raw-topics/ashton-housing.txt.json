@@ -3,7 +3,7 @@
   "candidateId": "ashton",
   "topics": [
     {
-      "label": "Triple construction of public, co-op, and non-profit housing",
+      "label": "Triple public, co-op, and non-profit housing construction",
       "stance": "supports",
       "evidence": [
         "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever because they're kept out of the speculative market — and grow Canada's non-market housing supply to 20% by 2040."
@@ -19,7 +19,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Use public funds for affordable homes, not luxury units",
+      "label": "Use public funds for affordable (not luxury) housing",
       "stance": "supports",
       "evidence": [
         "Use public funds to build homes ordinary people can actually afford — not luxury units for investors."
@@ -43,7 +43,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Invest in Indigenous housing strategy",
+      "label": "Indigenous housing investment and strategy",
       "stance": "supports",
       "evidence": [
         "Invest in housing in Indigenous communities and in an Indigenous Housing Strategy for urban, rural, and northern communities."
@@ -51,7 +51,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Require Canadian materials in federal housing projects",
+      "label": "Require Canadian materials in housing construction",
       "stance": "supports",
       "evidence": [
         "Use Canadian steel, cement, lumber, and manufactured products."
@@ -67,7 +67,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Establish regional prefab plants for local job creation",
+      "label": "Establish regional prefab plants for local jobs",
       "stance": "supports",
       "evidence": [
         "Establish regional prefab plants to create local jobs."
@@ -83,7 +83,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ban corporate landlords from buying affordable apartments and starter homes",
+      "label": "Ban corporate landlords from buying affordable apartment buildings and starter homes",
       "stance": "supports",
       "evidence": [
         "Ban big corporate landlords from buying affordable apartment buildings and starter homes when they hit the market."
@@ -91,7 +91,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support non-profits and co-ops to acquire affordable housing buildings",
+      "label": "Support non-profits and co-ops to acquire rental buildings",
       "stance": "supports",
       "evidence": [
         "Support non-profits, co-ops, and community housing providers to acquire those buildings instead — keeping them affordable forever."
@@ -99,7 +99,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End federal subsidies and CMHC backing for landlords who renovict or price-gouge",
+      "label": "End federal subsidies and CMHC backing for landlords that renovict or price-gouge",
       "stance": "supports",
       "evidence": [
         "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
@@ -131,7 +131,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Enforce national standards against landlord harassment and illegal evictions",
+      "label": "National standards against landlord harassment and illegal evictions",
       "stance": "supports",
       "evidence": [
         "Enforce national standards to stop harassment, illegal evictions, and abusive practices by landlords."
@@ -139,7 +139,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support for tenant unions and legal aid",
+      "label": "Support tenant unions and legal aid for renters",
       "stance": "supports",
       "evidence": [
         "Support for tenant unions and legal aid."
@@ -155,7 +155,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ban hedge funds and rich investors from acquiring single-family homes",
+      "label": "Ban hedge funds and investors from acquiring single-family homes",
       "stance": "supports",
       "evidence": [
         "Ban hedge funds and rich investors from acquiring single-family homes."
@@ -163,7 +163,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Build starter homes reserved for first-time buyers only",
+      "label": "Build dedicated starter homes only for first-time buyers",
       "stance": "supports",
       "evidence": [
         "Build dedicated starter homes only for first-time buyers, not investors."
@@ -179,18 +179,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Offer low-interest first-term mortgages through CMHC",
+      "label": "Low-interest first-time mortgages through CMHC",
       "stance": "supports",
       "evidence": [
         "Offer low-interest first-term mortgages through CHMC. Homes are for families, not investment portfolios."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Target ending homelessness by 2035",
-      "stance": "supports",
-      "evidence": [
-        "Everyone deserves a safe place to live. Rob's plan confronts homelessness with dignity and real solutions, not half-measures."
       ],
       "explicitness": "explicit"
     },
@@ -203,7 +195,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Create National Encampments Response Plan upholding right to housing",
+      "label": "National Encampments Response Plan upholding right to housing",
       "stance": "supports",
       "evidence": [
         "Create a National Encampments Response Plan that upholds the right to housing, invests in permanent alternatives to encampments, and addresses the over-representation of Indigenous people in homelessness."
@@ -211,7 +203,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Launch Homelessness Prevention and Housing Benefit for 50,000 people",
+      "label": "Homelessness Prevention and Housing Benefit for 50,000 people in critical need",
       "stance": "supports",
       "evidence": [
         "Launch a Homelessness Prevention & Housing Benefit to help 50,000 people in critical need get into stable homes."
@@ -219,7 +211,16 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Housing as a human right (oppose treating housing as a speculative investment)",
+      "label": "End homelessness by 2035",
+      "stance": "supports",
+      "evidence": [
+        "Ending Homelessness by 2035",
+        "Put federal dollars behind community-led, permanent solutions, so every person in every community has a place to call home."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Housing as a human right (opposition to treating housing as an investment asset)",
       "stance": "supports",
       "evidence": [
         "The ruling class has made housing a stock market for the rich, instead of a basic human right.",
@@ -228,12 +229,12 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Oppose foreign investors and speculators in housing market",
+      "label": "Opposition to foreign investors and speculators in housing market",
       "stance": "opposes",
       "evidence": [
         "Foreign investors and speculators have been allowed to run wild while families get pushed out of the communities they built."
       ],
-      "explicitness": "implied"
+      "explicitness": "explicit"
     }
   ]
 }

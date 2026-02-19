@@ -3,7 +3,7 @@
   "candidateId": "ashton",
   "topics": [
     {
-      "label": "Mandatory worker representation on corporate boards",
+      "label": "Worker representation on corporate boards",
       "stance": "supports",
       "evidence": ["Worker Representation on Corporate Boards – by requiring worker seats on corporate boards."],
       "explicitness": "explicit"
@@ -27,7 +27,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Fair pay requirements for government contracts",
+      "label": "Fair pay for government contracts",
       "stance": "supports",
       "evidence": ["Deliver Bigger Paycheques – with Fair pay for government contract and sectoral bargaining."],
       "explicitness": "explicit"
@@ -39,19 +39,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Repeal and replace the Temporary Foreign Workers Program",
+      "label": "Repeal and replacement of the Temporary Foreign Workers Program",
       "stance": "supports",
       "evidence": ["Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers, their status and their labour."],
       "explicitness": "explicit"
     },
     {
-      "label": "Equal pay for migrant and domestic workers to prevent wage suppression",
+      "label": "Equal wages for all workers doing the same job (anti-wage-suppression)",
       "stance": "supports",
-      "evidence": ["Protects your wages by holding employers accountable — when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."],
+      "evidence": ["Protects your wages by holding employers accountable —  when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."],
       "explicitness": "explicit"
     },
     {
-      "label": "Permanent residency pathway for migrant workers",
+      "label": "Path to permanent residency for migrant workers",
       "stance": "supports",
       "evidence": ["migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear, which means stronger unions and better wages for everyone"],
       "explicitness": "explicit"
@@ -63,34 +63,28 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Right for migrant workers to unionize without fear",
+      "label": "Right of migrant workers to unionize",
       "stance": "supports",
       "evidence": ["migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear, which means stronger unions and better wages for everyone"],
       "explicitness": "explicit"
     },
     {
-      "label": "Requiring employers to prove inability to find Canadian workers before using TFWP",
+      "label": "Employer requirement to prove inability to find qualified Canadian workers before using TFWP",
       "stance": "supports",
       "evidence": ["Keeps jobs fair — employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
       "explicitness": "explicit"
     },
     {
-      "label": "Union oversight role in Temporary Foreign Worker Program applications",
+      "label": "Union oversight of Temporary Foreign Workers Program hiring",
       "stance": "supports",
       "evidence": ["Keeps jobs fair — employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to current Temporary Foreign Workers Program as exploitative",
+      "label": "Current Temporary Foreign Workers Program exploits vulnerable workers",
       "stance": "opposes",
       "evidence": ["Under Liberals and Conservatives, the TFWP is being abused by big bosses to line their pockets by exploiting vulnerable workers and driving down wages."],
       "explicitness": "explicit"
-    },
-    {
-      "label": "Increasing union coverage and density",
-      "stance": "supports",
-      "evidence": ["Union coverage has trended down for decades, hurting workers and our economy.", "Countries with strong unions and worker representation enjoy higher productivity, lower inequality, and more stable economies."],
-      "explicitness": "implied"
     }
   ]
 }

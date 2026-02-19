@@ -3,13 +3,31 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Public ownership of key sectors",
+      "label": "Challenging economic systems rigged in favour of the wealthy",
+      "stance": "supports",
+      "evidence": ["It's time for the NDP to return to its roots—fighting a system rigged for the rich that leaves the rest of us behind."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Economy built on care rather than greed",
+      "stance": "supports",
+      "evidence": ["We can build a Canada based on care instead of greed, but only if we do it together."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Government that serves the many over moneyed interests",
+      "stance": "supports",
+      "evidence": ["Let's win a government that serves the many, not the money.", "Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public ownership",
       "stance": "supports",
       "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
       "explicitness": "explicit"
     },
     {
-      "label": "Worker power / labour rights",
+      "label": "Worker power",
       "stance": "supports",
       "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
       "explicitness": "explicit"
@@ -21,15 +39,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Care economy / economy built on care",
+      "label": "NDP return to grassroots, working-class roots",
       "stance": "supports",
-      "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "evidence": ["It's time for the NDP to return to its roots—fighting a system rigged for the rich that leaves the rest of us behind.", "Join the Avi Lewis campaign for leader to return the NDP to its roots: a party for the many, not the money."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposing a system rigged for the wealthy / economic inequality",
-      "stance": "opposes",
-      "evidence": ["It's time for the NDP to return to its roots—fighting a system rigged for the rich that leaves the rest of us behind.", "We can build a Canada based on care instead of greed, but only if we do it together."],
+      "label": "Building an NDP that fights for the 99%",
+      "stance": "supports",
+      "evidence": ["Avi Lewis is running to build an NDP that fights for the 99%."],
       "explicitness": "explicit"
     }
   ]

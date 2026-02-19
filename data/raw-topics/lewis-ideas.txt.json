@@ -9,7 +9,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End corporate handouts and break up monopolies",
+      "label": "End corporate handouts",
+      "stance": "supports",
+      "evidence": ["End corporate handouts and break up monopolies"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Break up monopolies",
       "stance": "supports",
       "evidence": ["End corporate handouts and break up monopolies"],
       "explicitness": "explicit"
@@ -21,7 +27,25 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Regulate or rein in artificial intelligence",
+      "label": "Raise minimum/wage floor for workers",
+      "stance": "supports",
+      "evidence": ["Raise the floor for all of us"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Save jobs threatened by automation/AI",
+      "stance": "supports",
+      "evidence": ["Save jobs, democratize the workplace"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Democratize the workplace",
+      "stance": "supports",
+      "evidence": ["Save jobs, democratize the workplace"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Regulate artificial intelligence",
       "stance": "supports",
       "evidence": ["Rein in artificial intelligence"],
       "explicitness": "explicit"
@@ -45,25 +69,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Democratize the workplace",
-      "stance": "supports",
-      "evidence": ["Save jobs, democratize the workplace"],
-      "explicitness": "explicit"
-    },
-    {
       "label": "National rent cap",
       "stance": "supports",
       "evidence": ["Implementing a national rent cap, protecting tenants, and building truly affordable housing.", "Cap the rents & protect tenants"],
       "explicitness": "explicit"
     },
     {
-      "label": "Protect tenants",
+      "label": "Tenant protections",
       "stance": "supports",
       "evidence": ["Cap the rents & protect tenants", "Implementing a national rent cap, protecting tenants, and building truly affordable housing."],
       "explicitness": "explicit"
     },
     {
-      "label": "Oppose housing as investment/profit vehicle",
+      "label": "Remove housing from profit-driven market",
       "stance": "supports",
       "evidence": ["Reclaim housing for people, not profit", "Homes for the many, not the money"],
       "explicitness": "explicit"
@@ -87,13 +105,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Expand universal healthcare (head to toe)",
+      "label": "Comprehensive ('head to toe') public healthcare",
       "stance": "supports",
       "evidence": ["Head to toe healthcare", "Fighting to save and expand our healthcare system and care economy."],
       "explicitness": "explicit"
     },
     {
-      "label": "Public (non-profit) elder and long-term care",
+      "label": "Public elder and long-term care (not for profit)",
       "stance": "supports",
       "evidence": ["Elder and long-term care that serves people, not profit"],
       "explicitness": "explicit"
@@ -105,15 +123,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Value and improve compensation for care workers",
+      "label": "Value and improve conditions for care workers",
       "stance": "supports",
       "evidence": ["Making care work a valued career"],
       "explicitness": "explicit"
     },
     {
-      "label": "Green New Deal / one million green jobs",
+      "label": "Create one million green jobs (sustainable jobs plan)",
       "stance": "supports",
-      "evidence": ["A Green New Deal for Canada", "A sustainable jobs plan to create 1 million good green jobs", "Address climate and economic crises at once."],
+      "evidence": ["A sustainable jobs plan to create 1 million good green jobs"],
       "explicitness": "explicit"
     },
     {
@@ -123,20 +141,20 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Heat pump rollout for all Canadians",
+      "label": "Heat pumps for all homes",
       "stance": "supports",
       "evidence": ["Heat pumps for all"],
       "explicitness": "explicit"
     },
     {
-      "label": "Prioritize electricity transmission over pipelines",
+      "label": "Prioritize power grid (powerlines) over pipelines",
       "stance": "supports",
       "evidence": ["Powerlines not pipelines"],
       "explicitness": "explicit"
     },
     {
       "label": "Oppose new pipeline infrastructure",
-      "stance": "supports",
+      "stance": "opposes",
       "evidence": ["Powerlines not pipelines"],
       "explicitness": "implied"
     },
@@ -147,13 +165,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Public option for groceries",
+      "label": "Address climate and economic crises together",
       "stance": "supports",
-      "evidence": ["A public option for groceries", "Bold public alternatives to break corporate monopolies."],
+      "evidence": ["Address climate and economic crises at once."],
       "explicitness": "explicit"
     },
     {
-      "label": "Public telecom providers",
+      "label": "Public option for groceries",
+      "stance": "supports",
+      "evidence": ["A public option for groceries"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public telecom network",
       "stance": "supports",
       "evidence": ["A network of public telecom providers"],
       "explicitness": "explicit"
@@ -171,16 +195,22 @@
       "explicitness": "explicit"
     },
     {
+      "label": "Break corporate monopolies through public alternatives",
+      "stance": "supports",
+      "evidence": ["Bold public alternatives to break corporate monopolies."],
+      "explicitness": "explicit"
+    },
+    {
       "label": "Public ownership of key sectors",
       "stance": "supports",
       "evidence": ["Solutions as big as the crises facing working Canadians. Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
       "explicitness": "explicit"
     },
     {
-      "label": "Defend Canadian sovereignty against Trump/US attacks",
+      "label": "NDP as a party for the 99% (anti-establishment orientation)",
       "stance": "supports",
-      "evidence": ["Trump's attacks on our sovereignty"],
-      "explicitness": "implied"
+      "evidence": ["Avi Lewis is running to build an NDP that fights for the 99%."],
+      "explicitness": "explicit"
     }
   ]
 }

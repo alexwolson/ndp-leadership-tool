@@ -3,19 +3,19 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Wealth tax on the top 1%",
+      "label": "Wealth tax on top 1%",
       "stance": "supports",
       "evidence": ["With a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year."],
       "explicitness": "explicit"
     },
     {
-      "label": "New income tax bracket for top earners",
+      "label": "New top income tax bracket",
       "stance": "supports",
       "evidence": ["Introduce a new tax bracket for the top income earners."],
       "explicitness": "explicit"
     },
     {
-      "label": "Treat capital gains the same as employment income",
+      "label": "Taxing capital gains as employment income",
       "stance": "supports",
       "evidence": ["Treat capital gains the same as employment income."],
       "explicitness": "explicit"
@@ -27,19 +27,25 @@
       "explicitness": "explicit"
     },
     {
+      "label": "End corporate subsidies",
+      "stance": "supports",
+      "evidence": ["No more blank cheques for corporations that take our money and move production south of the border or overseas."],
+      "explicitness": "explicit"
+    },
+    {
       "label": "End fossil fuel subsidies",
       "stance": "supports",
       "evidence": ["End fossil fuel subsidies and keep costly consultants out of the public service."],
       "explicitness": "explicit"
     },
     {
-      "label": "End corporate subsidies for offshoring",
+      "label": "Removing private consultants from public service",
       "stance": "supports",
-      "evidence": ["No more blank cheques for corporations that take our money and move production south of the border or overseas."],
+      "evidence": ["End fossil fuel subsidies and keep costly consultants out of the public service."],
       "explicitness": "explicit"
     },
     {
-      "label": "Tax on excess corporate profits",
+      "label": "Excess corporate profits tax",
       "stance": "supports",
       "evidence": ["A tax on excess corporate profits, a crackdown on tax havens that are starving our essential public services of much-needed funds, and a CRA with the resources it needs to go after tax cheats."],
       "explicitness": "explicit"
@@ -57,43 +63,37 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Increased income supports for people with disabilities, seniors, and low-income adults",
+      "label": "Increased income supports for people with disabilities, seniors, families, and low-income adults",
       "stance": "supports",
       "evidence": ["Lift people out of poverty with major increases to income supports for people with disabilities, seniors, families with children and low-income adults."],
       "explicitness": "explicit"
     },
     {
-      "label": "Guaranteed liveable basic income",
+      "label": "Guaranteed liveable basic income / social floor",
       "stance": "supports",
       "evidence": ["Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to Liberal government's capital gains tax reversal",
+      "label": "Opposition to Liberal capital gains tax reversal",
       "stance": "opposes",
       "evidence": ["Between Carney's reversal on taxing capital gains, bailing on the Digital Services Tax, and a so-called middle class tax cut that actually benefits the richest the most, this Liberal government has turned its back on $53 billion over the next 5 years."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to Digital Services Tax being abandoned",
+      "label": "Opposition to Digital Services Tax cancellation",
       "stance": "opposes",
       "evidence": ["Between Carney's reversal on taxing capital gains, bailing on the Digital Services Tax, and a so-called middle class tax cut that actually benefits the richest the most, this Liberal government has turned its back on $53 billion over the next 5 years."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to increased military spending paired with public spending cuts",
+      "label": "Opposition to increased military spending alongside public spending cuts",
       "stance": "opposes",
-      "evidence": ["This is in dramatic contrast to the dangerous and divisive fiscal crisis PM Carney is creating by driving up military spending while slashing public spending and tax revenue."],
+      "evidence": ["the dangerous and divisive fiscal crisis PM Carney is creating by driving up military spending while slashing public spending and tax revenue"],
       "explicitness": "explicit"
     },
     {
-      "label": "Reducing private sector consultants in the public service",
-      "stance": "supports",
-      "evidence": ["End fossil fuel subsidies and keep costly consultants out of the public service."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Breaking up monopolies",
+      "label": "Breaking up corporate monopolies",
       "stance": "supports",
       "evidence": ["End corporate handouts and break up monopolies"],
       "explicitness": "explicit"

@@ -3,33 +3,21 @@
   "candidateId": "johnston",
   "topics": [
     {
-      "label": "Equity and inclusion as a core political priority",
+      "label": "Equity and institutional change",
       "stance": "supports",
       "evidence": ["advocating for equity, building healthier communities, and pushing for institutional change"],
       "explicitness": "explicit"
     },
     {
-      "label": "Grassroots organizing as political strategy",
+      "label": "Grassroots organizing",
       "stance": "supports",
-      "evidence": ["She's here to build a movement grounded in grassroots organizing and justice."],
+      "evidence": ["She's here to build a movement grounded in grassroots organizing and justice"],
       "explicitness": "explicit"
     },
     {
-      "label": "Institutional reform",
+      "label": "Inclusive and bold NDP direction",
       "stance": "supports",
-      "evidence": ["pushing for institutional change"],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Indigenous representation and leadership",
-      "stance": "supports",
-      "evidence": ["Proud Liǧʷiłdax̌ʷ woman from the We Wai Kai First Nation."],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Bold and progressive direction for the NDP",
-      "stance": "supports",
-      "evidence": ["She's not here to play it safe.", "shaping a more equitable, inclusive, bold, and courageous NDP: Forward, Together."],
+      "evidence": ["Join Tanille in shaping a more equitable, inclusive, bold, and courageous NDP: Forward, Together"],
       "explicitness": "explicit"
     }
   ]

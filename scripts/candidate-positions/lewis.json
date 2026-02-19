@@ -2,100 +2,96 @@
   "candidateId": "lewis",
   "approaches": [
     {
-      "issueId": "non-market-housing-supply",
+      "issueId": "housing-supply-mechanism",
       "summary": [
-        "Build one million social, co-op, non-profit and supportive homes in five years via a public builder",
-        "Use federal lands, modular/pre-fab designs, and repeatable techniques to cut costs and speed delivery",
-        "Establish a Federal Housing Secretariat to coordinate all federal housing levers across governments",
-        "Implement a 'For Indigenous, By Indigenous Housing Strategy' for urban, rural, and northern communities"
+        "Create a public builder to deliver one million social, co-op, and non-profit homes in five years",
+        "Establish a Federal Housing Secretariat to coordinate all federal housing levers",
+        "Tax corporate landlords and investment properties driving up housing costs",
+        "Implement a national rent cap and enshrine protections against renovictions"
       ]
     },
     {
-      "issueId": "rent-control-tenant-protection",
+      "issueId": "fossil-fuel-transition-pace",
       "summary": [
-        "Implement a national cap on rent increases to end outrageous rent hikes",
-        "Enshrine anti-renoviction and anti-displacement protections in federal law",
-        "Fund tenant legal services and support tenant organising to defend renter rights",
-        "Tax corporate landlords and investment properties driving up costs"
+        "No federal approvals for new pipelines, offshore oil projects, or LNG terminals",
+        "Build a coast-to-coast clean energy grid with large-scale federal investment",
+        "Institute a windfall profits tax on fossil fuel companies to finance the transition",
+        "Tax oil and gas exports to the US as leverage against Trump tariffs"
       ]
     },
     {
-      "issueId": "fossil-fuel-infrastructure",
+      "issueId": "worker-power-mechanisms",
       "summary": [
-        "Ban all federal approvals for new pipelines, offshore oil projects, and LNG terminals",
-        "Prioritise electricity transmission infrastructure over new pipeline construction",
-        "Oppose increases in fossil fuel production as incompatible with climate commitments"
+        "Create a National Worker Ownership Fund to help employees buy out workplaces",
+        "Pass Right of First Refusal legislation giving workers first chance to buy their workplace",
+        "Make it easier to form a union and defend the right to strike",
+        "Expand EI to 75% of previous earnings and make it universally accessible"
       ]
     },
     {
       "issueId": "public-ownership-expansion",
       "summary": [
-        "Create a public grocery option using warehouse model to cut food costs by 30-40%",
-        "Build a network of public telecom providers modelled on SaskTel for universal affordable internet",
-        "Establish Connaught 2.0, a public pharmaceutical manufacturer to cut drug costs and foreign reliance",
-        "Restore postal banking through Canada Post to break payday lenders' monopoly"
+        "Create a public grocery option using a warehouse model to cut costs by 30–40%",
+        "Build a network of public telecom providers modelled on SaskTel",
+        "Establish Connaught 2.0 — a public pharmaceutical manufacturer for vaccines and drugs",
+        "Restore postal banking through Canada Post for affordable financial services"
       ]
     },
     {
-      "issueId": "wealth-and-capital-taxation",
+      "issueId": "wealth-and-tax-policy",
       "summary": [
-        "Annual wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes (~$40B/year)",
-        "Treat capital gains as ordinary employment income for tax purposes",
-        "Inheritance tax on wealth transfers over $5 million",
-        "Excess corporate profits tax plus crackdown on offshore tax havens"
+        "Impose a wealth tax of 1–3% on the top 1% of fortunes, raising $40 billion a year",
+        "Treat capital gains as employment income and introduce a new top income tax bracket",
+        "Implement an inheritance tax on wealth over $5 million",
+        "Tax excess corporate profits and crack down on tax havens"
       ]
     },
     {
-      "issueId": "union-rights-and-labour-law",
+      "issueId": "migrant-worker-rights",
       "summary": [
-        "Defend the right to strike and lower barriers to union certification",
-        "Pass Right of First Refusal legislation giving workers first chance to buy their workplace",
-        "Create a National Worker Ownership Fund to finance employee buyouts of businesses",
-        "Introduce a bill of rights for gig workers and eliminate exploitative migrant work permit restrictions"
+        "Eliminate exploitative work permit restrictions tied to a single employer",
+        "Build a single-tier immigration system based on permanent resident status for all",
+        "Extend equal rights to all workers regardless of immigration status"
       ]
     },
     {
-      "issueId": "federal-job-guarantee",
+      "issueId": "climate-theory-of-change",
       "summary": [
-        "Invest 2% of GDP to create over one million good-paying green union jobs",
-        "Expand the Youth Climate Corps to employ tens of thousands of young people in communities",
-        "Front-load Green Jobs Transfer funding to protect workers in fossil-fuel-dependent provinces first"
+        "Champion a Canadian Green New Deal investing 2% of GDP to create one million green jobs",
+        "Dedicate 1% of GDP to a Green Jobs Transfer fund for fossil-fuel-reliant workers first",
+        "Significantly expand the Youth Climate Corps to employ young people in communities",
+        "Link climate action to economic justice, treating care work as low-carbon climate work"
       ]
     },
     {
-      "issueId": "clean-energy-transition-pace",
+      "issueId": "ai-and-technology-regulation",
       "summary": [
-        "Invest 2% of GDP in a Green New Deal to rapidly decarbonise the Canadian economy",
-        "Build a coast-to-coast-to-coast clean energy grid promoting inter-provincial renewable exports",
-        "Deploy heat pumps, solar panels, and home batteries to every Canadian home",
-        "Institute a windfall profits tax on fossil fuel companies to finance the energy transition"
+        "Pause expansion of AI data centres to protect clean water and energy for human needs",
+        "Enforce a humans-first AI policy to protect entry-level and creative industry jobs",
+        "Require employer transparency and union consent before deploying AI in the workplace",
+        "Guarantee access to a real person for all federal government services"
       ]
     },
     {
-      "issueId": "ai-and-automation-governance",
+      "issueId": "healthcare-expansion-scope",
       "summary": [
-        "Pause expansion of AI data centres to protect clean water and preserve energy for people first",
-        "Require employer transparency and worker consent before deploying AI in the workplace",
-        "Adopt a humans-first AI policy to protect entry-level jobs threatened by generative AI"
+        "Bring pharmacare, dental, vision, hearing, and mental health under universal public coverage",
+        "Remove profit from long-term care and regulate it under the Canada Health Act",
+        "Double public and non-profit childcare spaces and expand $10-a-day childcare",
+        "Ensure access to primary health care teams in every community"
       ]
     },
     {
-      "issueId": "electoral-reform",
+      "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Fix Canada's broken electoral system to prevent far-right consolidation of power"
+        "Support electoral reform to fix a broken system that advantages the far right"
       ]
     },
     {
-      "issueId": "post-secondary-costs",
+      "issueId": "ndp-party-rebuilding",
       "summary": [
-        "Make post-secondary education tuition-free for nurses, PSWs, childcare workers, and care sector roles",
-        "Streamline recognition of foreign credentials for care workers entering the profession"
-      ]
-    },
-    {
-      "issueId": "military-spending-and-nato",
-      "summary": [
-        "Oppose increasing military spending while cutting public services and tax revenue"
+        "Re-democratize the NDP's internal structures and return to its working-class roots",
+        "Rebuild by going back to the base with humility and grassroots organizing"
       ]
     }
   ]

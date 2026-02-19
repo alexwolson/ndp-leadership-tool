@@ -2,40 +2,41 @@
   "candidateId": "mcquail",
   "approaches": [
     {
-      "issueId": "non-market-housing-supply",
+      "issueId": "housing-supply-mechanism",
       "summary": [
-        "Redesign the housing system to prioritise affordable, communal arrangements",
-        "Focus on small-scale, community-led housing projects over market-driven development"
+        "Redesign housing system to prioritise communal and sustainable arrangements",
+        "Focus on small-scale, community-led housing projects over large developers",
+        "Oppose infinite-growth model driving speculative housing demand"
       ]
     },
     {
-      "issueId": "wealth-and-capital-taxation",
+      "issueId": "wealth-and-tax-policy",
       "summary": [
-        "Implement a progressive wealth tax targeting concentrated elite wealth",
-        "Close tax loopholes that the wealthy use to avoid paying their share",
-        "Redesign the tax system to be more equitable and reduce wealth concentration"
+        "Implement a progressive wealth tax on the wealthy",
+        "Close tax loopholes that elites use to avoid paying owed taxes",
+        "Redirect new wealth to public needs, not military spending"
       ]
     },
     {
-      "issueId": "clean-energy-transition-pace",
+      "issueId": "climate-theory-of-change",
       "summary": [
-        "Redesign the economy to fit within planetary carrying capacity",
-        "Prioritise community-led, small-scale sustainable projects over GDP-growth model",
-        "Choose renewable energy investment over resource depletion"
+        "Reject infinite economic growth in favour of regenerative, community-scale economy",
+        "Fund community programs to regenerate industrial sites, roadsides, and backyards",
+        "Prioritise renewable energy over resource depletion as core economic pillar"
       ]
     },
     {
-      "issueId": "electoral-reform",
+      "issueId": "healthcare-expansion-scope",
       "summary": [
-        "Replace First-Past-the-Post with proportional representation",
-        "Pursue interim strategic electoral cooperation with Greens, Bloc, and allies"
+        "Expand universal healthcare to include dental care, pharmacare, and mental health",
+        "Establish a Universal Basic Income to prevent people falling through the cracks"
       ]
     },
     {
-      "issueId": "military-spending-and-nato",
+      "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Oppose increases to military spending on weapons and hardware",
-        "Redirect new tax revenue to real public needs instead of defence procurement"
+        "Implement proportional representation to end strategic voting",
+        "Strategically cooperate with Greens, Bloc, and other parties until PR passes"
       ]
     }
   ]

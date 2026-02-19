@@ -12,7 +12,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Housing as a human right (not a commodity)",
+      "label": "Housing as a human right",
       "stance": "supports",
       "evidence": [
         "New Democrats believe housing is a human right – a place for people to live and thrive, not a corporate investment opportunity."
@@ -24,12 +24,22 @@
       "stance": "supports",
       "evidence": [
         "Take Housing Back from Corporate Control",
-        "Stop Profiteering: End Corporate Control of Housing"
+        "Stop Profiteering: End Corporate Control of Housing",
+        "New Democrats believe housing is a human right – a place for people to live and thrive, not a corporate investment opportunity."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Expand public builders and housing co-operatives",
+      "label": "Expand public housing construction",
+      "stance": "supports",
+      "evidence": [
+        "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
+        "Build What Has Been Lost: Public Builders, Co-ops, and Real Affordability"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expand housing co-operatives",
       "stance": "supports",
       "evidence": [
         "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
@@ -47,7 +57,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support for home ownership",
+      "label": "Support home ownership affordability",
       "stance": "supports",
       "evidence": [
         "To make the dream of owning a home real",
@@ -67,12 +77,13 @@
       "label": "End homelessness",
       "stance": "supports",
       "evidence": [
-        "End Homelessness: No One Left Without a Home"
+        "End Homelessness: No One Left Without a Home",
+        "homelessness is increasing in every major city."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Use of federal land for housing",
+      "label": "Use federal land for housing",
       "stance": "supports",
       "evidence": [
         "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
@@ -83,8 +94,7 @@
       "label": "Public reporting and accountability on housing outcomes",
       "stance": "supports",
       "evidence": [
-        "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact.",
-        "Housing should be measured in homes built and lives changed, not just market prices."
+        "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact. Housing should be measured in homes built and lives changed, not just market prices."
       ],
       "explicitness": "explicit"
     }

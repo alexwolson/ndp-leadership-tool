@@ -19,7 +19,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Strategic electoral cooperation with Greens, Bloc, and other parties",
+      "label": "Electoral cooperation with Greens, Bloc, and other parties",
       "stance": "supports",
       "evidence": [
         "Until, then we need to strategically cooperate with the Greens, the Bloc, and whoever else will help us build a more fair, regenerative and representative society."
@@ -27,18 +27,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ecosystem regeneration programs (industrial sites, roadsides, backyards)",
+      "label": "Ecosystem regeneration programs on industrial sites, roadsides, and backyards",
       "stance": "supports",
       "evidence": [
-        "In order to regenerate what has been lost we will need to work from the ground up, and support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Moving beyond sustainability to active ecosystem rebuilding",
-      "stance": "supports",
-      "evidence": [
-        "It is no longer sufficient to push for 'sustainability' we must rebuild what has been lost."
+        "support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards."
       ],
       "explicitness": "explicit"
     },
@@ -54,20 +46,12 @@
       "label": "Closing tax loopholes for the wealthy",
       "stance": "supports",
       "evidence": [
-        "closing tax loopholes that elites use to avoid paying what they owe"
+        "closing tax loopholes that elites use to avoid paying what they owe."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to military spending increases",
-      "stance": "opposes",
-      "evidence": [
-        "With this new wealth we can't buy tanks and bombs like Carney is doing, we need to invest in the real needs of Canadians."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Expanding universal healthcare to include dental care",
+      "label": "Expansion of universal healthcare to include dental care",
       "stance": "supports",
       "evidence": [
         "We need to expand our universal healthcare system to include dental care, pharmacare, and mental health."
@@ -99,7 +83,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to infinite/GDP-focused economic growth model",
+      "label": "Opposition to military spending increases",
+      "stance": "opposes",
+      "evidence": [
+        "With this new wealth we can't buy tanks and bombs like Carney is doing, we need to invest in the real needs of Canadians."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to infinite economic growth model",
       "stance": "opposes",
       "evidence": [
         "For too long we have been chasing infinite growth that is both impossible and certain to not benefit the average Canadian."
@@ -107,7 +99,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Small-scale, community-led economic projects",
+      "label": "Small-scale, community-led sustainable economic projects",
       "stance": "supports",
       "evidence": [
         "We need to focus on small-scale, sustainable, community-led projects that meet the needs of communities, while regenerating our ecosystem."
@@ -127,22 +119,6 @@
       "stance": "supports",
       "evidence": [
         "We need to connect rural Canadians with the services in their communities through non-profit rideshare programs"
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Redesigning the tax system to reduce wealth concentration",
-      "stance": "supports",
-      "evidence": [
-        "Canada's tax system has been highly effective at concentrating wealth into the hands of fewer and fewer people. We need to redesign how we tax wealth in this country to be more equitable."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Designing economy within planetary carrying capacity",
-      "stance": "supports",
-      "evidence": [
-        "our economy needs to be fundamentally redesigned to allow us to better fit within the carrying capacity of our planet."
       ],
       "explicitness": "explicit"
     }

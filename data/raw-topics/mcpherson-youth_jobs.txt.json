@@ -6,8 +6,17 @@
       "label": "Job guarantee for young Canadians",
       "stance": "supports",
       "evidence": [
+        "Every young Canadian who is ready to work deserves a real chance to start their career.",
         "Canada must guarantee access to real jobs, real experience, and a clear bridge to long-term careers that will strengthen our communities and our economy.",
         "this plan guarantees that every young person can access training, mentorship, and meaningful work."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public investment in youth training and work programs",
+      "stance": "supports",
+      "evidence": [
+        "Investing in young people is not just the right thing to do, it is essential to building strong communities and a strong economy. When we invest in training, paid work, and mentorship, we fill the jobs our communities need and give the next generation a guaranteed path to real careers, stable futures, and the chance to build their lives where they live."
       ],
       "explicitness": "explicit"
     },
@@ -20,14 +29,6 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Government investment in youth training and paid work",
-      "stance": "supports",
-      "evidence": [
-        "Investing in young people is not just the right thing to do, it is essential to building strong communities and a strong economy. When we invest in training, paid work, and mentorship, we fill the jobs our communities need and give the next generation a guaranteed path to real careers, stable futures, and the chance to build their lives where they live."
-      ],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Expanding skills and education access for youth",
       "stance": "supports",
       "evidence": [
@@ -36,7 +37,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "National mentorship network connecting youth with experienced workers",
+      "label": "National mentorship network connecting generations",
       "stance": "supports",
       "evidence": [
         "Connecting Generations through the Canadian Mentorship Network"
@@ -44,15 +45,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Addressing systemic barriers to youth employment",
-      "stance": "supports",
-      "evidence": [
-        "By recognizing systemic barriers and providing targeted support, this plan guarantees that every young person can access training, mentorship, and meaningful work."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Critique of current youth employment programs as insufficient",
+      "label": "Expanding existing youth employment programs beyond current scope",
       "stance": "supports",
       "evidence": [
         "Current programs for young Canadians are too limited in time, options and opportunities. The jobs crisis young people are facing demands that we go further."
@@ -60,10 +53,26 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Avoiding unnecessary bureaucracy in youth employment programs",
+      "label": "Targeted support for youth facing systemic barriers",
+      "stance": "supports",
+      "evidence": [
+        "By recognizing systemic barriers and providing targeted support, this plan guarantees that every young person can access training, mentorship, and meaningful work."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Reducing bureaucracy in youth employment programs",
       "stance": "supports",
       "evidence": [
         "It builds on what already works, avoids unnecessary bureaucracy, and focuses on practical, achievable steps."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Ending youth unemployment",
+      "stance": "supports",
+      "evidence": [
+        "This is the bold and ambitious plan Canada's next generation needs to finally end youth unemployment and create real opportunity for every young person."
       ],
       "explicitness": "explicit"
     }

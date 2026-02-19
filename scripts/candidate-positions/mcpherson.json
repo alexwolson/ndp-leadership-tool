@@ -2,51 +2,47 @@
   "candidateId": "mcpherson",
   "approaches": [
     {
-      "issueId": "non-market-housing-supply",
+      "issueId": "housing-supply-mechanism",
       "summary": [
-        "Declare a National Housing Emergency to unlock federal land, funding, and coordination",
-        "Restore public builders and housing co-ops as the centre of Canada's housing supply",
-        "End corporate control of housing; treat housing as a human right, not an investment",
-        "Partner with Indigenous leadership on Indigenous-led housing solutions"
+        "Declare a National Housing Emergency to unlock federal land, funding, and coordination powers",
+        "Put public builders and co-ops back at the centre of housing supply",
+        "End corporate control of housing; treat housing as a human right not an investment asset",
+        "Guarantee renter security and expand Indigenous-led housing solutions"
       ]
     },
     {
-      "issueId": "fossil-fuel-infrastructure",
+      "issueId": "fossil-fuel-transition-pace",
       "summary": [
         "End all subsidies to fossil fuel polluters",
-        "Require free, prior, and informed consent of Indigenous peoples for major projects",
-        "Rethink the Major Projects Office to align approvals with climate commitments"
+        "Invest in green infrastructure, renewable energy, and energy efficiency",
+        "Build out national public transit to reduce fossil fuel dependence",
+        "Commit to exceeding Paris Agreement and 1.5°C targets"
       ]
     },
     {
-      "issueId": "public-ownership-expansion",
+      "issueId": "worker-power-mechanisms",
       "summary": [
-        "Expand public builders and housing co-operatives to deliver non-market homes",
-        "Put communities and customers at the centre of clean energy ownership and delivery"
+        "Table legislation protecting workers from employer-dominated unions",
+        "Guarantee year-round job placements, training, and mentorship for young Canadians",
+        "Create good union jobs through green economy investment in renewables and clean manufacturing"
       ]
     },
     {
-      "issueId": "union-rights-and-labour-law",
+      "issueId": "climate-theory-of-change",
       "summary": [
-        "Table legislation banning employer-dominated unions, protecting independent representation"
+        "Frame climate and jobs as the same fight, explicitly rejecting the jobs-vs-environment trade-off",
+        "Invest in green infrastructure, clean tech, and worker transitions to build a green economy",
+        "Require free, prior, and informed consent of Indigenous peoples on all resource decisions",
+        "Rethink the Major Projects Office and end profiting from the climate crisis"
       ]
     },
     {
-      "issueId": "federal-job-guarantee",
+      "issueId": "ndp-party-rebuilding",
       "summary": [
-        "Guarantee every young Canadian access to real jobs, training, and career pathways",
-        "Create year-round community work placements for youth across Canada",
-        "Build a national mentorship network connecting young workers with experienced Canadians",
-        "Provide targeted support removing systemic barriers to youth employment"
-      ]
-    },
-    {
-      "issueId": "clean-energy-transition-pace",
-      "summary": [
-        "End fossil fuel subsidies and redirect investment to clean technologies and renewables",
-        "Invest in green infrastructure and a public transit system as climate and jobs strategy",
-        "Commit Canada to exceed Paris Agreement targets, not merely meet them",
-        "Develop critical minerals, sustainable forestry, and clean manufacturing for union jobs"
+        "Shift resources and authority from central party to Electoral District Associations",
+        "Deepen engagement with union locals, stewards, and labour councils in riding organizing",
+        "Replace top-down hierarchy with transparent, member-led decision-making structures",
+        "Build year-round community organizing presence between elections"
       ]
     }
   ]
