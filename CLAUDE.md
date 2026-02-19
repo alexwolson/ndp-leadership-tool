@@ -23,12 +23,10 @@ Output: `data/raw-topics/<filename>.json` per file
 1. Read `scripts/prompts/phase2-synthesize-topics.md`
 2. Dispatch one general-purpose sub-agent with the prompt as-is
 
-Output: `scripts/candidate-questions.json`
-
-The `rationale` and `sourcedFrom` fields in this file are for human review only — they are not consumed by Phase 3 or by `compute-info-gain`.
+Output: `scripts/candidate-questions.json` — format: `{ "issues": [{ "id", "problem", "context" }] }`
 
 **⚠️ HUMAN REVIEW REQUIRED before Phase 3:**
-Edit `scripts/candidate-questions.json` — remove/rephrase/add questions as needed.
+Edit `scripts/candidate-questions.json` — remove/rephrase/add issues as needed.
 
 ### Phase 3 — Classify positions (parallel, one agent per candidate)
 
@@ -40,10 +38,10 @@ For each candidate:
 3. Dispatch a general-purpose sub-agent with the substituted prompt
 4. Run all candidate agents in parallel using the Task tool
 
-Output: `scripts/candidate-positions/<id>.json` per candidate
+Output: `scripts/candidate-positions/<id>.json` per candidate — format: `{ "candidateId", "approaches": [{ "issueId", "summary": [] }] }`
 
 **⚠️ HUMAN REVIEW REQUIRED before Phase 4:**
-Review each file in `scripts/candidate-positions/` — verify evidence quotes, correct misclassifications, pay extra attention to `"implied"` confidence entries.
+Review each file in `scripts/candidate-positions/` — check that bullet points in `summary` are concrete policy actions, not value statements.
 
 ### Phase 4 — Compute info gain (npm script)
 
