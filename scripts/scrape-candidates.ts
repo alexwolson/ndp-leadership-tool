@@ -7,12 +7,14 @@ import { extractPdfLinks, getPdfFilename, extractInternalLinks, slugFromUrl } fr
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const OUTPUT_DIR = join(__dirname, '../data/candidates_raw')
 
-const CANDIDATES: Array<{ id: string; name: string; url: string; gotoOptions?: Parameters<import('playwright').Page['goto']>[1] }> = [
+const CANDIDATES: Array<{ id: string; name: string; url: string; extraUrls?: string[]; excludeUrls?: string[]; gotoOptions?: Parameters<import('playwright').Page['goto']>[1] }> = [
   { id: 'ashton',    name: 'Rob Ashton',        url: 'https://robashton.ca' },
   { id: 'johnston',  name: 'Tanille Johnston',   url: 'https://tanille.ca' },
-  { id: 'lewis',     name: 'Avi Lewis',          url: 'https://lewisforleader.ca' },
+  // lewis/fr is a French mirror of the site — exclude to avoid duplicate content
+  { id: 'lewis',     name: 'Avi Lewis',          url: 'https://lewisforleader.ca', excludeUrls: ['https://lewisforleader.ca/fr'] },
   { id: 'mcpherson', name: 'Heather McPherson',  url: 'https://www.heathermcpherson.ca' },
-  { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca', gotoOptions: { waitUntil: 'domcontentloaded' as const, timeout: 60000 } },
+  // mcquail's nav uses fragment links (#page-2 etc.) — sub-pages are not auto-discoverable
+  { id: 'mcquail',   name: 'Tony McQuail',       url: 'https://tonymcquailgreenprogressive.ca', extraUrls: ['https://tonymcquailgreenprogressive.ca/four-rs', 'https://tonymcquailgreenprogressive.ca/about-tony', 'https://tonymcquailgreenprogressive.ca/news'], gotoOptions: { waitUntil: 'domcontentloaded' as const, timeout: 60000 } },
 ]
 
 async function downloadPdfs(candidateId: string, pdfLinks: string[]): Promise<void> {
@@ -74,8 +76,12 @@ async function main() {
         const homeLinks = await getPageLinks(page)
         await downloadPdfs(candidate.id, extractPdfLinks(homeLinks))
 
-        // Pass 2: internal sub-pages
-        const internalLinks = extractInternalLinks(page.url(), homeLinks)
+        // Pass 2: internal sub-pages (auto-discovered + any manually specified extras, minus exclusions)
+        const excludeSet = new Set(candidate.excludeUrls ?? [])
+        const internalLinks = [
+          ...extractInternalLinks(page.url(), homeLinks),
+          ...(candidate.extraUrls ?? []),
+        ].filter(u => !excludeSet.has(u))
         console.log(`  Found ${internalLinks.length} internal link(s)`)
 
         for (const subUrl of internalLinks) {
