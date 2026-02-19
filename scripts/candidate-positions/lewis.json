@@ -1,0 +1,102 @@
+{
+  "candidateId": "lewis",
+  "approaches": [
+    {
+      "issueId": "non-market-housing-supply",
+      "summary": [
+        "Build one million social, co-op, non-profit and supportive homes in five years via a public builder",
+        "Use federal lands, modular/pre-fab designs, and repeatable techniques to cut costs and speed delivery",
+        "Establish a Federal Housing Secretariat to coordinate all federal housing levers across governments",
+        "Implement a 'For Indigenous, By Indigenous Housing Strategy' for urban, rural, and northern communities"
+      ]
+    },
+    {
+      "issueId": "rent-control-tenant-protection",
+      "summary": [
+        "Implement a national cap on rent increases to end outrageous rent hikes",
+        "Enshrine anti-renoviction and anti-displacement protections in federal law",
+        "Fund tenant legal services and support tenant organising to defend renter rights",
+        "Tax corporate landlords and investment properties driving up costs"
+      ]
+    },
+    {
+      "issueId": "fossil-fuel-infrastructure",
+      "summary": [
+        "Ban all federal approvals for new pipelines, offshore oil projects, and LNG terminals",
+        "Prioritise electricity transmission infrastructure over new pipeline construction",
+        "Oppose increases in fossil fuel production as incompatible with climate commitments"
+      ]
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": [
+        "Create a public grocery option using warehouse model to cut food costs by 30-40%",
+        "Build a network of public telecom providers modelled on SaskTel for universal affordable internet",
+        "Establish Connaught 2.0, a public pharmaceutical manufacturer to cut drug costs and foreign reliance",
+        "Restore postal banking through Canada Post to break payday lenders' monopoly"
+      ]
+    },
+    {
+      "issueId": "wealth-and-capital-taxation",
+      "summary": [
+        "Annual wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes (~$40B/year)",
+        "Treat capital gains as ordinary employment income for tax purposes",
+        "Inheritance tax on wealth transfers over $5 million",
+        "Excess corporate profits tax plus crackdown on offshore tax havens"
+      ]
+    },
+    {
+      "issueId": "union-rights-and-labour-law",
+      "summary": [
+        "Defend the right to strike and lower barriers to union certification",
+        "Pass Right of First Refusal legislation giving workers first chance to buy their workplace",
+        "Create a National Worker Ownership Fund to finance employee buyouts of businesses",
+        "Introduce a bill of rights for gig workers and eliminate exploitative migrant work permit restrictions"
+      ]
+    },
+    {
+      "issueId": "federal-job-guarantee",
+      "summary": [
+        "Invest 2% of GDP to create over one million good-paying green union jobs",
+        "Expand the Youth Climate Corps to employ tens of thousands of young people in communities",
+        "Front-load Green Jobs Transfer funding to protect workers in fossil-fuel-dependent provinces first"
+      ]
+    },
+    {
+      "issueId": "clean-energy-transition-pace",
+      "summary": [
+        "Invest 2% of GDP in a Green New Deal to rapidly decarbonise the Canadian economy",
+        "Build a coast-to-coast-to-coast clean energy grid promoting inter-provincial renewable exports",
+        "Deploy heat pumps, solar panels, and home batteries to every Canadian home",
+        "Institute a windfall profits tax on fossil fuel companies to finance the energy transition"
+      ]
+    },
+    {
+      "issueId": "ai-and-automation-governance",
+      "summary": [
+        "Pause expansion of AI data centres to protect clean water and preserve energy for people first",
+        "Require employer transparency and worker consent before deploying AI in the workplace",
+        "Adopt a humans-first AI policy to protect entry-level jobs threatened by generative AI"
+      ]
+    },
+    {
+      "issueId": "electoral-reform",
+      "summary": [
+        "Fix Canada's broken electoral system to prevent far-right consolidation of power"
+      ]
+    },
+    {
+      "issueId": "post-secondary-costs",
+      "summary": [
+        "Make post-secondary education tuition-free for nurses, PSWs, childcare workers, and care sector roles",
+        "Streamline recognition of foreign credentials for care workers entering the profession"
+      ]
+    },
+    {
+      "issueId": "military-spending-and-nato",
+      "summary": [
+        "Oppose increasing military spending while cutting public services and tax revenue"
+      ]
+    }
+  ]
+}

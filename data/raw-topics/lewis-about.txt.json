@@ -1,0 +1,72 @@
+{
+  "sourceFile": "lewis-about.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Support for workers' rights and economic democracy",
+      "stance": "supports",
+      "evidence": [
+        "His commitment to workers' rights runs deep. In 2004, his documentary The Take chronicled Argentina's movement of democratic, worker-controlled businesses—shown in occupied factories from Chicago to Cairo. This dedication continues through decades of collaboration with unions and social movements, always centring those fighting for economic democracy."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Climate justice action",
+      "stance": "supports",
+      "evidence": [
+        "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action.",
+        "His 2015 documentary This Changes Everything, based on his wife Naomi Klein's bestselling book, connected climate action to economic justice for audiences globally."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Linking climate action to economic justice",
+      "stance": "supports",
+      "evidence": [
+        "His 2015 documentary This Changes Everything, based on his wife Naomi Klein's bestselling book, connected climate action to economic justice for audiences globally."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Addressing inequality",
+      "stance": "supports",
+      "evidence": [
+        "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Anti-racism",
+      "stance": "supports",
+      "evidence": [
+        "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Working-class politics and fighting for the 99%",
+      "stance": "supports",
+      "evidence": [
+        "Avi Lewis is running to build an NDP that fights for the 99%.",
+        "Join the Avi Lewis campaign for leader to return the NDP to its roots: a party for the many, not the money."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Grassroots and movement-based organizing",
+      "stance": "supports",
+      "evidence": [
+        "Avi Lewis is a veteran journalist, educator and activist who brings 35 years of movement-building experience to his campaign for NDP leadership, combining grassroots organizing with national media reach to advance working-class politics across Canada."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to concentration of corporate/financial power",
+      "stance": "supports",
+      "evidence": [
+        "Throughout his media career—reporting for TV networks worldwide, hosting CBC's CounterSpin and On The Map, and co-creating Al Jazeera's Fault Lines—Avi has consistently challenged power and amplified voices of resistance."
+      ],
+      "explicitness": "implied"
+    }
+  ]
+}

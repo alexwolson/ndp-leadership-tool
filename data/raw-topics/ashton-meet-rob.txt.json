@@ -1,0 +1,64 @@
+{
+  "sourceFile": "ashton-meet-rob.txt",
+  "candidateId": "ashton",
+  "topics": [
+    {
+      "label": "Addressing affordability crisis",
+      "stance": "supports",
+      "evidence": [
+        "people are facing an affordability crisis and growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Reducing wealth inequality",
+      "stance": "supports",
+      "evidence": [
+        "people are facing an affordability crisis and growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Housing affordability",
+      "stance": "supports",
+      "evidence": [
+        "being able to afford the basics like a roof over your head and food on the table"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Food affordability",
+      "stance": "supports",
+      "evidence": [
+        "being able to afford the basics like a roof over your head and food on the table"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Retirement security",
+      "stance": "supports",
+      "evidence": [
+        "looking forward to a comfortable retirement, and still having enough left over to enjoy life with your loved ones"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Labour and worker rights",
+      "stance": "supports",
+      "evidence": [
+        "I've been a dockworker and a union member for over 30 years.",
+        "I've fought for workers and I've fought for my community.",
+        "I know what it means to put in a hard day's work, to worry if the paycheque will stretch far enough, and to stand shoulder-to-shoulder with others to take on the boss – and win."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Coalition-building across social movements for fairness and equity",
+      "stance": "supports",
+      "evidence": [
+        "I've built coalitions across movements fighting for fairness and equity."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

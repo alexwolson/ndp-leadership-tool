@@ -1,0 +1,215 @@
+{
+  "sourceFile": "ashton-home.txt",
+  "candidateId": "ashton",
+  "topics": [
+    {
+      "label": "Triple public, non-profit, and co-op housing construction",
+      "stance": "supports",
+      "evidence": [
+        "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever because they're kept out of the speculative market — and grow Canada's non-market housing supply to 20% by 2040."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Bring private land into public ownership for affordable housing",
+      "stance": "supports",
+      "evidence": [
+        "Bring more private land into public ownership for the construction of non-profit, affordable homes. Prioritize the land close to rapid public transit."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Use public funds for affordable homes rather than luxury investor units",
+      "stance": "supports",
+      "evidence": [
+        "Use public funds to build homes ordinary people can actually afford — not luxury units for investors."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Standardize modular, prefab, and mass-timber construction methods",
+      "stance": "supports",
+      "evidence": [
+        "Standardize modular, prefab, and mass‑timber methods to lower costs."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Modernize zoning to allow gentle density (duplexes, triplexes)",
+      "stance": "supports",
+      "evidence": [
+        "Modernize zoning to allow duplexes, triplexes, and gentle density in every community."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Indigenous Housing Strategy for urban, rural, and northern communities",
+      "stance": "supports",
+      "evidence": [
+        "Invest in housing in Indigenous communities and in an Indigenous Housing Strategy for urban, rural, and northern communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Require Canadian materials (steel, cement, lumber) in federal housing construction",
+      "stance": "supports",
+      "evidence": [
+        "Use Canadian steel, cement, lumber, and manufactured products."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Tie federal housing dollars to prevailing wages and apprenticeship requirements",
+      "stance": "supports",
+      "evidence": [
+        "Tie all federal housing dollars to prevailing wages, apprenticeship requirements, and strong labour standards."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Establish regional prefab plants and expand skilled trades training",
+      "stance": "supports",
+      "evidence": [
+        "Establish regional prefab plants to create local jobs.Train tens of thousands of young workers for careers in the skilled trades and restore the Apprenticeship Completion Grant and the Apprenticeship Incentive Grant."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Restore Apprenticeship Completion Grant and Apprenticeship Incentive Grant",
+      "stance": "supports",
+      "evidence": [
+        "restore the Apprenticeship Completion Grant and the Apprenticeship Incentive Grant."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Ban corporate landlords from buying affordable apartment buildings and starter homes",
+      "stance": "supports",
+      "evidence": [
+        "Ban big corporate landlords from buying affordable apartment buildings and starter homes when they hit the market."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support non-profits and co-ops to acquire affordable housing buildings",
+      "stance": "supports",
+      "evidence": [
+        "Support non-profits, co-ops, and community housing providers to acquire those buildings instead — keeping them affordable forever."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End federal subsidies and CMHC backing for landlords who renovict or price-gouge",
+      "stance": "supports",
+      "evidence": [
+        "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Ban rent-fixing algorithms and AI tools used by landlords to coordinate rent hikes",
+      "stance": "supports",
+      "evidence": [
+        "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Restore one-step union certification",
+      "stance": "supports",
+      "evidence": [
+        "Restore one-step union certification to make it easier for workers to organize."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Crack down on union-busting tactics",
+      "stance": "supports",
+      "evidence": [
+        "Crack down on union-busting tactics."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Repeal section 107 to protect the right to strike",
+      "stance": "supports",
+      "evidence": [
+        "Protect the right to strike by repealing section 107."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Fair pay standards on government contracts and sectoral bargaining",
+      "stance": "supports",
+      "evidence": [
+        "Deliver bigger paycheques by setting fair pay standards on government contracts and expanding sectoral bargaining so whole sectors can negotiate better wages."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Require worker seats on corporate boards",
+      "stance": "supports",
+      "evidence": [
+        "Require worker seats on corporate boards to ensure frontline workers have real influence over decisions that impact their jobs and pay."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Repeal and replace the Temporary Foreign Worker Program",
+      "stance": "supports",
+      "evidence": [
+        "Repeal and replace the Temporary Foreign Worker Program with a fair system that protects all workers, their status, and their labour."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Open work permits and path to permanency for migrant workers",
+      "stance": "supports",
+      "evidence": [
+        "Give migrant workers real power with open work permits, a clear path to permanency, and the freedom to join unions without fear."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Equal rights and protections for all workers regardless of status",
+      "stance": "supports",
+      "evidence": [
+        "End divide-and-conquer tactics by guaranteeing equal rights, protections, and status for all workers."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Employer must prove inability to find Canadian workers before using foreign worker program",
+      "stance": "supports",
+      "evidence": [
+        "Keep jobs fair by requiring employers to prove they can't find qualified Canadian workers, with unions verifying the process."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Federal job guarantee / full employment commitment",
+      "stance": "supports",
+      "evidence": [
+        "If you're ready to work, there will be a place for you — building homes, caring for others, restoring the environment, or strengthening our communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Union-backed jobs with good wages as the standard for public spending",
+      "stance": "supports",
+      "evidence": [
+        "Raise the floor for everyone with good, union-backed jobs that lift wages and working conditions.",
+        "Every public dollar comes with strings attached: corporations must protect Canadian jobs and treat workers with respect."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Transform Bank of Canada mandate to prioritize full employment over inflation",
+      "stance": "supports",
+      "evidence": [
+        "Transform the Bank of Canada's mandate to focus on full employment and creating good, well-paid jobs, not just protecting investors from inflation."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

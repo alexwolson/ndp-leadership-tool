@@ -1,0 +1,90 @@
+{
+  "sourceFile": "mcpherson-environment.txt",
+  "candidateId": "mcpherson",
+  "topics": [
+    {
+      "label": "Reject the jobs-vs-environment false choice",
+      "stance": "opposes",
+      "evidence": ["The false choice between good-paying jobs and a clean environment is one that Liberals and Conservatives consistently push – and it consistently delivers failure on both fronts."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Invest in clean technologies, renewable energy, and energy efficiency",
+      "stance": "supports",
+      "evidence": ["When we invest in clean technologies, renewable energy projects, and energy efficiency, we're not just tackling the climate crisis, we're creating opportunities for this generation and the next."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Meet Paris Agreement commitments including 1.5°C warming limit",
+      "stance": "supports",
+      "evidence": ["The importance of this work goes beyond meeting the international commitments we've made, including the Paris Agreement and the goal of limiting warming to 1.5 degrees Celsius. Yes, we have to meet those commitments, but Canada can and should do more."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Canada should exceed its international climate commitments",
+      "stance": "supports",
+      "evidence": ["Yes, we have to meet those commitments, but Canada can and should do more."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Respect Indigenous inherent and treaty rights and free, prior, and informed consent",
+      "stance": "supports",
+      "evidence": ["to build prosperity that lasts and benefits everyone, we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End subsidies to polluters",
+      "stance": "supports",
+      "evidence": ["By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Invest in green infrastructure",
+      "stance": "supports",
+      "evidence": ["By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Build public transit infrastructure",
+      "stance": "supports",
+      "evidence": ["By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Develop critical minerals, renewable energy, sustainable forestry, and clean manufacturing",
+      "stance": "supports",
+      "evidence": ["We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Create union jobs in the green economy",
+      "stance": "supports",
+      "evidence": ["We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Rethink the Major Projects Office",
+      "stance": "supports",
+      "evidence": ["Rethink the Major Projects Office"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Invest in climate adaptation and nature",
+      "stance": "supports",
+      "evidence": ["Invest in Climate Adaptation and Nature"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Put communities and customers at the centre of clean energy",
+      "stance": "supports",
+      "evidence": ["Put Communities and Customers at the Centre of Clean Energy"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Help families and communities meet climate goals",
+      "stance": "supports",
+      "evidence": ["Help Families and Communities Meet their Climate Goals"],
+      "explicitness": "implied"
+    }
+  ]
+}

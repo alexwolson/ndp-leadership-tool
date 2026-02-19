@@ -1,0 +1,208 @@
+{
+  "sourceFile": "lewis-ideas-green-new-deal.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Green New Deal for Canada",
+      "stance": "supports",
+      "evidence": [
+        "an Avi Lewis-led NDP will champion a Canadian Green New Deal to address both our climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs across this country and make life more affordable for everyone."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Invest 2% of GDP in climate emergency response",
+      "stance": "supports",
+      "evidence": [
+        "We'll create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Green Jobs Transfer fund linked to climate infrastructure",
+      "stance": "supports",
+      "evidence": [
+        "1% will be dedicated to a Green Jobs Transfer linked to funding climate infrastructure projects like clean energy, building retrofits and public transit."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Front-load funding for fossil-fuel-reliant provinces",
+      "stance": "supports",
+      "evidence": [
+        "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expand the Youth Climate Corps",
+      "stance": "supports",
+      "evidence": [
+        "We will also significantly expand the Youth Climate Corps, to train and employ tens of thousands of young people in meaningful jobs in their communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Free public transit",
+      "stance": "supports",
+      "evidence": [
+        "Free and fast public transit, public high-speed rail, and a public inter-community electric bus service, along with a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public high-speed rail",
+      "stance": "supports",
+      "evidence": [
+        "Free and fast public transit, public high-speed rail, and a public inter-community electric bus service, along with a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public inter-community electric bus service",
+      "stance": "supports",
+      "evidence": [
+        "Free and fast public transit, public high-speed rail, and a public inter-community electric bus service, along with a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Zero-emission vehicle mandate",
+      "stance": "supports",
+      "evidence": [
+        "a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public EV charging station infrastructure",
+      "stance": "supports",
+      "evidence": [
+        "a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Heat pumps for all homes",
+      "stance": "supports",
+      "evidence": [
+        "Heat pumps for all, solar panels for every roof and balcony, and a back-up storage battery for every home."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Solar panels for every roof and balcony",
+      "stance": "supports",
+      "evidence": [
+        "Heat pumps for all, solar panels for every roof and balcony, and a back-up storage battery for every home."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Home battery backup storage for every home",
+      "stance": "supports",
+      "evidence": [
+        "Heat pumps for all, solar panels for every roof and balcony, and a back-up storage battery for every home."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "New public enterprises to build and deploy clean energy technology",
+      "stance": "supports",
+      "evidence": [
+        "We will establish a new generation of public enterprises to build and deploy this technology."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "No federal approvals for new pipelines",
+      "stance": "supports",
+      "evidence": [
+        "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "No federal approvals for new offshore oil projects",
+      "stance": "supports",
+      "evidence": [
+        "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "No federal approvals for new LNG terminals",
+      "stance": "supports",
+      "evidence": [
+        "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Coast-to-coast clean energy grid",
+      "stance": "supports",
+      "evidence": [
+        "a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing our economic dependence on the US, and to propel the rapid decarbonization of our economy."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Promote inter-provincial renewable energy exports",
+      "stance": "supports",
+      "evidence": [
+        "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Tax on oil and gas exports to the US (counter-tariff)",
+      "stance": "supports",
+      "evidence": [
+        "An Avi-led NDP will push back against Trump's tariffs with a tax on oil and gas exports to the US"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Windfall profits tax on fossil fuel companies",
+      "stance": "supports",
+      "evidence": [
+        "institute a windfall profits tax to help finance the energy transition and sustainable jobs."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Using fossil fuel company profits to fund energy transition",
+      "stance": "supports",
+      "evidence": [
+        "we'll go after the fossil fuel companies that have made extraordinary profits at our collective expense.",
+        "institute a windfall profits tax to help finance the energy transition and sustainable jobs."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Just transition for fossil fuel workers",
+      "stance": "supports",
+      "evidence": [
+        "In doing so, we will not leave a single energy worker behind. Workers can't transition to a promise or an idea – the jobs need to be waiting.",
+        "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Rapid decarbonization of the economy",
+      "stance": "supports",
+      "evidence": [
+        "to propel the rapid decarbonization of our economy."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Reducing economic dependence on the United States",
+      "stance": "supports",
+      "evidence": [
+        "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

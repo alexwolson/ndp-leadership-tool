@@ -1,0 +1,42 @@
+{
+  "candidateId": "mcquail",
+  "approaches": [
+    {
+      "issueId": "non-market-housing-supply",
+      "summary": [
+        "Redesign the housing system to prioritise affordable, communal arrangements",
+        "Focus on small-scale, community-led housing projects over market-driven development"
+      ]
+    },
+    {
+      "issueId": "wealth-and-capital-taxation",
+      "summary": [
+        "Implement a progressive wealth tax targeting concentrated elite wealth",
+        "Close tax loopholes that the wealthy use to avoid paying their share",
+        "Redesign the tax system to be more equitable and reduce wealth concentration"
+      ]
+    },
+    {
+      "issueId": "clean-energy-transition-pace",
+      "summary": [
+        "Redesign the economy to fit within planetary carrying capacity",
+        "Prioritise community-led, small-scale sustainable projects over GDP-growth model",
+        "Choose renewable energy investment over resource depletion"
+      ]
+    },
+    {
+      "issueId": "electoral-reform",
+      "summary": [
+        "Replace First-Past-the-Post with proportional representation",
+        "Pursue interim strategic electoral cooperation with Greens, Bloc, and allies"
+      ]
+    },
+    {
+      "issueId": "military-spending-and-nato",
+      "summary": [
+        "Oppose increases to military spending on weapons and hardware",
+        "Redirect new tax revenue to real public needs instead of defence procurement"
+      ]
+    }
+  ]
+}

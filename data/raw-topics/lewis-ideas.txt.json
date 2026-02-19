@@ -1,0 +1,186 @@
+{
+  "sourceFile": "lewis-ideas.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Tax the ultra-rich",
+      "stance": "supports",
+      "evidence": ["Tax the ultra-rich", "A bold, winnable plan to tax the ultra-rich and raise the floor for all of us."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End corporate handouts and break up monopolies",
+      "stance": "supports",
+      "evidence": ["End corporate handouts and break up monopolies"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Crack down on corporate hoarding",
+      "stance": "supports",
+      "evidence": ["Crack down on the corporate hoarding class"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Regulate or rein in artificial intelligence",
+      "stance": "supports",
+      "evidence": ["Rein in artificial intelligence"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Defend workers' rights",
+      "stance": "supports",
+      "evidence": ["Defend workers' rights"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Reform Employment Insurance to better serve workers",
+      "stance": "supports",
+      "evidence": ["EI that works for workers"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Justice for migrant workers",
+      "stance": "supports",
+      "evidence": ["Justice for migrant workers"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Democratize the workplace",
+      "stance": "supports",
+      "evidence": ["Save jobs, democratize the workplace"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "National rent cap",
+      "stance": "supports",
+      "evidence": ["Implementing a national rent cap, protecting tenants, and building truly affordable housing.", "Cap the rents & protect tenants"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Protect tenants",
+      "stance": "supports",
+      "evidence": ["Cap the rents & protect tenants", "Implementing a national rent cap, protecting tenants, and building truly affordable housing."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Oppose housing as investment/profit vehicle",
+      "stance": "supports",
+      "evidence": ["Reclaim housing for people, not profit", "Homes for the many, not the money"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Build one million public homes",
+      "stance": "supports",
+      "evidence": ["Build a million public homes", "Building a million public homes"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End homelessness",
+      "stance": "supports",
+      "evidence": ["End homelessness"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Indigenous-led housing strategy",
+      "stance": "supports",
+      "evidence": ["Implement a 'For Indigenous, By Indigenous Housing Strategy'"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expand universal healthcare (head to toe)",
+      "stance": "supports",
+      "evidence": ["Head to toe healthcare", "Fighting to save and expand our healthcare system and care economy."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public (non-profit) elder and long-term care",
+      "stance": "supports",
+      "evidence": ["Elder and long-term care that serves people, not profit"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expand and improve childcare",
+      "stance": "supports",
+      "evidence": ["Expanded and improved childcare"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Value and improve compensation for care workers",
+      "stance": "supports",
+      "evidence": ["Making care work a valued career"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Green New Deal / one million green jobs",
+      "stance": "supports",
+      "evidence": ["A Green New Deal for Canada", "A sustainable jobs plan to create 1 million good green jobs", "Address climate and economic crises at once."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Free and reliable public transit",
+      "stance": "supports",
+      "evidence": ["Free and reliable transit"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Heat pump rollout for all Canadians",
+      "stance": "supports",
+      "evidence": ["Heat pumps for all"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Prioritize electricity transmission over pipelines",
+      "stance": "supports",
+      "evidence": ["Powerlines not pipelines"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Oppose new pipeline infrastructure",
+      "stance": "supports",
+      "evidence": ["Powerlines not pipelines"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Make oil and gas companies pay for climate costs",
+      "stance": "supports",
+      "evidence": ["Make the oil and gas companies pay"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public option for groceries",
+      "stance": "supports",
+      "evidence": ["A public option for groceries", "Bold public alternatives to break corporate monopolies."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public telecom providers",
+      "stance": "supports",
+      "evidence": ["A network of public telecom providers"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Postal banking",
+      "stance": "supports",
+      "evidence": ["Postal banking"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public pharmaceutical manufacturer",
+      "stance": "supports",
+      "evidence": ["A public pharmaceutical manufacturer"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public ownership of key sectors",
+      "stance": "supports",
+      "evidence": ["Solutions as big as the crises facing working Canadians. Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Defend Canadian sovereignty against Trump/US attacks",
+      "stance": "supports",
+      "evidence": ["Trump's attacks on our sovereignty"],
+      "explicitness": "implied"
+    }
+  ]
+}

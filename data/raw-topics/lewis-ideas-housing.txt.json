@@ -1,0 +1,132 @@
+{
+  "sourceFile": "lewis-ideas-housing.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "National rent cap",
+      "stance": "supports",
+      "evidence": [
+        "A national cap on rent increases to give power back to renters and make life more affordable by putting an end to outrageous rent hikes.",
+        "An Avi-led NDP will implement a national rent cap, legislate new tenant protections, tax corporate landlords, and ensure a public builder delivers the affordable housing we need."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Legislating tenant protections against renovictions and displacement",
+      "stance": "supports",
+      "evidence": [
+        "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support for tenant organizing and legal services",
+      "stance": "supports",
+      "evidence": [
+        "ensure access to legal services, and support tenant organizing so renters can defend their rights."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Taxing corporate landlords",
+      "stance": "supports",
+      "evidence": [
+        "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners.",
+        "An Avi-led NDP will implement a national rent cap, legislate new tenant protections, tax corporate landlords, and ensure a public builder delivers the affordable housing we need."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Taxing investment properties",
+      "stance": "supports",
+      "evidence": [
+        "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Federal Housing Secretariat to coordinate housing policy",
+      "stance": "supports",
+      "evidence": [
+        "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever and ensure Ottawa works with other levels of government to treat home-building like the nation-building project it is."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public builder to deliver one million social, co-op, non-profit, and supportive homes",
+      "stance": "supports",
+      "evidence": [
+        "A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years.",
+        "An Avi-led NDP will implement a national rent cap, legislate new tenant protections, tax corporate landlords, and ensure a public builder delivers the affordable housing we need."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Investment in community commons (childcare, libraries, rec centres) alongside housing",
+      "stance": "supports",
+      "evidence": [
+        "Coupled with investment in community commons, that include childcare, libraries and rec centres where people can congregate and thrive."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Coordinated plan to end homelessness across all levels of government",
+      "stance": "supports",
+      "evidence": [
+        "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Priority on supportive housing with wraparound services informed by practitioners",
+      "stance": "supports",
+      "evidence": [
+        "We will ensure that supportive housing with wraparound services is a priority and informed by a practitioner-led advisory council."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Preventing youth homelessness",
+      "stance": "supports",
+      "evidence": [
+        "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "For Indigenous, By Indigenous Housing Strategy",
+      "stance": "supports",
+      "evidence": [
+        "We will work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects.",
+        "Real reconciliation means ensuring that Indigenous communities have safe, affordable, and dignified housing."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Treating housing as a human right rather than a commodity for speculation",
+      "stance": "supports",
+      "evidence": [
+        "We can restore housing as a human right for everyone, not a get-rich-quick scheme for speculators.",
+        "An Avi-led NDP would treat the housing crisis as a massive market failure that can be fixed with policies to:"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to real estate speculation and corporate landlord profit",
+      "stance": "opposes",
+      "evidence": [
+        "While corporate landlords and real estate investors profit from speculation, working class Canadians are forced to choose between paying the rent, buying groceries, and filling prescriptions.",
+        "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Closing the housing gap between Indigenous and non-Indigenous communities",
+      "stance": "supports",
+      "evidence": [
+        "the federal government has abjectly failed in its responsibility to close the housing gap between Indigenous and non-Indigenous communities."
+      ],
+      "explicitness": "implied"
+    }
+  ]
+}

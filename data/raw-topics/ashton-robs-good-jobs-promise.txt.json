@@ -1,0 +1,105 @@
+{
+  "sourceFile": "ashton-robs-good-jobs-promise.txt",
+  "candidateId": "ashton",
+  "topics": [
+    {
+      "label": "Federal job guarantee program",
+      "stance": "supports",
+      "evidence": [
+        "Rob Ashton's Good Jobs Promise is a commitment to turn that around, to put power and prosperity back in the hands of the people who make this country run. It's a national commitment that everyone who wants to work can count on a good job with fair wages, safe conditions, dignity on the job, and a union to back them up.",
+        "A job for everyone who wants one.\nIf you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities. No more being cast aside because the \"market\" says you don't fit."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Union-backed public employment",
+      "stance": "supports",
+      "evidence": [
+        "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Raising wage floors / minimum labour standards",
+      "stance": "supports",
+      "evidence": [
+        "Fair wages, strong standards.\nWe'll raise the floor for everyone. These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Massive public investment in housing",
+      "stance": "supports",
+      "evidence": [
+        "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs and rebuild the country from the ground up."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Massive public investment in transit",
+      "stance": "supports",
+      "evidence": [
+        "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs and rebuild the country from the ground up."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Massive public investment in clean energy",
+      "stance": "supports",
+      "evidence": [
+        "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs and rebuild the country from the ground up."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Attaching job-protection conditions to corporate subsidies",
+      "stance": "supports",
+      "evidence": [
+        "No more corporate free rides.\nEvery public dollar will come with strings attached. If a corporation takes public money, it must protect Canadian jobs and treat workers with respect. No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Ending unconditional corporate subsidies",
+      "stance": "supports",
+      "evidence": [
+        "No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expanding the Bank of Canada mandate to include full employment",
+      "stance": "supports",
+      "evidence": [
+        "A Central Bank that works for people.\nThe Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job — because an economy that serves capital instead of people is a broken one."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Inflation-only mandate for the Bank of Canada",
+      "stance": "opposes",
+      "evidence": [
+        "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job — because an economy that serves capital instead of people is a broken one."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Public investment in environmental restoration jobs",
+      "stance": "supports",
+      "evidence": [
+        "If you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities.",
+        "These are jobs that serve the public good: building homes, maintaining infrastructure, caring for people, restoring the environment, and protecting the future we share."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Publicly funded care work / care economy jobs",
+      "stance": "supports",
+      "evidence": [
+        "These are jobs that serve the public good: building homes, maintaining infrastructure, caring for people, restoring the environment, and protecting the future we share.",
+        "If you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

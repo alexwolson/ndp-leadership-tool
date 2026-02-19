@@ -1,0 +1,105 @@
+{
+  "sourceFile": "mcpherson-updates.txt",
+  "candidateId": "mcpherson",
+  "topics": [
+    {
+      "label": "Protect workers' right to independent union representation",
+      "stance": "supports",
+      "evidence": [
+        "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Oppose employer-dominated unions",
+      "stance": "supports",
+      "evidence": [
+        "McPherson tables bill to protect workers from employer-dominated unions"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support human rights in Iran and pressure on the Iranian regime",
+      "stance": "supports",
+      "evidence": [
+        "I strongly condemn the horrific attacks on brave Iranian people, and I am deeply concerned for the well-being of thousands of Iranian protesters, including the loved ones of many Canadians.",
+        "For years, I have urged the Government of Canada to do more to support the human rights of the Iranian people."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support democracy and freedom for the Iranian people",
+      "stance": "supports",
+      "evidence": [
+        "Iranian people, like all people, deserve a future that is democratic and free."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Condemn antisemitism",
+      "stance": "supports",
+      "evidence": [
+        "My heart is with the Jewish community following the terrorist attack at a Hanukkah event in Australia. An act of antisemitism like this shatters more than a single gathering."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Solidarity with the Palestinian people",
+      "stance": "supports",
+      "evidence": [
+        "On the International Day of Solidarity with the Palestinian People, I honour the Palestinian-Canadian community and Palestinian people around the world."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Oppose the Liberal budget (voted against it)",
+      "stance": "opposes",
+      "evidence": [
+        "Tonight I voted no to the Liberal budget.",
+        "Canadians are facing a cost-of-living crisis, communities are struggling with underfunded services, and people have been clear that they expect Parliament to deliver real, practical solutions. I reviewed this budget closely to see whether it met that test."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Address cost-of-living crisis",
+      "stance": "supports",
+      "evidence": [
+        "Canadians are facing a cost-of-living crisis, communities are struggling with underfunded services, and people have been clear that they expect Parliament to deliver real, practical solutions."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Characterize Israeli military actions in Gaza as genocide",
+      "stance": "supports",
+      "evidence": [
+        "For over two years, Canadians from across the country have been speaking out against the genocide that is taking place in Gaza. The images we have all seen have been horrific and deeply troubling - a testament to the brutality of the actions the Israeli army and Netanyahu's regime are inflicting on the people of Gaza."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Improve services and recognition for Indigenous veterans",
+      "stance": "supports",
+      "evidence": [
+        "Many Indigenous veterans still face barriers when they return home. Barriers to care, and to the dignity they deserve.",
+        "So, as we remember and show our appreciation, we must also commit to doing better."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Canada take action on the Sudan humanitarian crisis",
+      "stance": "supports",
+      "evidence": [
+        "The horrific crisis in Sudan is not simply a humanitarian crisis. It is a failure of the international community, including Canada, to stop the warring parties, despite months of calls from all experts, humanitarians, and Sudanese people that this crisis was worsening. The blood is on our hands – and Canada must take immediate action that it has so far refused to take."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Criticism of Canada's inaction on international humanitarian crises",
+      "stance": "supports",
+      "evidence": [
+        "It is a failure of the international community, including Canada, to stop the warring parties, despite months of calls from all experts, humanitarians, and Sudanese people that this crisis was worsening. The blood is on our hands – and Canada must take immediate action that it has so far refused to take."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

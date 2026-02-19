@@ -1,0 +1,46 @@
+{
+  "sourceFile": "johnston-endorsements.txt",
+  "candidateId": "johnston",
+  "topics": [
+    {
+      "label": "Advocacy for Indigenous peoples at the federal level",
+      "stance": "supports",
+      "evidence": [
+        "Collectively, our support will give Tanille the strength and determination to speak on our behalf at the National Level."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Advocacy for frontline healthcare workers",
+      "stance": "supports",
+      "evidence": [
+        "Her strong and unwavering advocacy for healthcare workers is especially meaningful to me. Canada's hospitals need leaders who prioritize and protect frontline staff, particularly as we continue to face significant challenges."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Support for rural communities",
+      "stance": "supports",
+      "evidence": [
+        "I am confident that she will continue to support and advocate for our rural communities, ensuring we are never left behind."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Support for young people in politics",
+      "stance": "supports",
+      "evidence": [
+        "I hate gatekeeping, and I want to foster a party that works for young people."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Compassionate and progressive political approach",
+      "stance": "supports",
+      "evidence": [
+        "Tanille inspired me because of her compassionate and fearless politics. We need more voices like hers in our movement."
+      ],
+      "explicitness": "implied"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "sourceFile": "johnston-updates.txt",
+  "candidateId": "johnston",
+  "topics": [
+    {
+      "label": "Opposition to pipeline MOU",
+      "stance": "opposes",
+      "evidence": ["It's a NO from B.C., a NO from Coastal First Nations, and a NO from our children who will have to suffer the consequences."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Concerns about corporate-run AI policy and its harms",
+      "stance": "opposes",
+      "evidence": ["With Canada's Liberal Government going \"ALL IN\" on American, Corporate-Run Artificial Intelligence (AI) with no consideration for the harms it will cause Canadians…"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Recognition of Palestine solidarity and genocide framing",
+      "stance": "supports",
+      "evidence": ["On this International Day of Solidarity with the Palestinian People, we remember those killed in this genocide and those who continue to live under occupation."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Condemnation of Israeli treatment of Canadian MPs",
+      "stance": "opposes",
+      "evidence": ["The behaviour of Israeli border guards toward Canadian MPs while they were travelling to visit Palestine is unacceptable."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support for human rights as a daily essential",
+      "stance": "supports",
+      "evidence": ["On this International Human Rights Day, I want to echo the UN's message that human rights are an everyday essential that impact us on a daily basis."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Action on gender-based violence and femicide",
+      "stance": "supports",
+      "evidence": ["Today, we remember the 14 women whose lives were taken in the 1989 École Polytechnique femicide — an anti-feminist act of gender-based violence."],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Advocacy for people with disabilities",
+      "stance": "supports",
+      "evidence": ["As someone living with celiac disease myself and as a social worker who's entire career has revolved around advocating for people living under broken systems, I'm taking this day to recognize the challenges faced by people living with disabilities every single day."],
+      "explicitness": "implied"
+    },
+    {
+      "label": "People and planet first AI policy",
+      "stance": "supports",
+      "evidence": ["Putting People & Planet First In AI Policy"],
+      "explicitness": "implied"
+    }
+  ]
+}

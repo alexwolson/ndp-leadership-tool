@@ -1,0 +1,54 @@
+{
+  "sourceFile": "mcpherson-home.txt",
+  "candidateId": "mcpherson",
+  "topics": [
+    {
+      "label": "Protecting public health care",
+      "stance": "supports",
+      "evidence": ["advanced legislation to protect pensions, defend public health care, strengthen environmental reviews, and support people living with ADHD"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Protecting pensions",
+      "stance": "supports",
+      "evidence": ["advanced legislation to protect pensions, defend public health care, strengthen environmental reviews, and support people living with ADHD"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Strengthening environmental reviews",
+      "stance": "supports",
+      "evidence": ["advanced legislation to protect pensions, defend public health care, strengthen environmental reviews, and support people living with ADHD"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support for people living with ADHD",
+      "stance": "supports",
+      "evidence": ["advanced legislation to protect pensions, defend public health care, strengthen environmental reviews, and support people living with ADHD"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Human rights advocacy",
+      "stance": "supports",
+      "evidence": ["Heather spent nearly 20 years in the non-profit sector, working for human rights, sustainable development, and global justice"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Sustainable development",
+      "stance": "supports",
+      "evidence": ["Heather spent nearly 20 years in the non-profit sector, working for human rights, sustainable development, and global justice"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Indigenous knowledge and sustainability",
+      "stance": "supports",
+      "evidence": ["With a Master's degree in education focused on Indigenous knowledge and sustainability, she has always been grounded in service and fairness."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Building a more peaceful and just world (foreign policy/international affairs)",
+      "stance": "supports",
+      "evidence": ["She has forced government action on building a more peaceful and just world"],
+      "explicitness": "explicit"
+    }
+  ]
+}

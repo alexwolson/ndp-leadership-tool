@@ -1,0 +1,108 @@
+{
+  "sourceFile": "lewis-news.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Oppose new pipeline construction",
+      "stance": "opposes",
+      "evidence": ["\"This pipeline will not be built. Not in B.C., not here in Quebec, not anywhere, it is not going to happen\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Halt increases in fossil fuel production",
+      "stance": "opposes",
+      "evidence": ["\"We cannot keep increasing fossil fuel production in this country. It is as much an addiction to the revenues from fossil fuels from provincial and federal governments as it is an addiction to the substance itself.\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Green New Deal platform",
+      "stance": "supports",
+      "evidence": ["Lewis Pitches Green New Deal in Race to Lead NDP"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public option for groceries",
+      "stance": "supports",
+      "evidence": ["Avi Lewis launches NDP leadership bid promising a 'public option' for groceries"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Rebuilding public services",
+      "stance": "supports",
+      "evidence": ["'We need a mass program of deshittification': Avi Lewis on rebuilding Canada's public services"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Welcoming American progressive refugees/migrants",
+      "stance": "supports",
+      "evidence": ["\"When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Electoral reform",
+      "stance": "supports",
+      "evidence": ["You can't beat Canada's far-right with a broken electoral system"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Targeting AI data centres (regulation or taxation)",
+      "stance": "supports",
+      "evidence": ["NDP leadership candidate Avi Lewis goes after AI data centres"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Creating unionized jobs",
+      "stance": "supports",
+      "evidence": ["Avi Lewis: How to create thousands of unionized jobs"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Challenging billionaire class / wealth concentration",
+      "stance": "supports",
+      "evidence": ["The NDP's next leader must be ready to challenge Canada's billionaire class", "Join the Avi Lewis campaign for leader to return the NDP to its roots: a party for the many, not the money.", "Avi Lewis in Canadian media: making the case for a party that serves the many, not the money, with solutions as big as the crises facing working Canadians."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Re-democratizing the NDP party",
+      "stance": "supports",
+      "evidence": ["\"We're going back to our base with our humility, and we're going to focus on re-democratizing the party.\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposing Alberta energy pipeline deal",
+      "stance": "opposes",
+      "evidence": ["'Sellout of the century': NDP leadership candidates decry Alberta energy deal in first debate"],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Prioritizing climate policy",
+      "stance": "supports",
+      "evidence": ["NDP's Avi Lewis wants to put climate back on the table", "\"We're in an emergency. We have got to start talking\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Bold/large-scale policy solutions",
+      "stance": "supports",
+      "evidence": ["'Big-swing solutions': NDP leadership candidate Avi Lewis rolls into Calgary", "Only one candidate proposed bold policies at the NDP leadership forum"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Maintaining multi-party political system (opposing two-party consolidation)",
+      "stance": "supports",
+      "evidence": ["\"Do we really want to be a two-party system like the U.S.?\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "NDP Labour Plan / workers' rights",
+      "stance": "supports",
+      "evidence": ["Avi Lewis's NDP Labour Plan Is A Remarkable Document"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposing pro-Israel groups accused of anti-Palestinian racism",
+      "stance": "supports",
+      "evidence": ["NDP's Avi Lewis helps author report accusing pro-Israel Jewish group of promoting anti-Palestinian racism"],
+      "explicitness": "implied"
+    }
+  ]
+}

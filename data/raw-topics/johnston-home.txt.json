@@ -1,0 +1,84 @@
+{
+  "sourceFile": "johnston-home.txt",
+  "candidateId": "johnston",
+  "topics": [
+    {
+      "label": "Affordable and diverse housing",
+      "stance": "supports",
+      "evidence": ["Diverse and affordable housing"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Equitable access to healthcare",
+      "stance": "supports",
+      "evidence": ["Equitable access to healthcare"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Environmental protection",
+      "stance": "supports",
+      "evidence": ["Protecting the environment"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Free and accessible post-secondary education",
+      "stance": "supports",
+      "evidence": ["Free and accessible post-secondary education"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expanding childcare spaces",
+      "stance": "supports",
+      "evidence": ["Increasing childcare spaces across the board"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Electoral reform (proportional representation)",
+      "stance": "supports",
+      "evidence": ["Meaningful and proportional electoral reform"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Investment in public transit and alternative transportation",
+      "stance": "supports",
+      "evidence": ["Better public transit and alternative methods of transportation"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Increased Indigenous representation in government decision-making",
+      "stance": "supports",
+      "evidence": ["Increasing the representation and participation of Indigenous persons in local, regional, provincial and federal decision making."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Alliance or cooperation deal with the Green Party",
+      "stance": "supports",
+      "evidence": ["\"I offer that if we can make a deal like that with liberals, what's stopping us from making a deal like that with the greens?\" Johnston said. \"Depending on how many seats they hold, depending on how many seats we get, that could be a pretty strong level for getting some things done.\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Inclusion of marginalized groups in the NDP",
+      "stance": "supports",
+      "evidence": ["\"Our First Nations, our Metis, our Inuit, our seniors population, our veterans, our 2SLGBTQIA community, our people of invisible and visible disabilities,\" Johnston said. \"There are so many people that I feel haven't felt like they're not completely included in the NDP, or don't see themselves in the NDP, and I want to make sure that they do, because we are their party. We are here for them. They are us.\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Indigenous rights and reconciliation",
+      "stance": "supports",
+      "evidence": ["Throughout her career, Johnston has been a tireless champion for social equity and Indigenous rights … Her campaign launch signals a clear break from the status quo, prioritizing authenticity and a leadership style rooted in integrity, inclusion and inspiration."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Grassroots, community-based NDP renewal",
+      "stance": "supports",
+      "evidence": ["\"Our work needs to start by going back to the people, and as soon as possible,\" Johnston said. \"We weren't showing up in the way that they needed us to, and so we need to return, own the criticisms that are going to come at us and say, 'Let's do it differently.'\""],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Supporting the working class",
+      "stance": "supports",
+      "evidence": ["'We Need To Support The Working Class' – A Tyee Q&A"],
+      "explicitness": "explicit"
+    }
+  ]
+}

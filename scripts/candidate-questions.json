@@ -1,0 +1,64 @@
+{
+  "issues": [
+    {
+      "id": "non-market-housing-supply",
+      "problem": "Scaling up non-market housing",
+      "context": "Canada's housing shortage is broadly acknowledged, but candidates diverge sharply on the primary mechanism — from dedicated public builders and banning corporate landlords to emergency declarations that unlock federal land and coordination powers."
+    },
+    {
+      "id": "rent-control-tenant-protection",
+      "problem": "Rent control and tenant power",
+      "context": "With rents rising sharply in major cities, candidates differ on whether and how to cap rents federally — ranging from national rent caps backed by anti-renoviction legislation to banning rent-fixing algorithms to broader corporate control restrictions."
+    },
+    {
+      "id": "fossil-fuel-infrastructure",
+      "problem": "New fossil fuel infrastructure approvals",
+      "context": "Whether the federal government should approve new pipelines, LNG terminals, and offshore oil projects is a live flashpoint. Candidates range from blanket prohibitions on new approvals to consent-based Indigenous rights frameworks to clean energy investment without explicit moratoriums."
+    },
+    {
+      "id": "public-ownership-expansion",
+      "problem": "Public ownership to fix broken markets",
+      "context": "Candidates diverge sharply on whether to build new public enterprises as a direct counter to corporate monopolies — from an expansive suite of public grocers, telecoms, and pharma manufacturers to postal banking alone to concentrating new public ownership only in housing and energy."
+    },
+    {
+      "id": "wealth-and-capital-taxation",
+      "problem": "Taxing wealth and capital gains",
+      "context": "All candidates support higher taxes on the wealthy, but the specific mechanisms and aggressiveness differ — from annual wealth taxes and inheritance taxes to 80% marginal rates above $1M to closing loopholes and treating capital gains as ordinary income."
+    },
+    {
+      "id": "union-rights-and-labour-law",
+      "problem": "Strengthening union rights and coverage",
+      "context": "Candidates share pro-union values but differ on which legal levers to pull — one-step certification, sectoral bargaining, and worker board seats versus gig worker rights and buyout provisions versus minimum wage floors and scab labour bans."
+    },
+    {
+      "id": "federal-job-guarantee",
+      "problem": "Federal job guarantee or employment floor",
+      "context": "Candidates differ on whether the federal government should guarantee employment directly. Approaches range from a full job guarantee paired with a Bank of Canada mandate change, to youth-focused job programs, to linking job creation to green investment rather than a federal employment floor."
+    },
+    {
+      "id": "clean-energy-transition-pace",
+      "problem": "Speed and scope of energy transition",
+      "context": "Beyond agreeing that fossil fuel subsidies should end, candidates diverge sharply on pace and scale — from a Green New Deal at 2% of GDP with windfall taxes on oil companies to binding GHG targets with a carbon market to redesigning the economy within planetary limits."
+    },
+    {
+      "id": "ai-and-automation-governance",
+      "problem": "Governing AI in the workplace",
+      "context": "Generative AI and algorithmic management are emerging as a live labour and housing issue. Candidates range from pausing AI data centre expansion and requiring worker consent before deployment to union involvement in AI decisions to banning rent-fixing algorithms specifically."
+    },
+    {
+      "id": "electoral-reform",
+      "problem": "Proportional representation",
+      "context": "Electoral reform divides candidates on ambition and urgency — from explicit mixed-member proportional representation commitments with interim electoral cooperation to general PR support to silence on the issue in published platforms."
+    },
+    {
+      "id": "post-secondary-costs",
+      "problem": "Eliminating post-secondary tuition and debt",
+      "context": "Post-secondary affordability is addressed differently — from eliminating all tuition and administrative fees with 0% interest on student debt to free education only for care workers and nurses to expanding trades apprenticeships rather than tackling university costs."
+    },
+    {
+      "id": "military-spending-and-nato",
+      "problem": "Defence spending and NATO commitments",
+      "context": "As pressure mounts to increase defence spending toward NATO's 2% GDP target, candidates differ — from explicit opposition to military spending increases to peacekeeping-first priorities with parliamentary vote requirements to caution about spending increases that come at the expense of public services."
+    }
+  ]
+}

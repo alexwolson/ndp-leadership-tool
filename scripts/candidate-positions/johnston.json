@@ -1,0 +1,82 @@
+{
+  "candidateId": "johnston",
+  "approaches": [
+    {
+      "issueId": "fossil-fuel-infrastructure",
+      "summary": [
+        "Oppose pipelines rejected by BC and Coastal First Nations",
+        "Rescind all tax breaks and subsidies for fossil fuel industries",
+        "Discourage bulk exports of unprocessed fossil fuels",
+        "Transition energy policy toward solar, wind, wave, and geothermal"
+      ]
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": [
+        "Create a publicly owned telecom crown corporation for affordable internet",
+        "Re-establish Canada Post banking as a publicly owned basic banking service",
+        "Establish a crown corporation to manufacture vaccines and pharmaceuticals",
+        "Halt all public-private partnerships for public service delivery"
+      ]
+    },
+    {
+      "issueId": "wealth-and-capital-taxation",
+      "summary": [
+        "Set 80% marginal income tax rate on earnings above $1 million",
+        "Apply 1% annual wealth tax on personal fortunes over $20 million",
+        "Restore corporate tax rate to 18% and close offshore tax havens",
+        "Impose excess profit tax at double the rate during crises"
+      ]
+    },
+    {
+      "issueId": "union-rights-and-labour-law",
+      "summary": [
+        "Set federal minimum wage at $20/hour indexed to inflation",
+        "Ban scab labour in all federally regulated disputes",
+        "Abolish unpaid internships across federal jurisdiction",
+        "Enshrine proactive pay equity in law"
+      ]
+    },
+    {
+      "issueId": "clean-energy-transition-pace",
+      "summary": [
+        "Establish binding GHG reduction targets and clear regulatory standards",
+        "Create a revenue-generating carbon market tied to government-set targets",
+        "Invest in solar, wind, wave, and geothermal with clean energy sharing across provinces",
+        "Provide substantive transition support for workers leaving fossil fuel industries"
+      ]
+    },
+    {
+      "issueId": "ai-and-automation-governance",
+      "summary": [
+        "Require worker and union engagement before any workplace AI deployment",
+        "Hold employers legally accountable for AI-driven job loss and safety impacts",
+        "Oppose government adoption of corporate-run AI without worker protections"
+      ]
+    },
+    {
+      "issueId": "electoral-reform",
+      "summary": [
+        "Reform federal elections through mixed-member proportional representation",
+        "Lower the voting age from 18 to 16",
+        "Abolish the unelected Senate"
+      ]
+    },
+    {
+      "issueId": "post-secondary-costs",
+      "summary": [
+        "Eliminate all tuition and administrative fees in collaboration with provinces",
+        "Set student loan interest to 0% and create debt relief and forgiveness programs"
+      ]
+    },
+    {
+      "issueId": "military-spending-and-nato",
+      "summary": [
+        "Make peacekeeping and peace-building the primary military priority",
+        "Require a parliamentary vote before any military intervention",
+        "Oppose nuclear arms build-up and reject ballistic missile defence programs",
+        "Prohibit arms sales where there is any risk of human rights violations"
+      ]
+    }
+  ]
+}

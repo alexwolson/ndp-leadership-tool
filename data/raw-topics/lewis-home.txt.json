@@ -1,0 +1,36 @@
+{
+  "sourceFile": "lewis-home.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Public ownership of key sectors",
+      "stance": "supports",
+      "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Worker power / labour rights",
+      "stance": "supports",
+      "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Climate justice",
+      "stance": "supports",
+      "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Care economy / economy built on care",
+      "stance": "supports",
+      "evidence": ["Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposing a system rigged for the wealthy / economic inequality",
+      "stance": "opposes",
+      "evidence": ["It's time for the NDP to return to its roots—fighting a system rigged for the rich that leaves the rest of us behind.", "We can build a Canada based on care instead of greed, but only if we do it together."],
+      "explicitness": "explicit"
+    }
+  ]
+}

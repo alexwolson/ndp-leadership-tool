@@ -1,0 +1,92 @@
+{
+  "sourceFile": "mcpherson-housing.txt",
+  "candidateId": "mcpherson",
+  "topics": [
+    {
+      "label": "Declare a National Housing Emergency",
+      "stance": "supports",
+      "evidence": [
+        "we will marshal the necessary resources by declaring a National Housing Emergency",
+        "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Housing as a human right (not a commodity)",
+      "stance": "supports",
+      "evidence": [
+        "New Democrats believe housing is a human right – a place for people to live and thrive, not a corporate investment opportunity."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End corporate control of housing / stop housing profiteering",
+      "stance": "supports",
+      "evidence": [
+        "Take Housing Back from Corporate Control",
+        "Stop Profiteering: End Corporate Control of Housing"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expand public builders and housing co-operatives",
+      "stance": "supports",
+      "evidence": [
+        "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
+        "Build What Has Been Lost: Public Builders, Co-ops, and Real Affordability"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Renter protections and security",
+      "stance": "supports",
+      "evidence": [
+        "Make It Fair: Security for Renters, Hope for Buyers",
+        "ensure every renter has a safe, affordable place to live"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support for home ownership",
+      "stance": "supports",
+      "evidence": [
+        "To make the dream of owning a home real",
+        "Make It Fair: Security for Renters, Hope for Buyers"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Indigenous-led housing solutions",
+      "stance": "supports",
+      "evidence": [
+        "Indigenous-Led Housing Solutions: Partner with Indigenous Leadership"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End homelessness",
+      "stance": "supports",
+      "evidence": [
+        "End Homelessness: No One Left Without a Home"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Use of federal land for housing",
+      "stance": "supports",
+      "evidence": [
+        "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public reporting and accountability on housing outcomes",
+      "stance": "supports",
+      "evidence": [
+        "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact.",
+        "Housing should be measured in homes built and lives changed, not just market prices."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "sourceFile": "lewis-ideas-public-options.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "Public grocery option to cut food costs",
+      "stance": "supports",
+      "evidence": [
+        "A low-cost public alternative to the big grocery chains. By using a high volume, warehouse style model with subsidized rent and utilities, and backed up by networked local and regional food hubs to bring in local foods, grocery costs could be cut by as much as 30-40%."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Network of public telecom providers",
+      "stance": "supports",
+      "evidence": [
+        "A range of public options to lower telecom prices across the country, including a network of public telecom service providers —inspired by the success of Saskatchewan's publicly-owned SaskTel —to guarantee universal, affordable and high-speed connectivity, including in rural, remote and Indigenous communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public homebuilder to deliver one million homes",
+      "stance": "supports",
+      "evidence": [
+        "A public builder to deliver one million social, co-op, non-profit and supportive homes within five years, cutting costs and speeding construction by using federal lands where appropriate, adopting modular and pre-fab designs, and using scalable, repeatable construction techniques to speed delivery."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Postal banking services",
+      "stance": "supports",
+      "evidence": [
+        "Banking services through the post office like France and Italy so all Canadians have access to affordable accounts, financial services and loans. Postal banking breaks the payday lenders' monopoly, keeps more money in the local economy and protects the most vulnerable."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public pharmaceutical manufacturer (Connaught 2.0)",
+      "stance": "supports",
+      "evidence": [
+        "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expanding public ownership to lower costs and create union jobs",
+      "stance": "supports",
+      "evidence": [
+        "That means expanding public ownership to lower bills and improve services while creating good union jobs in the process."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Breaking up corporate monopolies in groceries, telecom, and banking",
+      "stance": "supports",
+      "evidence": [
+        "It's time to take the power back from the price-fixing corporate cartels that have a stranglehold on our economy and put it in the hands of the people.",
+        "In so many sectors of our economy, the market is failing us. While families are forced to choose between groceries and rent, three grocery giants dominate our food system and make billions in profits. Three big telecom companies monopolize our phone and internet plans. Five big banks control our financial services sector."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Use of federal lands for public housing construction",
+      "stance": "supports",
+      "evidence": [
+        "cutting costs and speeding construction by using federal lands where appropriate, adopting modular and pre-fab designs, and using scalable, repeatable construction techniques to speed delivery."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Universal affordable high-speed internet connectivity including rural and Indigenous communities",
+      "stance": "supports",
+      "evidence": [
+        "to guarantee universal, affordable and high-speed connectivity, including in rural, remote and Indigenous communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Reducing reliance on multinational pharma and foreign supply chains",
+      "stance": "supports",
+      "evidence": [
+        "rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

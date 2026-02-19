@@ -1,0 +1,71 @@
+{
+  "sourceFile": "mcquail-about-tony.txt",
+  "candidateId": "mcquail",
+  "topics": [
+    {
+      "label": "Sustainable and regenerative agriculture",
+      "stance": "supports",
+      "evidence": [
+        "For more than 50 years, Tony has been a leader in sustainable agriculture and rural development.",
+        "they transformed depleted farmland into a thriving regenerative farm, proving that ecological renewal and economic resilience can go hand in hand"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Ecological stewardship for farmers",
+      "stance": "supports",
+      "evidence": [
+        "He also helped develop Ontario's Environmental Farm Plan Program, which continues to guide farmers toward ecological stewardship."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Renewable energy over fossil fuel resource depletion",
+      "stance": "supports",
+      "evidence": [
+        "renewable energy over resource depletion"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Addressing inequality through redistribution",
+      "stance": "supports",
+      "evidence": [
+        "Built on the pillars of Representation, Regeneration, and Redistribution, his approach prioritizes cooperation over division, renewable energy over resource depletion, and fairness over unchecked inequality."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Uniting progressive political forces",
+      "stance": "supports",
+      "evidence": [
+        "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Addressing root causes of environmental collapse",
+      "stance": "supports",
+      "evidence": [
+        "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Cooperation over political division",
+      "stance": "supports",
+      "evidence": [
+        "his approach prioritizes cooperation over division"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Rural development and farmer training",
+      "stance": "supports",
+      "evidence": [
+        "he co-founded the Ecological Farmers Association of Ontario, helped launch the Collaborative Regional Alliance for Farmer Training"
+      ],
+      "explicitness": "explicit"
+    }
+  ]
+}

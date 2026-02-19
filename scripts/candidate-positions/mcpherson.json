@@ -1,0 +1,53 @@
+{
+  "candidateId": "mcpherson",
+  "approaches": [
+    {
+      "issueId": "non-market-housing-supply",
+      "summary": [
+        "Declare a National Housing Emergency to unlock federal land, funding, and coordination",
+        "Restore public builders and housing co-ops as the centre of Canada's housing supply",
+        "End corporate control of housing; treat housing as a human right, not an investment",
+        "Partner with Indigenous leadership on Indigenous-led housing solutions"
+      ]
+    },
+    {
+      "issueId": "fossil-fuel-infrastructure",
+      "summary": [
+        "End all subsidies to fossil fuel polluters",
+        "Require free, prior, and informed consent of Indigenous peoples for major projects",
+        "Rethink the Major Projects Office to align approvals with climate commitments"
+      ]
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": [
+        "Expand public builders and housing co-operatives to deliver non-market homes",
+        "Put communities and customers at the centre of clean energy ownership and delivery"
+      ]
+    },
+    {
+      "issueId": "union-rights-and-labour-law",
+      "summary": [
+        "Table legislation banning employer-dominated unions, protecting independent representation"
+      ]
+    },
+    {
+      "issueId": "federal-job-guarantee",
+      "summary": [
+        "Guarantee every young Canadian access to real jobs, training, and career pathways",
+        "Create year-round community work placements for youth across Canada",
+        "Build a national mentorship network connecting young workers with experienced Canadians",
+        "Provide targeted support removing systemic barriers to youth employment"
+      ]
+    },
+    {
+      "issueId": "clean-energy-transition-pace",
+      "summary": [
+        "End fossil fuel subsidies and redirect investment to clean technologies and renewables",
+        "Invest in green infrastructure and a public transit system as climate and jobs strategy",
+        "Commit Canada to exceed Paris Agreement targets, not merely meet them",
+        "Develop critical minerals, sustainable forestry, and clean manufacturing for union jobs"
+      ]
+    }
+  ]
+}

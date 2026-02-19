@@ -1,0 +1,126 @@
+{
+  "sourceFile": "lewis-ideas-dignified-work.txt",
+  "candidateId": "lewis",
+  "topics": [
+    {
+      "label": "National Worker Ownership Fund",
+      "stance": "supports",
+      "evidence": ["Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Right of First Refusal legislation for workers to purchase their workplace",
+      "stance": "supports",
+      "evidence": ["Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Right to strike",
+      "stance": "supports",
+      "evidence": ["Defend the right to strike and make it easier for workers to form a union."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Easier union formation",
+      "stance": "supports",
+      "evidence": ["Defend the right to strike and make it easier for workers to form a union."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Pause expansion of AI data centres in Canada",
+      "stance": "supports",
+      "evidence": ["Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health and wellbeing first."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Human guarantee for federal public services",
+      "stance": "supports",
+      "evidence": ["Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Bill of rights for gig workers",
+      "stance": "supports",
+      "evidence": ["A bill of rights for gig workers."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Transparency and consent requirements for workplace AI use",
+      "stance": "supports",
+      "evidence": ["Ensure transparency and consent for the use of AI in the workplace."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Protection of telework arrangements",
+      "stance": "supports",
+      "evidence": ["Defend telework arrangements and fully implement pay equity in the public service."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Full implementation of pay equity in the public service",
+      "stance": "supports",
+      "evidence": ["Defend telework arrangements and fully implement pay equity in the public service."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Expansion of Employment Insurance (EI) accessibility and universality",
+      "stance": "supports",
+      "evidence": ["Expand employment insurance so that it's accessible and universal."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Increase EI benefits to 75% of previous earnings",
+      "stance": "supports",
+      "evidence": ["Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit on combined parental special benefits and regular benefits."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Eliminate 50-week limit on combined parental and regular EI benefits",
+      "stance": "supports",
+      "evidence": ["Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit on combined parental special benefits and regular benefits."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Eliminate exploitative work permit restrictions for migrant workers",
+      "stance": "supports",
+      "evidence": ["Eliminate exploitative work permit restrictions."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Welcoming refugees",
+      "stance": "supports",
+      "evidence": ["Welcome refugees."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Single-tier immigration system based on permanent resident status",
+      "stance": "supports",
+      "evidence": ["Build a single-tier immigration system based on permanent resident status for all and equal rights."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to union busting",
+      "stance": "opposes",
+      "evidence": ["Some of these threats have been the same for decades: union busting, governments trampling on the right to strike, and big corporations threatening to close up shop and move production elsewhere."],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Humans-first AI policy to protect jobs from generative AI",
+      "stance": "supports",
+      "evidence": ["And when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Support for workers in creative industries against tech billionaires",
+      "stance": "supports",
+      "evidence": ["When tech billionaires threaten the livelihoods of workers in creative industries, we will fight to protect the fruits of their labour."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Worker buyouts of closing plants",
+      "stance": "supports",
+      "evidence": ["When a plant closes, we will be there to help workers buy it and run it themselves."],
+      "explicitness": "explicit"
+    }
+  ]
+}
