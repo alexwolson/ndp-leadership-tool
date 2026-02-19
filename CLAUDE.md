@@ -25,12 +25,14 @@ Output: `data/raw-topics/<filename>.json` per file
 
 Output: `scripts/candidate-questions.json`
 
+The `rationale` and `sourcedFrom` fields in this file are for human review only — they are not consumed by Phase 3 or by `compute-info-gain`.
+
 **⚠️ HUMAN REVIEW REQUIRED before Phase 3:**
 Edit `scripts/candidate-questions.json` — remove/rephrase/add questions as needed.
 
 ### Phase 3 — Classify positions (parallel, one agent per candidate)
 
-Candidates: `ashton`, `johnston`, `lewis`, `mcpherson`, `mcquail`
+Candidates: all IDs derived from files in `data/candidates_raw/` (the filename prefix before any `-` or `.`)
 
 For each candidate:
 1. Read `scripts/prompts/phase3-classify-positions.md`
