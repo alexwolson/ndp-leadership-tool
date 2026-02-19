@@ -1,12 +1,12 @@
 // src/context/AppState.tsx
 import { createContext, useContext, useReducer } from 'react'
 import type { ReactNode } from 'react'
-import type { Screen, CompassAnswer, ComparisonResult } from '../types'
+import type { Screen, IssueAnswer, ComparisonResult } from '../types'
 import type { SortState } from '../lib/sort'
 
 type State = {
   screen: Screen
-  compassAnswers: Record<string, CompassAnswer>
+  issueAnswers: Record<string, IssueAnswer>
   alignmentScores: Record<string, number>       // set after compass phase
   sortState: SortState | null                    // null until pairwise phase begins
   comparisonHistory: ComparisonResult[]
@@ -15,7 +15,7 @@ type State = {
 
 type Action =
   | { type: 'GO_TO'; screen: Screen }
-  | { type: 'ANSWER_QUESTION'; issueId: string; answer: CompassAnswer }
+  | { type: 'ANSWER_ISSUE'; issueId: string; answer: IssueAnswer }
   | { type: 'SET_ALIGNMENT_SCORES'; scores: Record<string, number> }
   | { type: 'INIT_SORT'; sortState: SortState }
   | { type: 'RECORD_COMPARISON'; result: ComparisonResult; nextSortState: SortState }
@@ -24,7 +24,7 @@ type Action =
 
 const initialState: State = {
   screen: 'landing',
-  compassAnswers: {},
+  issueAnswers: {},
   alignmentScores: {},
   sortState: null,
   comparisonHistory: [],
@@ -35,11 +35,8 @@ function reducer(state: State, action: Action): State {
   switch (action.type) {
     case 'GO_TO':
       return { ...state, screen: action.screen }
-    case 'ANSWER_QUESTION':
-      return {
-        ...state,
-        compassAnswers: { ...state.compassAnswers, [action.issueId]: action.answer },
-      }
+    case 'ANSWER_ISSUE':
+      return { ...state, issueAnswers: { ...state.issueAnswers, [action.issueId]: action.answer } }
     case 'SET_ALIGNMENT_SCORES':
       return { ...state, alignmentScores: action.scores }
     case 'INIT_SORT':
