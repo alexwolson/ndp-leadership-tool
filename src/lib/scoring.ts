@@ -1,11 +1,5 @@
 // src/lib/scoring.ts
-import type { Issue, CompassAnswer, Candidate, Position, Importance } from '../types'
-
-const POSITION_VALUE: Record<Exclude<Position, 'unknown'>, number> = {
-  agree: 1,
-  neutral: 0,
-  disagree: -1,
-}
+import type { Issue, IssueAnswer, Candidate, Importance } from '../types'
 
 const IMPORTANCE_WEIGHT: Record<Importance, number> = {
   low: 0.5,
@@ -13,9 +7,19 @@ const IMPORTANCE_WEIGHT: Record<Importance, number> = {
   high: 2,
 }
 
+/**
+ * Converts a rank index (0 = top preference) within a ranked set of size n
+ * to a score in [-1, +1]. Rank 0 → +1, rank n-1 → -1, linearly interpolated.
+ * If only one candidate is ranked, they receive +1.
+ */
+function rankToScore(rankIndex: number, n: number): number {
+  if (n === 1) return 1
+  return 1 - (2 * rankIndex) / (n - 1)
+}
+
 export function computeAlignmentScores(
   issues: Issue[],
-  answers: Record<string, CompassAnswer>,
+  answers: Record<string, IssueAnswer>,
   candidates: Candidate[]
 ): Record<string, number> {
   const rawScores: Record<string, number> = {}
@@ -28,22 +32,22 @@ export function computeAlignmentScores(
 
   for (const issue of issues) {
     const answer = answers[issue.id]
-    if (!answer || answer.position === null || answer.position === 'unknown') continue
+    if (!answer || answer.ranking.length === 0) continue
 
     const weight = IMPORTANCE_WEIGHT[answer.importance ?? 'normal']
-    const userVal = POSITION_VALUE[answer.position]
+    const n = answer.ranking.length
 
     for (const c of candidates) {
-      const candidatePos = issue.positions[c.id]
-      if (candidatePos === undefined || candidatePos === 'unknown') continue
+      const rankIndex = answer.ranking.indexOf(c.id)
+      if (rankIndex === -1) continue // unranked — neutral, excluded from denominator
 
-      const candidateVal = POSITION_VALUE[candidatePos]
-      rawScores[c.id] += userVal * candidateVal * weight
+      const score = rankToScore(rankIndex, n)
+      rawScores[c.id] += score * weight
       maxPossible[c.id] += weight
     }
   }
 
-  // Normalize to 0–100. Raw scores range from -maxPossible to +maxPossible.
+  // Normalise to 0–100. Raw scores range from -maxPossible to +maxPossible.
   // Map: (-max → 0), (0 → 50), (+max → 100)
   const result: Record<string, number> = {}
   for (const c of candidates) {
