@@ -8,6 +8,9 @@ const QUESTIONS_PATH = join(__dirname, 'candidate-questions.json')
 const POSITIONS_DIR = join(__dirname, 'candidate-positions')
 const OUTPUT_PATH = join(__dirname, '../src/data/issues.ts')
 
+// The three positions that carry directional signal. 'unknown' is intentionally excluded.
+const KNOWN_POSITIONS = ['agree', 'disagree', 'neutral'] as const
+
 /**
  * Computes entropy-based information gain for a set of candidate positions.
  * Positions with value "unknown" are excluded — they represent absence of evidence,
@@ -29,15 +32,16 @@ function informationGain(positions: string[]): number {
   let h = 0
   for (const count of Object.values(counts)) {
     const p = count / n
-    if (p > 0) h -= p * Math.log2(p)
+    h -= p * Math.log2(p)
   }
 
-  const maxEntropy = Math.log2(3) // 3 possible known positions: agree, disagree, neutral
+  const maxEntropy = Math.log2(KNOWN_POSITIONS.length)
   return h / maxEntropy
 }
 
 function main() {
-  const { questions } = JSON.parse(readFileSync(QUESTIONS_PATH, 'utf-8'))
+  type Question = { id: string; question: string }
+  const { questions } = JSON.parse(readFileSync(QUESTIONS_PATH, 'utf-8')) as { questions: Question[] }
 
   // Read all candidate position files
   const positionFiles = readdirSync(POSITIONS_DIR).filter(f => f.endsWith('.json'))
@@ -62,7 +66,7 @@ function main() {
     }
   }
 
-  const issues = questions.map((q: { id: string; question: string }) => {
+  const issues = questions.map((q) => {
     const positions: Record<string, string> = {}
     for (const candidateId of candidateIds) {
       positions[candidateId] = allPositions[candidateId]?.[q.id] ?? 'unknown'
@@ -79,7 +83,7 @@ function main() {
   })
 
   // Sort by information gain descending — most differentiating questions first
-  issues.sort((a: { informationGain: number }, b: { informationGain: number }) =>
+  issues.sort((a, b) =>
     b.informationGain - a.informationGain
   )
 
@@ -94,7 +98,7 @@ export const issues: Issue[] = ${JSON.stringify(issues, null, 2)}
   console.log('\nTop 5 by information gain:')
   issues
     .slice(0, 5)
-    .forEach((i: { informationGain: number; question: string }) =>
+    .forEach((i) =>
       console.log(`  ${i.informationGain.toFixed(2)}  ${i.question}`)
     )
   console.log('\nDone. Commit src/data/issues.ts to complete the pipeline.')
