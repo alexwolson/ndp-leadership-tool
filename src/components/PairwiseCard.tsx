@@ -13,7 +13,7 @@ const POSITION_LABEL: Record<Position, string> = {
   unknown: 'Not stated',
 }
 
-const POSITION_COLOR: Record<Position, string> = {
+const POSITION_CLASS: Record<Position, string> = {
   agree: 'text-green-700 bg-green-50',
   disagree: 'text-red-700 bg-red-50',
   neutral: 'text-gray-600 bg-gray-50',
@@ -75,13 +75,13 @@ export default function PairwiseCard() {
       <div key={issueId} className="border-b border-gray-100 last:border-0 py-3">
         <p className="text-sm text-gray-700 mb-2">{issue.question}</p>
         <div className="grid grid-cols-3 gap-2 text-xs font-medium">
-          <span className={`px-2 py-1 rounded text-center ${POSITION_COLOR[posA]}`}>
+          <span className={`px-2 py-1 rounded text-center ${POSITION_CLASS[posA]}`}>
             {candA.name.split(' ')[0]}: {POSITION_LABEL[posA]}
           </span>
-          <span className={`px-2 py-1 rounded text-center ${userAnswer ? POSITION_COLOR[userAnswer] : 'bg-gray-100 text-gray-400'}`}>
+          <span className={`px-2 py-1 rounded text-center ${userAnswer ? POSITION_CLASS[userAnswer] : 'bg-gray-100 text-gray-400'}`}>
             You: {userAnswer ? POSITION_LABEL[userAnswer] : 'Skipped'}
           </span>
-          <span className={`px-2 py-1 rounded text-center ${POSITION_COLOR[posB]}`}>
+          <span className={`px-2 py-1 rounded text-center ${POSITION_CLASS[posB]}`}>
             {candB.name.split(' ')[0]}: {POSITION_LABEL[posB]}
           </span>
         </div>
