@@ -1,6 +1,5 @@
 // src/types.ts
 
-export type Position = 'agree' | 'disagree' | 'neutral' | 'unknown'
 export type Importance = 'low' | 'normal' | 'high'
 
 export type Candidate = {
@@ -11,15 +10,21 @@ export type Candidate = {
   tagline: string
 }
 
-export type Issue = {
-  id: string
-  question: string
-  positions: Record<string, Position>   // candidateId → position
-  informationGain: number               // 0–1, pre-computed
+export type ApproachBundle = {
+  candidateId: string   // internal only — not shown in UI
+  summary: string[]     // 2–4 bullet points
 }
 
-export type CompassAnswer = {
-  position: Position | null
+export type Issue = {
+  id: string
+  problem: string       // e.g. "Housing affordability"
+  context: string       // 1–2 sentence framing
+  bundles: ApproachBundle[]
+  informationGain: number
+}
+
+export type IssueAnswer = {
+  ranking: string[]     // candidateIds in order, most preferred first
   importance: Importance
 }
 
