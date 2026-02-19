@@ -1,30 +1,14 @@
 // src/components/PairwiseCard.tsx
-import { useState, useEffect } from 'react'
+import { useEffect } from 'react'
 import { issues } from '../data/issues'
 import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
 import { getNextComparison, recordComparison, isComplete, countTotalComparisons } from '../lib/sort'
-import type { Position } from '../types'
-
-const POSITION_LABEL: Record<Position, string> = {
-  agree: 'Agrees',
-  disagree: 'Disagrees',
-  neutral: 'Neutral',
-  unknown: 'Not stated',
-}
-
-const POSITION_CLASS: Record<Position, string> = {
-  agree: 'text-green-700 bg-green-50',
-  disagree: 'text-red-700 bg-red-50',
-  neutral: 'text-gray-600 bg-gray-50',
-  unknown: 'text-gray-400 bg-gray-50 italic',
-}
 
 const IMPORTANCE_ORDER: Record<string, number> = { high: 0, normal: 1, low: 2 }
 
 export default function PairwiseCard() {
-  const [agreedExpanded, setAgreedExpanded] = useState(false)
-  const { sortState, compassAnswers, comparisonHistory } = useAppState()
+  const { sortState, issueAnswers, comparisonHistory } = useAppState()
   const dispatch = useAppDispatch()
 
   useEffect(() => {
@@ -36,54 +20,68 @@ export default function PairwiseCard() {
   if (!sortState) return null
 
   const comparison = getNextComparison(sortState)
-  if (!comparison) return null  // sort is complete, waiting for effect to fire
+  if (!comparison) return null
 
   const candA = candidates.find(c => c.id === comparison.a)!
   const candB = candidates.find(c => c.id === comparison.b)!
   const total = countTotalComparisons(candidates.length)
   const done = comparisonHistory.length
 
-  // Split issues into distinguishing vs agreed
-  const distinguishing = issues
-    .filter(i => i.positions[comparison.a] !== i.positions[comparison.b])
+  // Issues where both candidates have an approach bundle — these are the relevant comparisons
+  const relevantIssues = issues
+    .filter(issue =>
+      issue.bundles.some(b => b.candidateId === comparison.a) &&
+      issue.bundles.some(b => b.candidateId === comparison.b)
+    )
     .sort((a, b) => {
-      const impA = compassAnswers[a.id]?.importance ?? 'normal'
-      const impB = compassAnswers[b.id]?.importance ?? 'normal'
-      const impDiff = IMPORTANCE_ORDER[impA] - IMPORTANCE_ORDER[impB]
-      if (impDiff !== 0) return impDiff
+      const impA = IMPORTANCE_ORDER[issueAnswers[a.id]?.importance ?? 'normal']
+      const impB = IMPORTANCE_ORDER[issueAnswers[b.id]?.importance ?? 'normal']
+      if (impA !== impB) return impA - impB
       return b.informationGain - a.informationGain
     })
-  const agreed = issues.filter(
-    i => i.positions[comparison.a] === i.positions[comparison.b]
-  )
 
   function choose(winnerId: string) {
     const result = { a: comparison!.a, b: comparison!.b, winner: winnerId }
     const nextState = recordComparison(sortState!, result)
     dispatch({ type: 'RECORD_COMPARISON', result, nextSortState: nextState })
-    setAgreedExpanded(false)
   }
 
   function renderIssueRow(issueId: string) {
     const issue = issues.find(i => i.id === issueId)
     if (!issue) return null
-    const userAnswer = compassAnswers[issueId]?.position ?? null
-    const posA = issue.positions[comparison!.a]
-    const posB = issue.positions[comparison!.b]
+    const bundleA = issue.bundles.find(b => b.candidateId === comparison!.a)
+    const bundleB = issue.bundles.find(b => b.candidateId === comparison!.b)
 
     return (
-      <div key={issueId} className="border-b border-gray-100 last:border-0 py-3">
-        <p className="text-sm text-gray-700 mb-2">{issue.question}</p>
-        <div className="grid grid-cols-3 gap-2 text-xs font-medium">
-          <span className={`px-2 py-1 rounded text-center ${POSITION_CLASS[posA]}`}>
-            {candA.name.split(' ')[0]}: {POSITION_LABEL[posA]}
-          </span>
-          <span className={`px-2 py-1 rounded text-center ${userAnswer ? POSITION_CLASS[userAnswer] : 'bg-gray-100 text-gray-400'}`}>
-            You: {userAnswer ? POSITION_LABEL[userAnswer] : 'Skipped'}
-          </span>
-          <span className={`px-2 py-1 rounded text-center ${POSITION_CLASS[posB]}`}>
-            {candB.name.split(' ')[0]}: {POSITION_LABEL[posB]}
-          </span>
+      <div key={issueId} className="border-b border-gray-100 last:border-0 py-4">
+        <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3">
+          {issue.problem}
+        </p>
+        <div className="grid grid-cols-2 gap-3">
+          <div className="bg-orange-50 rounded-lg p-3">
+            <p className="text-xs font-medium text-orange-700 mb-1">
+              {candA.name.split(' ')[0]}
+            </p>
+            <ul className="space-y-1">
+              {bundleA?.summary.map((point, i) => (
+                <li key={i} className="text-xs text-gray-700 leading-snug">
+                  {point}
+                </li>
+              )) ?? <li className="text-xs text-gray-400 italic">No position stated</li>}
+            </ul>
+          </div>
+          <div className="bg-orange-50 rounded-lg p-3">
+            <p className="text-xs font-medium text-orange-700 mb-1">
+              {candB.name.split(' ')[0]}
+            </p>
+            <ul className="space-y-1">
+              {bundleB?.summary.map((point, i) => (
+                <li key={i} className="text-xs text-gray-700 leading-snug">
+                  {point}
+                </li>
+              )) ?? <li className="text-xs text-gray-400 italic">No position stated</li>}
+            </ul>
+          </div>
         </div>
       </div>
     )
@@ -127,34 +125,17 @@ export default function PairwiseCard() {
               ))}
             </div>
 
-            {/* Distinguishing issues */}
+            {/* Issue-by-issue approach comparison */}
             <div className="p-4">
               <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3">
-                Where they differ
+                Their approaches
               </p>
-              {distinguishing.length === 0 ? (
-                <p className="text-sm text-gray-400 italic">No distinguishing issues found.</p>
+              {relevantIssues.length === 0 ? (
+                <p className="text-sm text-gray-400 italic">No shared issues found.</p>
               ) : (
-                distinguishing.map(i => renderIssueRow(i.id))
+                relevantIssues.map(i => renderIssueRow(i.id))
               )}
             </div>
-
-            {/* Agreed issues (collapsible) */}
-            {agreed.length > 0 && (
-              <div className="border-t border-gray-100 p-4">
-                <button
-                  onClick={() => setAgreedExpanded(v => !v)}
-                  className="text-sm text-orange-600 hover:text-orange-700 underline w-full text-left"
-                >
-                  {agreedExpanded ? '▲ Hide' : '▼ Show'} where they agree ({agreed.length} issues)
-                </button>
-                {agreedExpanded && (
-                  <div className="mt-3">
-                    {agreed.map(i => renderIssueRow(i.id))}
-                  </div>
-                )}
-              </div>
-            )}
           </div>
 
           {/* Choice buttons */}
