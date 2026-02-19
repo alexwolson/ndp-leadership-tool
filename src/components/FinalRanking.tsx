@@ -18,6 +18,7 @@ import {
 } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
 import { candidates } from '../data/candidates'
+import { issues } from '../data/issues'
 import { useAppState, useAppDispatch } from '../context/AppState'
 
 function SortableCandidate({
@@ -64,9 +65,10 @@ function SortableCandidate({
 }
 
 export default function FinalRanking() {
-  const { sortState, excluded } = useAppState()
+  const { sortState, excluded, issueAnswers } = useAppState()
   const dispatch = useAppDispatch()
   const [copied, setCopied] = useState(false)
+  const [showReveal, setShowReveal] = useState(false)
 
   const initialOrder = sortState?.sorted ?? candidates.map(c => c.id)
   const [order, setOrder] = useState<string[]>(initialOrder)
@@ -174,6 +176,52 @@ export default function FinalRanking() {
             Start Over
           </button>
         </div>
+
+        {!showReveal && (
+          <button
+            onClick={() => setShowReveal(true)}
+            className="mt-6 w-full py-3 rounded-xl border border-gray-200 text-gray-600 hover:border-gray-400 transition-colors text-sm"
+          >
+            See how you matched →
+          </button>
+        )}
+
+        {showReveal && (
+          <div className="mt-8">
+            <h3 className="text-lg font-semibold text-gray-900 mb-4">How you matched</h3>
+            {issues.map(issue => {
+              const answer = issueAnswers[issue.id]
+              if (!answer || answer.ranking.length === 0) return null
+              return (
+                <div key={issue.id} className="mb-6">
+                  <h4 className="font-medium text-gray-700 mb-2">{issue.problem}</h4>
+                  <div className="flex flex-col gap-2">
+                    {answer.ranking.map((candidateId, rankIndex) => {
+                      const bundle = issue.bundles.find(b => b.candidateId === candidateId)
+                      const candidate = candidates.find(c => c.id === candidateId)
+                      if (!bundle || !candidate) return null
+                      return (
+                        <div key={candidateId} className="flex items-start gap-3 p-3 bg-white rounded-lg border border-gray-100">
+                          <div className="flex-shrink-0 w-6 h-6 rounded-full bg-orange-500 text-white text-xs font-bold flex items-center justify-center">
+                            {rankIndex + 1}
+                          </div>
+                          <div>
+                            <p className="text-sm font-medium text-gray-900">{candidate.name}</p>
+                            <ul className="mt-1 space-y-0.5">
+                              {bundle.summary.map((point, i) => (
+                                <li key={i} className="text-xs text-gray-500">{point}</li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        )}
       </main>
     </div>
   )
