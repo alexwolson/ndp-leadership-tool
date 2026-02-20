@@ -49,6 +49,6 @@ Write the result to `scripts/candidate-positions/{CANDIDATE_ID}.json`. Use only 
 }
 ```
 
-All 11 issue IDs must appear in the output. Preserve empty summary arrays.
+All issue IDs from `scripts/candidate-questions.json` must appear in the output. Preserve empty summary arrays.
 
 After writing the file, print: how many claims were revised, how many were dropped, and why.
