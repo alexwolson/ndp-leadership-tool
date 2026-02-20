@@ -17,7 +17,12 @@ You are summarising one candidate's approach to each issue domain.
 - Only include an issue if the candidate has a meaningful, specific position (not just a general value statement)
 - Each bullet must be a concrete policy action, not a value: "Ban corporate landlords from buying starter homes" not "Believes in affordable housing"
 - Keep each bullet to one line, under 15 words
-- If the candidate has no meaningful position on an issue, omit that issue entirely
+- If the candidate has no meaningful position on an issue, include it with an empty `summary` array
+- Each bullet must cite its source: the `source` field is the filename from `data/raw-topics/` (e.g. `lewis-ideas-housing.txt.json`), and `quote` is a short verbatim excerpt (under 20 words) from the `evidence` field in that file
+
+**On precision — this is critical for political claims:**
+- `quote` must be copied character-for-character from the `evidence` field. Do not paraphrase, tidy up, or complete a partial sentence. If the source uses imprecise language, reproduce it exactly.
+- `claim` must be a faithful compression of what the quote actually says. Do not infer intent, add specifics not in the quote (numbers, timelines, named mechanisms), or generalise beyond the literal text. If the quote is narrow, the claim must be narrow too.
 
 Write the result to `scripts/candidate-positions/{CANDIDATE_ID}.json`:
 
@@ -28,9 +33,16 @@ Write the result to `scripts/candidate-positions/{CANDIDATE_ID}.json`:
     {
       "issueId": "housing-affordability",
       "summary": [
-        "Ban corporate landlords from buying affordable apartments and starter homes",
-        "Triple public and co-op housing to 20% of supply by 2040",
-        "National rent control and end to renovictions"
+        {
+          "claim": "Ban corporate landlords from buying affordable apartments and starter homes",
+          "source": "{CANDIDATE_ID}-housing.txt.json",
+          "quote": "exact short verbatim excerpt from the evidence field"
+        },
+        {
+          "claim": "Triple public and co-op housing to 20% of supply by 2040",
+          "source": "{CANDIDATE_ID}-home.txt.json",
+          "quote": "exact short verbatim excerpt from the evidence field"
+        }
       ]
     }
   ]

@@ -2,90 +2,218 @@
   "candidateId": "johnston",
   "approaches": [
     {
+      "issueId": "housing-supply-mechanism",
+      "summary": [
+        {
+          "claim": "Implement a national affordable housing strategy with provincial, municipal, and nonprofit partners",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Implementing a national strategy to ensure secure, adequate, accessible and affordable housing"
+        },
+        {
+          "claim": "Support social and cooperative housing in cooperation with all levels of government",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Supporting social and cooperative housing, in cooperation with all levels of government."
+        }
+      ]
+    },
+    {
       "issueId": "fossil-fuel-transition-pace",
       "summary": [
-        "Rescind all tax breaks and subsidies for fossil fuel industries",
-        "Create a revenue-generating carbon market with binding GHG reduction targets",
-        "Invest in solar, wind, wave, and geothermal to replace fossil fuel dependence",
-        "Discourage bulk exports of unprocessed fossil fuels and LNG"
+        {
+          "claim": "Rescind all tax breaks and subsidies for fossil fuel industries while protecting workers",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Rescinding tax breaks and subsidies for fossil fuel industries, while protecting workers, communities"
+        },
+        {
+          "claim": "Invest in solar, wind, wave, and geothermal; share clean energy across provinces",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "moving away from fossil-fuel dependence toward a green energy future by investing in solar, wind, wave, and geothermal"
+        },
+        {
+          "claim": "Oppose new pipeline projects outright",
+          "source": "johnston-updates.txt.json",
+          "quote": "It's a NO from B.C., a NO from Coastal First Nations, and a NO from our children"
+        }
       ]
     },
     {
       "issueId": "worker-power-mechanisms",
       "summary": [
-        "Set federal minimum wage at $20/hr, indexed to inflation",
-        "Ban scab labour in all federally regulated disputes",
-        "Require union consent before employers deploy AI or algorithmic management tools",
-        "Support workers forming unions and securing collective bargaining rights"
+        {
+          "claim": "Set federal minimum wage at $20/hour indexed to inflation and ban scab labour federally",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Implementing a federal minimum wage of at least $20 per hour and indexed to inflation and banning scab labour"
+        },
+        {
+          "claim": "Support workers forming and joining unions for collective bargaining and better wages",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Supporting workers in forming and joining unions for collective bargaining, better wages, benefits and a voice"
+        },
+        {
+          "claim": "Abolish unpaid internships and guarantee equal pay for work of equal value",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Abolishing unpaid internships."
+        }
       ]
     },
     {
       "issueId": "public-ownership-expansion",
       "summary": [
-        "Create a publicly owned telecom Crown Corporation for affordable internet and cell service",
-        "Re-establish postal banking through Canada Post for all Canadians",
-        "Re-establish a Crown Corporation to manufacture vaccines, pharmaceuticals, and medical devices",
-        "Protect existing Crown corporations from privatization; halt all PPPs"
+        {
+          "claim": "Create a publicly owned telecom Crown corporation to provide affordable internet and cell service",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "The creation of a publicly owned telecommunications crown corporation with the mandate to increase access"
+        },
+        {
+          "claim": "Re-establish a Crown Corporation to manufacture vaccines, pharmaceuticals, and medical devices",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices"
+        },
+        {
+          "claim": "Re-establish publicly owned postal banking service under Canada Post",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Re-establishing a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post."
+        },
+        {
+          "claim": "Halt all public-private partnerships and oppose privatization of public services",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Halting public private partnerships (PPP) which are wasteful and inefficient models for delivering public services."
+        }
       ]
     },
     {
       "issueId": "wealth-and-tax-policy",
       "summary": [
-        "80% marginal income tax rate on personal income over $1 million",
-        "1% annual ultra-wealth tax on fortunes over $20 million",
-        "Restore corporate tax rate to 18% and close offshore tax havens",
-        "Excess profit tax at double the normal rate during pandemics and disasters"
+        {
+          "claim": "Apply 80% marginal income tax rate on personal income over $1 million annually",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Implementing a marginal tax rate of 80% to annual personal income over $1,000,000."
+        },
+        {
+          "claim": "Apply 1% annual ultra-wealth tax on fortunes over $20 million",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Applying a 1% annual ultra-wealth tax to fortunes over $20 million."
+        },
+        {
+          "claim": "Restore corporate tax rate to 18% and close offshore tax havens and loopholes",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Restoring the corporate tax rate to 18%."
+        },
+        {
+          "claim": "Establish a Pandemic and Disaster Excess Profit Tax at double the normal rate during crises",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Establishing a Pandemic and Disaster Excess Profit Tax of at least double the tax rate"
+        }
       ]
     },
     {
       "issueId": "migrant-worker-rights",
       "summary": [
-        "Prioritize permanent immigration pathways over temporary foreign worker programs",
-        "Set annual immigration levels at 1% of population for workforce and family needs",
-        "Make family reunification the primary priority of Canadian immigration policy"
+        {
+          "claim": "Prioritize permanent immigration over temporary worker programs as the basis of immigration policy",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "A Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs."
+        },
+        {
+          "claim": "Set annual immigration at 1% of population for workforce needs and family reunification",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "An annual immigration level of 1% of the population to meet workforce needs and family reunification requests."
+        }
       ]
     },
     {
       "issueId": "climate-theory-of-change",
       "summary": [
-        "Establish binding GHG targets backed by a revenue-generating carbon market",
-        "Invest in green economy job creation with union-priority transition support programs",
-        "Adopt \"Buy Clean\" procurement policy measuring full lifecycle carbon footprint",
-        "Adhere to international climate agreements including those with binding regulations"
+        {
+          "claim": "Establish binding greenhouse gas emission reduction targets with clear standards",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Establishing binding targets and clear standards to cut greenhouse gas emissions."
+        },
+        {
+          "claim": "Create a revenue-generating carbon market to ensure industry meets government-set GHG targets",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Creating a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government."
+        },
+        {
+          "claim": "Invest in green economy job creation with transition programs prioritizing union jobs",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Investing in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs"
+        }
       ]
     },
     {
       "issueId": "ai-and-technology-regulation",
       "summary": [
-        "Require employers to engage workers and unions before deploying AI in workplaces",
-        "Hold employers legally accountable for AI-driven job loss and worker safety",
-        "Subordinate AI and algorithmic management tools to people and planet over corporate profit"
+        {
+          "claim": "Require employer accountability and union consent before AI deployment in workplaces",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces"
+        },
+        {
+          "claim": "Mandate employers to ensure worker safety is not compromised and limit AI-driven job loss",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "requiring employers to ensure worker safety is not compromised and limit job loss."
+        },
+        {
+          "claim": "Prioritize people and planet over corporate-run AI expansion",
+          "source": "johnston-updates.txt.json",
+          "quote": "Canada's Liberal Government going \"ALL IN\" on American, Corporate-Run Artificial Intelligence (AI) with no consideration for the harms"
+        }
       ]
     },
     {
       "issueId": "healthcare-expansion-scope",
       "summary": [
-        "Expand medicare to cover dental, mental health, pharmaceutical, auditory, and vision care",
-        "Re-establish a Crown Corporation to manufacture pharmaceuticals and vaccines in Canada",
-        "Eliminate profit from long-term care and build more publicly owned LTC homes",
-        "Make mental health and substance use services universal under public healthcare"
+        {
+          "claim": "Expand medicare to cover dental, mental health, pharmaceutical, auditory, and vision care",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."
+        },
+        {
+          "claim": "Eliminate profit from long-term care and build more publicly owned LTC homes",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Eliminating profit from long-term care."
+        },
+        {
+          "claim": "Make mental health and substance use services universally available through public healthcare",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Making mental health and substance use healthcare services available to everyone in Canada through our universal, public healthcare system."
+        }
       ]
     },
     {
       "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Implement mixed member proportional representation electoral system",
-        "Lower the voting age from 18 to 16",
-        "Abolish the unelected Senate",
-        "Open to confidence-and-supply or coalition deals with the Greens depending on seat counts"
+        {
+          "claim": "Reform to mixed-member proportional representation and lower voting age to 16",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Reforming Canada's electoral system through mixed member proportional representation."
+        },
+        {
+          "claim": "Pursue electoral cooperation deals with the Green Party depending on seat counts",
+          "source": "johnston-home.txt.json",
+          "quote": "if we can make a deal like that with liberals, what's stopping us from making a deal like that with the greens?"
+        },
+        {
+          "claim": "Abolish the unelected Senate",
+          "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+          "quote": "Abolishing the unelected and unnecessary Senate."
+        }
       ]
     },
     {
       "issueId": "ndp-party-rebuilding",
       "summary": [
-        "Return to grassroots organizing and own past failures to reconnect with voters",
-        "Bring Indigenous peoples, 2SLGBTQIA+, disabled, seniors, and veterans fully into the NDP tent",
-        "Build the NDP as a movement rooted in equity, inclusion, and institutional change"
+        {
+          "claim": "Return to grassroots organizing, go back to communities, and own past failures",
+          "source": "johnston-home.txt.json",
+          "quote": "Our work needs to start by going back to the people, and as soon as possible"
+        },
+        {
+          "claim": "Broaden NDP coalition to include Indigenous, 2SLGBTQIA+, disability, and seniors communities",
+          "source": "johnston-home.txt.json",
+          "quote": "There are so many people that I feel haven't felt like they're not completely included in the NDP"
+        }
       ]
     }
   ]

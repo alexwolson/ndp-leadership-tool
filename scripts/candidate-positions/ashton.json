@@ -4,43 +4,115 @@
     {
       "issueId": "housing-supply-mechanism",
       "summary": [
-        "Ban corporate landlords and hedge funds from buying starter homes and affordable apartments",
-        "Triple public, co-op, and non-profit housing to reach 20% of supply by 2040",
-        "Bring private land into public ownership, prioritising transit-adjacent sites",
-        "National rent control, end renovictions, and ban rent-fixing algorithms"
+        {
+          "claim": "Triple public, co-op, and non-profit housing to 20% of supply by 2040",
+          "source": "ashton-housing.txt.json",
+          "quote": "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever"
+        },
+        {
+          "claim": "Ban corporate landlords and hedge funds from buying affordable homes and starter homes",
+          "source": "ashton-housing.txt.json",
+          "quote": "Ban big corporate landlords from buying affordable apartment buildings and starter homes when they hit the market"
+        },
+        {
+          "claim": "Bring private land into public ownership for non-profit housing near transit",
+          "source": "ashton-housing.txt.json",
+          "quote": "Bring more private land into public ownership for the construction of non-profit, affordable homes. Prioritize the land close to rapid public transit."
+        },
+        {
+          "claim": "Enact national rent control and ban rent-fixing algorithms used by landlords",
+          "source": "ashton-housing.txt.json",
+          "quote": "Real rent control that stops rent-gouging. Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+        }
       ]
+    },
+    {
+      "issueId": "fossil-fuel-transition-pace",
+      "summary": []
     },
     {
       "issueId": "worker-power-mechanisms",
       "summary": [
-        "Restore one-step union certification and crack down on union-busting",
-        "Expand sectoral bargaining so entire industries can negotiate wages collectively",
-        "Require worker seats on corporate boards",
-        "Reform Bank of Canada mandate to target full employment, not just inflation"
+        {
+          "claim": "Restore one-step union certification and crack down on union-busting tactics",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "bringing back one-step union certification and crack down on union-busting tactics"
+        },
+        {
+          "claim": "Expand sectoral bargaining so whole sectors can negotiate better wages",
+          "source": "ashton-home.txt.json",
+          "quote": "expanding sectoral bargaining so whole sectors can negotiate better wages"
+        },
+        {
+          "claim": "Require worker seats on corporate boards",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "Worker Representation on Corporate Boards – by requiring worker seats on corporate boards"
+        },
+        {
+          "claim": "Reform Bank of Canada mandate to target full employment, not just inflation",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job"
+        }
       ]
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": []
+    },
+    {
+      "issueId": "wealth-and-tax-policy",
+      "summary": []
     },
     {
       "issueId": "migrant-worker-rights",
       "summary": [
-        "Repeal the Temporary Foreign Worker Program and replace it from the ground up",
-        "Give migrant workers open work permits and a clear path to permanent residency",
-        "Require union verification before employers can use any migrant worker program",
-        "Guarantee equal pay for equal work to stop migrant labour from suppressing wages"
+        {
+          "claim": "Repeal and replace the Temporary Foreign Worker Program from the ground up",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers"
+        },
+        {
+          "claim": "Give migrant workers open work permits and a clear path to permanency",
+          "source": "ashton-home.txt.json",
+          "quote": "Give migrant workers real power with open work permits, a clear path to permanency, and the freedom to join unions"
+        },
+        {
+          "claim": "Require employer proof they cannot find Canadian workers, with union verification",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit"
+        },
+        {
+          "claim": "Guarantee equal pay for equal work to stop migrant labour suppressing wages",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down"
+        }
       ]
     },
     {
       "issueId": "climate-theory-of-change",
-      "summary": [
-        "Massive public investment in clean energy, transit, and infrastructure as job creation",
-        "Federal job guarantee deploying workers in environmental restoration and clean energy",
-        "Tie all public dollars to job protection and fair labour standards"
-      ]
+      "summary": []
+    },
+    {
+      "issueId": "ai-and-technology-regulation",
+      "summary": []
+    },
+    {
+      "issueId": "healthcare-expansion-scope",
+      "summary": []
     },
     {
       "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Support proportional representation to ensure every Canadian vote is reflected in Parliament"
+        {
+          "claim": "Support proportional representation to ensure every Canadian vote is represented",
+          "source": "ashton-news.txt.json",
+          "quote": "I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard"
+        }
       ]
+    },
+    {
+      "issueId": "ndp-party-rebuilding",
+      "summary": []
     }
   ]
 }

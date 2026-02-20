@@ -9,7 +9,8 @@ const POSITIONS_DIR = join(__dirname, 'candidate-positions')
 const OUTPUT_PATH = join(__dirname, '../src/data/issues.ts')
 
 type IssueDef = { id: string; problem: string; context: string }
-type Approach = { issueId: string; summary: string[] }
+type SummaryItem = { claim: string; source: string; quote: string }
+type Approach = { issueId: string; summary: SummaryItem[] }
 type CandidateFile = { candidateId: string; approaches: Approach[] }
 
 function main() {
@@ -33,7 +34,7 @@ function main() {
     )
     allApproaches[candidateId] = {}
     for (const a of approaches) {
-      allApproaches[candidateId][a.issueId] = a.summary
+      allApproaches[candidateId][a.issueId] = a.summary.map(s => s.claim)
     }
   }
 
@@ -41,7 +42,7 @@ function main() {
 
   const issues = issueDefs.map(def => {
     const bundles = candidateIds
-      .filter(id => allApproaches[id][def.id] !== undefined)
+      .filter(id => allApproaches[id][def.id]?.length > 0)
       .map(id => ({ candidateId: id, summary: allApproaches[id][def.id] }))
 
     // Diversity score: fraction of candidates with a distinct approach on this issue.

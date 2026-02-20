@@ -38,10 +38,13 @@ For each candidate:
 3. Dispatch a general-purpose sub-agent with the substituted prompt
 4. Run all candidate agents in parallel using the Task tool
 
-Output: `scripts/candidate-positions/<id>.json` per candidate — format: `{ "candidateId", "approaches": [{ "issueId", "summary": [] }] }`
+Output: `scripts/candidate-positions/<id>.json` per candidate — format: `{ "candidateId", "approaches": [{ "issueId", "summary": [{ "claim", "source", "quote" }] }] }`
 
 **⚠️ HUMAN REVIEW REQUIRED before Phase 4:**
-Review each file in `scripts/candidate-positions/` — check that bullet points in `summary` are concrete policy actions, not value statements.
+Review each file in `scripts/candidate-positions/` — check that:
+- `claim` bullets are concrete policy actions, not value statements
+- `quote` is a genuine verbatim excerpt that supports the claim
+- `source` points to the correct file in `data/raw-topics/`
 
 ### Phase 4 — Compute info gain (npm script)
 

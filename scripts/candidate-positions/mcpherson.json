@@ -4,45 +4,140 @@
     {
       "issueId": "housing-supply-mechanism",
       "summary": [
-        "Declare a National Housing Emergency to unlock federal land, funding, and coordination powers",
-        "Put public builders and co-ops back at the centre of housing supply",
-        "End corporate control of housing; treat housing as a human right not an investment asset",
-        "Guarantee renter security and expand Indigenous-led housing solutions"
+        {
+          "claim": "Declare a National Housing Emergency to unlock federal land, funding, and coordination powers",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
+        },
+        {
+          "claim": "Put public builders and co-operatives at the centre of housing construction",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story."
+        },
+        {
+          "claim": "Take housing back from corporate control; end profiteering in housing",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Stop Profiteering: End Corporate Control of Housing"
+        },
+        {
+          "claim": "Track all housing initiatives through annual public reporting on units built",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact."
+        }
       ]
     },
     {
       "issueId": "fossil-fuel-transition-pace",
       "summary": [
-        "End all subsidies to fossil fuel polluters",
-        "Invest in green infrastructure, renewable energy, and energy efficiency",
-        "Build out national public transit to reduce fossil fuel dependence",
-        "Commit to exceeding Paris Agreement and 1.5°C targets"
+        {
+          "claim": "End all subsidies to fossil fuel polluters",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers"
+        },
+        {
+          "claim": "Invest in green infrastructure, renewable energy, and energy efficiency",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "When we invest in clean technologies, renewable energy projects, and energy efficiency"
+        },
+        {
+          "claim": "Build national public transit infrastructure to reduce fossil fuel dependence",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "building the public transit system Canada needs, we can tackle the climate crisis"
+        }
       ]
     },
     {
       "issueId": "worker-power-mechanisms",
       "summary": [
-        "Table legislation protecting workers from employer-dominated unions",
-        "Guarantee year-round job placements, training, and mentorship for young Canadians",
-        "Create good union jobs through green economy investment in renewables and clean manufacturing"
+        {
+          "claim": "Legislate to protect workers' right to a democratic, independent union",
+          "source": "mcpherson-updates.txt.json",
+          "quote": "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent"
+        },
+        {
+          "claim": "Guarantee year-round job placements, training, and mentorship for young Canadians",
+          "source": "mcpherson-youth_jobs.txt.json",
+          "quote": "this plan guarantees that every young person can access training, mentorship, and meaningful work."
+        },
+        {
+          "claim": "Create union jobs in green economy: renewables, critical minerals, clean manufacturing",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
+        }
       ]
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": []
+    },
+    {
+      "issueId": "wealth-and-tax-policy",
+      "summary": []
+    },
+    {
+      "issueId": "migrant-worker-rights",
+      "summary": []
     },
     {
       "issueId": "climate-theory-of-change",
       "summary": [
-        "Frame climate and jobs as the same fight, explicitly rejecting the jobs-vs-environment trade-off",
-        "Invest in green infrastructure, clean tech, and worker transitions to build a green economy",
-        "Require free, prior, and informed consent of Indigenous peoples on all resource decisions",
-        "Rethink the Major Projects Office and end profiting from the climate crisis"
+        {
+          "claim": "Exceed Paris Agreement targets; Canada must go beyond 1.5°C commitments",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "Canada can and should do more."
+        },
+        {
+          "claim": "Reject the jobs-vs-environment trade-off framing explicitly",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "The false choice between good-paying jobs and a clean environment is one that Liberals and Conservatives consistently push"
+        },
+        {
+          "claim": "Require free, prior, and informed consent of Indigenous peoples on resource decisions",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
+        },
+        {
+          "claim": "End profiting from the climate crisis; rethink the Major Projects Office",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "Commit to a Green Future and End Profiting from the Climate Crisis"
+        }
       ]
+    },
+    {
+      "issueId": "ai-and-technology-regulation",
+      "summary": []
+    },
+    {
+      "issueId": "healthcare-expansion-scope",
+      "summary": []
+    },
+    {
+      "issueId": "electoral-reform-and-cooperation",
+      "summary": []
     },
     {
       "issueId": "ndp-party-rebuilding",
       "summary": [
-        "Shift resources and authority from central party to Electoral District Associations",
-        "Deepen engagement with union locals, stewards, and labour councils in riding organizing",
-        "Replace top-down hierarchy with transparent, member-led decision-making structures",
-        "Build year-round community organizing presence between elections"
+        {
+          "claim": "Shift power and resources from central party to Electoral District Associations",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "shifting power and resources to local organizers, engaging members as leaders"
+        },
+        {
+          "claim": "Deepen ties with labour by bringing union stewards into local NDP organising",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "working more closely with our labour partners and rank-and-file members of unions"
+        },
+        {
+          "claim": "Replace top-down hierarchy with transparent, member-driven decision-making",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "based on teamwork instead of hierarchy"
+        },
+        {
+          "claim": "Build between-election community presence, not just campaign-period organising",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "we build a movement that lasts between elections, rooted in community, powered by people"
+        }
       ]
     }
   ]

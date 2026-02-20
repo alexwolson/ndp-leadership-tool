@@ -4,39 +4,111 @@
     {
       "issueId": "housing-supply-mechanism",
       "summary": [
-        "Redesign housing system to prioritise communal and sustainable arrangements",
-        "Focus on small-scale, community-led housing projects over large developers",
-        "Oppose infinite-growth model driving speculative housing demand"
+        {
+          "claim": "Redesign housing system to prioritise affordable, communal, sustainable arrangements",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "Our housing system needs to be redesigned to prioritise affordable, communal, and sustainable housing arrangements."
+        }
       ]
+    },
+    {
+      "issueId": "fossil-fuel-transition-pace",
+      "summary": []
+    },
+    {
+      "issueId": "worker-power-mechanisms",
+      "summary": []
+    },
+    {
+      "issueId": "public-ownership-expansion",
+      "summary": []
     },
     {
       "issueId": "wealth-and-tax-policy",
       "summary": [
-        "Implement a progressive wealth tax on the wealthy",
-        "Close tax loopholes that elites use to avoid paying owed taxes",
-        "Redirect new wealth to public needs, not military spending"
+        {
+          "claim": "Implement a progressive wealth tax on the wealthy",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "implementing a progressive wealth tax and closing tax loopholes that elites use"
+        },
+        {
+          "claim": "Close tax loopholes used by elites to avoid paying owed taxes",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "closing tax loopholes that elites use to avoid paying what they owe."
+        }
       ]
+    },
+    {
+      "issueId": "migrant-worker-rights",
+      "summary": []
     },
     {
       "issueId": "climate-theory-of-change",
       "summary": [
-        "Reject infinite economic growth in favour of regenerative, community-scale economy",
-        "Fund community programs to regenerate industrial sites, roadsides, and backyards",
-        "Prioritise renewable energy over resource depletion as core economic pillar"
+        {
+          "claim": "Focus on small-scale, community-led projects that regenerate ecosystems",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "focus on small-scale, sustainable, community-led projects that meet the needs of communities, while regenerating our ecosystem."
+        },
+        {
+          "claim": "Fund programs to regenerate industrial sites, roadsides, and backyards",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards."
+        },
+        {
+          "claim": "Reject infinite-growth model; prioritise renewable energy over resource depletion",
+          "source": "mcquail-about-tony.txt.json",
+          "quote": "renewable energy over resource depletion"
+        }
       ]
+    },
+    {
+      "issueId": "ai-and-technology-regulation",
+      "summary": []
     },
     {
       "issueId": "healthcare-expansion-scope",
       "summary": [
-        "Expand universal healthcare to include dental care, pharmacare, and mental health",
-        "Establish a Universal Basic Income to prevent people falling through the cracks"
+        {
+          "claim": "Expand medicare to cover dental care, pharmacare, and mental health",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "expand our universal healthcare system to include dental care, pharmacare, and mental health."
+        },
+        {
+          "claim": "Establish a Universal Basic Income to prevent people falling through cracks",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "establish a Universal Basic Income (UBI) to ensure nobody falls through the cracks."
+        }
       ]
     },
     {
       "issueId": "electoral-reform-and-cooperation",
       "summary": [
-        "Implement proportional representation to end strategic voting",
-        "Strategically cooperate with Greens, Bloc, and other parties until PR passes"
+        {
+          "claim": "Adopt proportional representation so every vote counts in parliament",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "Canada needs a proportional representation electoral system so that everyone's vote counts"
+        },
+        {
+          "claim": "Strategically cooperate with Greens, Bloc, and others until PR passes",
+          "source": "mcquail-four-rs.txt.json",
+          "quote": "strategically cooperate with the Greens, the Bloc, and whoever else will help us"
+        }
+      ]
+    },
+    {
+      "issueId": "ndp-party-rebuilding",
+      "summary": [
+        {
+          "claim": "Rebuild the NDP from the grassroots ground up",
+          "source": "mcquail-home.txt.json",
+          "quote": "It's time rebuild the NDP from the ground up!"
+        },
+        {
+          "claim": "Unite progressive forces under Representation, Regeneration, Redistribution pillars",
+          "source": "mcquail-about-tony.txt.json",
+          "quote": "Built on the pillars of Representation, Regeneration, and Redistribution, his approach prioritizes cooperation over division"
+        }
       ]
     }
   ]
