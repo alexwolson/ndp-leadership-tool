@@ -161,9 +161,10 @@ export default function PairwiseCard() {
                     <>
                       <button
                         onClick={() => setShowUnevaluated(v => !v)}
+                        aria-expanded={showUnevaluated}
                         className="w-full text-left text-xs text-gray-400 hover:text-gray-600 py-3 transition-colors"
                       >
-                        {showUnevaluated ? 'Hide ▴' : 'Show all issues ▸'}
+                        {showUnevaluated ? <>Hide <span aria-hidden="true">▴</span></> : <>Show all issues <span aria-hidden="true">▸</span></>}
                       </button>
                       {showUnevaluated && unevaluatedIssues.map(i => renderIssueRow(i.id))}
                     </>
