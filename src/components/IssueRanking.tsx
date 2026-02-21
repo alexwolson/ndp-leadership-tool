@@ -31,8 +31,14 @@ export default function IssueRanking() {
     shuffle(issue.bundles)
   )
 
+  const [expandedCards, setExpandedCards] = useState<Set<string>>(new Set())
+
   useEffect(() => {
     setShuffledBundles(shuffle(issue.bundles))
+  }, [currentIndex])
+
+  useEffect(() => {
+    setExpandedCards(new Set())
   }, [currentIndex])
 
   function toggleCard(candidateId: string) {
@@ -44,6 +50,16 @@ export default function IssueRanking() {
       type: 'ANSWER_ISSUE',
       issueId: issue.id,
       answer: { ...answer, ranking: newRanking },
+    })
+  }
+
+  function toggleExpand(e: React.MouseEvent, candidateId: string) {
+    e.stopPropagation()
+    setExpandedCards(prev => {
+      const next = new Set(prev)
+      if (next.has(candidateId)) next.delete(candidateId)
+      else next.add(candidateId)
+      return next
     })
   }
 
@@ -126,11 +142,24 @@ export default function IssueRanking() {
 
                     {/* Summary bullets */}
                     <ul className="flex-1 space-y-1">
-                      {bundle.summary.map((point: string, i: number) => (
+                      {(expandedCards.has(bundle.candidateId)
+                        ? bundle.summary
+                        : bundle.summary.slice(0, 1)
+                      ).map((point: string, i: number) => (
                         <li key={i} className="text-sm text-gray-700 leading-snug">
                           {point}
                         </li>
                       ))}
+                      {bundle.summary.length > 1 && (
+                        <li>
+                          <button
+                            onClick={e => toggleExpand(e, bundle.candidateId)}
+                            className="text-xs text-orange-600 hover:underline mt-1"
+                          >
+                            {expandedCards.has(bundle.candidateId) ? 'show less ↑' : 'show more ↓'}
+                          </button>
+                        </li>
+                      )}
                     </ul>
                   </div>
                 </button>
