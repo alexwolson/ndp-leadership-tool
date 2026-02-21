@@ -119,10 +119,13 @@ export default function IssueRanking() {
               const isRanked = rankIndex !== -1
 
               return (
-                <button
+                <div
                   key={bundle.candidateId}
+                  role="button"
+                  tabIndex={0}
                   onClick={() => toggleCard(bundle.candidateId)}
-                  className={`w-full text-left p-4 rounded-xl border-2 transition-colors ${
+                  onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleCard(bundle.candidateId) } }}
+                  className={`w-full text-left p-4 rounded-xl border-2 transition-colors cursor-pointer ${
                     isRanked
                       ? 'border-orange-400 bg-orange-50'
                       : 'border-gray-200 bg-white hover:border-gray-300'
@@ -162,7 +165,7 @@ export default function IssueRanking() {
                       )}
                     </ul>
                   </div>
-                </button>
+                </div>
               )
             })}
           </div>
