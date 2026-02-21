@@ -1,9 +1,17 @@
 // src/components/Landing.tsx
 import { candidates } from '../data/candidates'
-import { useAppDispatch } from '../context/AppState'
+import { useAppState, useAppDispatch } from '../context/AppState'
+import type { Depth } from '../lib/filter-issues'
 
 export default function Landing() {
+  const { depth } = useAppState()
   const dispatch = useAppDispatch()
+
+  const DEPTH_OPTIONS: { value: Depth; label: string; time: string }[] = [
+    { value: 'quick',    label: 'Quick · 7',    time: '~3 min' },
+    { value: 'standard', label: 'Standard · 13', time: '~5 min' },
+    { value: 'full',     label: 'Full · 20',     time: '~8 min' },
+  ]
 
   return (
     <div className="min-h-screen bg-orange-50">
@@ -32,6 +40,28 @@ export default function Landing() {
           ))}
         </div>
 
+        {/* Depth picker */}
+        <div className="mb-10 text-center">
+          <p className="text-sm font-medium text-gray-500 mb-3">
+            How many questions do you want to answer?
+          </p>
+          <div className="flex gap-2 justify-center">
+            {DEPTH_OPTIONS.map(({ value, label }) => (
+              <button
+                key={value}
+                onClick={() => dispatch({ type: 'SELECT_DEPTH', depth: value })}
+                className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${
+                  depth === value
+                    ? 'bg-orange-600 border-orange-600 text-white'
+                    : 'bg-white border-gray-300 text-gray-600 hover:border-gray-400'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="text-center">
           <button
             onClick={() => dispatch({ type: 'GO_TO', screen: 'compass' })}
@@ -40,7 +70,7 @@ export default function Landing() {
             Start the Compass →
           </button>
           <p className="text-gray-400 text-sm mt-4">
-            Takes about 5 minutes. No data is stored — everything stays in your browser.
+            {DEPTH_OPTIONS.find(o => o.value === depth)?.time ?? '~5 min'}. No data is stored — everything stays in your browser.
           </p>
         </div>
       </main>
