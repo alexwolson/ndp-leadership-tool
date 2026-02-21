@@ -3,15 +3,15 @@ import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
 import type { Depth } from '../lib/filter-issues'
 
+const DEPTH_OPTIONS: { value: Depth; label: string; time: string }[] = [
+  { value: 'quick',    label: 'Quick · 7',    time: '~3 min' },
+  { value: 'standard', label: 'Standard · 13', time: '~5 min' },
+  { value: 'full',     label: 'Full · 20',     time: '~8 min' },
+]
+
 export default function Landing() {
   const { depth } = useAppState()
   const dispatch = useAppDispatch()
-
-  const DEPTH_OPTIONS: { value: Depth; label: string; time: string }[] = [
-    { value: 'quick',    label: 'Quick · 7',    time: '~3 min' },
-    { value: 'standard', label: 'Standard · 13', time: '~5 min' },
-    { value: 'full',     label: 'Full · 20',     time: '~8 min' },
-  ]
 
   return (
     <div className="min-h-screen bg-orange-50">
@@ -49,6 +49,7 @@ export default function Landing() {
             {DEPTH_OPTIONS.map(({ value, label }) => (
               <button
                 key={value}
+                aria-pressed={depth === value}
                 onClick={() => dispatch({ type: 'SELECT_DEPTH', depth: value })}
                 className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${
                   depth === value
