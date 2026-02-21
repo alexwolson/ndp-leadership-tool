@@ -1,17 +1,13 @@
 // src/components/IssueRanking.tsx
 import { useState, useEffect } from 'react'
-import { issues } from '../data/issues'
+import { issues as allIssues } from '../data/issues'
 import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
 import { computeAlignmentScores } from '../lib/scoring'
 import { initSortState } from '../lib/sort'
-import type { Importance, IssueAnswer, ApproachBundle } from '../types'
+import { getFilteredIssues } from '../lib/filter-issues'
+import type { IssueAnswer, ApproachBundle } from '../types'
 
-const IMPORTANCES: { value: Importance; label: string }[] = [
-  { value: 'low', label: 'Not important' },
-  { value: 'normal', label: 'Important' },
-  { value: 'high', label: 'Very important' },
-]
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr]
@@ -24,7 +20,8 @@ function shuffle<T>(arr: T[]): T[] {
 
 export default function IssueRanking() {
   const [currentIndex, setCurrentIndex] = useState(0)
-  const { issueAnswers } = useAppState()
+  const { issueAnswers, depth } = useAppState()
+  const issues = getFilteredIssues(allIssues, depth)
   const dispatch = useAppDispatch()
 
   const issue = issues[currentIndex]
@@ -50,13 +47,6 @@ export default function IssueRanking() {
     })
   }
 
-  function setImportance(importance: Importance) {
-    dispatch({
-      type: 'ANSWER_ISSUE',
-      issueId: issue.id,
-      answer: { ...answer, importance },
-    })
-  }
 
   const canProceed = answer.ranking.length > 0
   const isLast = currentIndex === issues.length - 1
@@ -99,29 +89,7 @@ export default function IssueRanking() {
         <div className="max-w-2xl mx-auto">
           {/* Problem heading */}
           <h2 className="text-2xl font-bold text-gray-900 mb-2">{issue.problem}</h2>
-          <p className="text-gray-500 mb-6 text-sm leading-relaxed">{issue.context}</p>
 
-          {/* Importance toggle */}
-          <div className="mb-6">
-            <p className="text-xs font-medium text-gray-400 uppercase tracking-wide mb-2">
-              How important is this issue to you?
-            </p>
-            <div className="flex gap-2">
-              {IMPORTANCES.map(({ value, label }) => (
-                <button
-                  key={value}
-                  onClick={() => setImportance(value)}
-                  className={`flex-1 py-2 text-sm rounded-lg border transition-colors ${
-                    answer.importance === value
-                      ? 'bg-orange-100 border-orange-400 text-orange-800 font-medium'
-                      : 'bg-white border-gray-200 text-gray-500 hover:border-gray-400'
-                  }`}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-          </div>
 
           {/* Instruction */}
           <p className="text-sm text-gray-500 mb-4">
