@@ -3,21 +3,27 @@
   "candidateId": "mcquail",
   "topics": [
     {
-      "label": "Rebuilding the NDP from the grassroots up",
+      "label": "Rebuild the NDP from the grassroots",
       "stance": "supports",
-      "evidence": ["It's time rebuild the NDP from the ground up!"],
+      "evidence": [
+        "It's time rebuild the NDP from the ground up!"
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Holistic/values-based management of the Canadian economy",
+      "label": "Managing the economy to serve people rather than people serving the economy",
       "stance": "supports",
-      "evidence": ["Today it feels like Canadians are being managed to serve \"the Economy\". Using a Holistic Goal for Canada could let us MANAGE the economy so it served us."],
+      "evidence": [
+        "Today it feels like Canadians are being managed to serve \"the Economy\". Using a Holistic Goal for Canada could let us MANAGE the economy so it served us."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Green-progressive political agenda",
+      "label": "Holistic Management framework for national policy decisions",
       "stance": "supports",
-      "evidence": ["To build a green-progressive campaign we're going to need to make thousands of phone calls across the nation."],
+      "evidence": [
+        "The Holistic Goal is just that – a GOAL – which describes how you would like things to be now (quality of Life) and what you hope for the future (vision). It gives you a guide or \"north star\". It helps you steer and make decisions so they take you toward that Goal."
+      ],
       "explicitness": "explicit"
     }
   ]

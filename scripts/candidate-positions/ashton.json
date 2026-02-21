@@ -5,113 +5,249 @@
       "issueId": "housing-supply-mechanism",
       "summary": [
         {
-          "claim": "Triple public, co-op, and non-profit housing to 20% of supply by 2040",
+          "claim": "Triple the construction of public, co-op, and non-profit homes",
           "source": "ashton-housing.txt.json",
           "quote": "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever"
         },
         {
-          "claim": "Ban corporate landlords and hedge funds from buying affordable homes and starter homes",
-          "source": "ashton-housing.txt.json",
-          "quote": "Ban big corporate landlords from buying affordable apartment buildings and starter homes when they hit the market"
-        },
-        {
-          "claim": "Bring private land into public ownership for non-profit housing near transit",
+          "claim": "Bring more private land into public ownership for the construction of non-profit, affordable homes, prioritising land close to rapid public transit",
           "source": "ashton-housing.txt.json",
           "quote": "Bring more private land into public ownership for the construction of non-profit, affordable homes. Prioritize the land close to rapid public transit."
         },
         {
-          "claim": "Enact national rent control and ban rent-fixing algorithms used by landlords",
+          "claim": "Modernize zoning to allow duplexes, triplexes, and gentle density in every community",
           "source": "ashton-housing.txt.json",
-          "quote": "Real rent control that stops rent-gouging. Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+          "quote": "Modernize zoning to allow duplexes, triplexes, and gentle density in every community."
+        },
+        {
+          "claim": "Build dedicated starter homes only for first-time buyers, not investors",
+          "source": "ashton-housing.txt.json",
+          "quote": "Build dedicated starter homes only for first-time buyers, not investors."
         }
       ]
     },
     {
-      "issueId": "fossil-fuel-transition-pace",
-      "summary": []
-    },
-    {
-      "issueId": "worker-power-mechanisms",
+      "issueId": "tenant-protection-rent-control",
       "summary": [
         {
-          "claim": "Restore one-step union certification and crack down on union-busting tactics",
-          "source": "ashton-worker-power-plan.txt.json",
-          "quote": "bringing back one-step union certification and crack down on union-busting tactics"
+          "claim": "Implement real rent control that stops rent-gouging",
+          "source": "ashton-housing.txt.json",
+          "quote": "Real rent control that stops rent-gouging."
         },
         {
-          "claim": "Expand sectoral bargaining so whole sectors can negotiate better wages",
-          "source": "ashton-home.txt.json",
-          "quote": "expanding sectoral bargaining so whole sectors can negotiate better wages"
+          "claim": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes",
+          "source": "ashton-housing.txt.json",
+          "quote": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+        },
+        {
+          "claim": "End renovictions and fixed-term lease tricks used to force people out",
+          "source": "ashton-housing.txt.json",
+          "quote": "End renovictions and fixed-term lease tricks used to force people out."
+        },
+        {
+          "claim": "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants",
+          "source": "ashton-housing.txt.json",
+          "quote": "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
+        }
+      ]
+    },
+    {
+      "issueId": "climate-transition-strategy",
+      "summary": [
+        {
+          "claim": "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs"
+        },
+        {
+          "claim": "States that the climate crisis is real and that in Canada it is workers who are paying the price",
+          "source": "ashton-news.txt.json",
+          "quote": "the climate crisis is real, and in Canada, it's workers who are paying the price."
+        }
+      ]
+    },
+    {
+      "issueId": "labour-rights-union-power",
+      "summary": [
+        {
+          "claim": "Bring back one-step union certification and crack down on union-busting tactics",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "bringing back one-step union certification and crack down on union-busting tactics."
+        },
+        {
+          "claim": "Protect the right to strike by repealing section 107",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "Protect the Right to Strike – by repealing section 107."
+        },
+        {
+          "claim": "Deliver fair pay for government contract workers and implement sectoral bargaining",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "Deliver Bigger Paycheques – with Fair pay for government contract and sectoral bargaining."
         },
         {
           "claim": "Require worker seats on corporate boards",
           "source": "ashton-worker-power-plan.txt.json",
-          "quote": "Worker Representation on Corporate Boards – by requiring worker seats on corporate boards"
+          "quote": "Worker Representation on Corporate Boards – by requiring worker seats on corporate boards."
+        }
+      ]
+    },
+    {
+      "issueId": "public-ownership-market-competition",
+      "summary": [
+        {
+          "claim": "Require every corporation that takes public money to protect Canadian jobs and treat workers with respect",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "Every public dollar will come with strings attached. If a corporation takes public money, it must protect Canadian jobs and treat workers with respect."
         },
         {
-          "claim": "Reform Bank of Canada mandate to target full employment, not just inflation",
+          "claim": "No more subsidies for CEOs who pocket bonuses while laying off staff, and no more blank cheques to the ruling class",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
+        }
+      ]
+    },
+    {
+      "issueId": "wealth-and-corporate-taxation",
+      "summary": [
+        {
+          "claim": "Change the Bank of Canada's mandate so its job is not just to protect investors from inflation but to make sure everyone who wants to work can find a good job",
           "source": "ashton-robs-good-jobs-promise.txt.json",
           "quote": "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job"
         }
       ]
     },
     {
-      "issueId": "public-ownership-expansion",
+      "issueId": "fossil-fuel-sector-future",
       "summary": []
     },
     {
-      "issueId": "wealth-and-tax-policy",
-      "summary": []
-    },
-    {
-      "issueId": "migrant-worker-rights",
+      "issueId": "migrant-worker-rights-immigration",
       "summary": [
         {
-          "claim": "Repeal and replace the Temporary Foreign Worker Program from the ground up",
+          "claim": "Repeal and replace the Temporary Foreign Workers Program with a fair program built from the ground up to protect all workers, their status and their labour",
           "source": "ashton-worker-power-plan.txt.json",
-          "quote": "Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers"
+          "quote": "Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers, their status and their labour."
         },
         {
-          "claim": "Give migrant workers open work permits and a clear path to permanency",
-          "source": "ashton-home.txt.json",
-          "quote": "Give migrant workers real power with open work permits, a clear path to permanency, and the freedom to join unions"
+          "claim": "Migrant workers will have a clean path to permanency, open work permits, and can join unions and organize without fear",
+          "source": "ashton-worker-power-plan.txt.json",
+          "quote": "migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear"
         },
         {
-          "claim": "Require employer proof they cannot find Canadian workers, with union verification",
+          "claim": "When everyone doing the job earns the same fair wage, no one can be used to drag paycheques down",
           "source": "ashton-worker-power-plan.txt.json",
-          "quote": "employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit"
+          "quote": "when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."
         },
         {
-          "claim": "Guarantee equal pay for equal work to stop migrant labour suppressing wages",
+          "claim": "Employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legitimate",
           "source": "ashton-worker-power-plan.txt.json",
-          "quote": "when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down"
+          "quote": "employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."
         }
       ]
     },
     {
-      "issueId": "climate-theory-of-change",
-      "summary": []
-    },
-    {
-      "issueId": "ai-and-technology-regulation",
-      "summary": []
-    },
-    {
-      "issueId": "healthcare-expansion-scope",
-      "summary": []
-    },
-    {
-      "issueId": "electoral-reform-and-cooperation",
+      "issueId": "guaranteed-employment-income-floor",
       "summary": [
         {
-          "claim": "Support proportional representation to ensure every Canadian vote is represented",
+          "claim": "Guarantee a job for everyone who wants one — if you're ready to work, there will be a place for you",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "A job for everyone who wants one. If you're ready to work, there will be a place for you"
+        },
+        {
+          "claim": "Jobs available will include building homes, building the infrastructure communities need, caring for others, restoring the environment, or strengthening communities",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities."
+        },
+        {
+          "claim": "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse."
+        }
+      ]
+    },
+    {
+      "issueId": "electoral-democratic-reform",
+      "summary": [
+        {
+          "claim": "Supports electoral reform and proportional representation, and calls for pushing to have the voices of every Canadian heard and represented in elections",
           "source": "ashton-news.txt.json",
-          "quote": "I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard"
+          "quote": "I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard and represented in our elections."
         }
       ]
     },
     {
-      "issueId": "ndp-party-rebuilding",
+      "issueId": "healthcare-expansion-delivery",
+      "summary": []
+    },
+    {
+      "issueId": "economic-growth-model",
+      "summary": [
+        {
+          "claim": "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs",
+          "source": "ashton-robs-good-jobs-promise.txt.json",
+          "quote": "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs"
+        }
+      ]
+    },
+    {
+      "issueId": "us-tariffs-economic-sovereignty",
+      "summary": [
+        {
+          "claim": "States that certain actions are dangerous, direct, and need a serious response",
+          "source": "ashton-news.txt.json",
+          "quote": "These kinds of actions are dangerous, direct, and need serious response."
+        },
+        {
+          "claim": "Use Canadian steel, cement, lumber, and manufactured products",
+          "source": "ashton-housing.txt.json",
+          "quote": "Use Canadian steel, cement, lumber, and manufactured products."
+        }
+      ]
+    },
+    {
+      "issueId": "palestine-foreign-policy",
+      "summary": []
+    },
+    {
+      "issueId": "party-renewal-electoral-strategy",
+      "summary": []
+    },
+    {
+      "issueId": "pharmacare-dental-implementation",
+      "summary": []
+    },
+    {
+      "issueId": "nato-defence-spending",
+      "summary": []
+    },
+    {
+      "issueId": "drug-policy-harm-reduction",
+      "summary": []
+    },
+    {
+      "issueId": "immigration-levels-refugee-policy",
+      "summary": []
+    },
+    {
+      "issueId": "criminal-justice-police-reform",
+      "summary": []
+    },
+    {
+      "issueId": "childcare-defence-expansion",
+      "summary": []
+    },
+    {
+      "issueId": "ai-governance-digital-rights",
+      "summary": [
+        {
+          "claim": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes",
+          "source": "ashton-housing.txt.json",
+          "quote": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+        }
+      ]
+    },
+    {
+      "issueId": "quebec-western-canada-strategy",
       "summary": []
     }
   ]

@@ -5,64 +5,84 @@
       "issueId": "housing-supply-mechanism",
       "summary": [
         {
-          "claim": "Create a public builder to deliver one million social, co-op, and non-profit homes within five years",
+          "claim": "Build one million social, co-op, non-profit, and supportive homes via a public builder within five years",
           "source": "lewis-ideas-housing.txt.json",
           "quote": "A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years."
         },
         {
-          "claim": "Implement a national cap on rent increases to end outrageous rent hikes",
+          "claim": "Establish a Federal Housing Secretariat to coordinate every federal housing lever",
           "source": "lewis-ideas-housing.txt.json",
-          "quote": "A national cap on rent increases to give power back to renters and make life more affordable"
+          "quote": "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever"
         },
         {
-          "claim": "Tax big corporate landlords and investment properties driving up costs for renters",
+          "claim": "Launch a coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness",
           "source": "lewis-ideas-housing.txt.json",
-          "quote": "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs"
+          "quote": "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness"
         },
         {
-          "claim": "Establish a Federal Housing Secretariat to coordinate all federal housing levers",
+          "claim": "Work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects",
           "source": "lewis-ideas-housing.txt.json",
-          "quote": "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office"
+          "quote": "We will work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects."
         }
       ]
     },
     {
-      "issueId": "fossil-fuel-transition-pace",
+      "issueId": "tenant-protection-rent-control",
       "summary": [
         {
-          "claim": "Issue no federal approvals for new pipelines, offshore oil projects, or LNG terminals",
-          "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+          "claim": "Introduce a national cap on rent increases to end outrageous rent hikes",
+          "source": "lewis-ideas-housing.txt.json",
+          "quote": "A national cap on rent increases to give power back to renters and make life more affordable by putting an end to outrageous rent hikes."
         },
         {
-          "claim": "Invest 2% of GDP in tackling the climate emergency, creating over one million green union jobs",
+          "claim": "Enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing",
+          "source": "lewis-ideas-housing.txt.json",
+          "quote": "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+        },
+        {
+          "claim": "Tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners",
+          "source": "lewis-ideas-housing.txt.json",
+          "quote": "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+        }
+      ]
+    },
+    {
+      "issueId": "climate-transition-strategy",
+      "summary": [
+        {
+          "claim": "Create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency",
           "source": "lewis-ideas-green-new-deal.txt.json",
           "quote": "We'll create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency."
         },
         {
-          "claim": "Institute a windfall profits tax on fossil fuel companies to finance the energy transition",
+          "claim": "Make a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing economic dependence on the US",
           "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "institute a windfall profits tax to help finance the energy transition and sustainable jobs."
+          "quote": "a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing our economic dependence on the US"
         },
         {
-          "claim": "Build a coast-to-coast clean energy grid and end all fossil fuel subsidies",
+          "claim": "Deliver free and fast public transit, public high-speed rail, and a public inter-community electric bus service",
           "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid"
+          "quote": "Free and fast public transit, public high-speed rail, and a public inter-community electric bus service"
+        },
+        {
+          "claim": "Front-load transition funding to protect workers in fossil-fuel reliant provinces first, ensuring no one in the industry is left behind",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
         }
       ]
     },
     {
-      "issueId": "worker-power-mechanisms",
+      "issueId": "labour-rights-union-power",
       "summary": [
         {
-          "claim": "Create a National Worker Ownership Fund to help employees buy out workplaces",
-          "source": "lewis-ideas-dignified-work.txt.json",
-          "quote": "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate."
-        },
-        {
-          "claim": "Pass Right of First Refusal legislation giving workers first chance to buy their workplace",
+          "claim": "Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace",
           "source": "lewis-ideas-dignified-work.txt.json",
           "quote": "Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace."
+        },
+        {
+          "claim": "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate."
         },
         {
           "claim": "Defend the right to strike and make it easier for workers to form a union",
@@ -70,165 +90,323 @@
           "quote": "Defend the right to strike and make it easier for workers to form a union."
         },
         {
-          "claim": "Expand EI to 75% of previous earnings and make it universally accessible",
+          "claim": "Enact a bill of rights for gig workers",
           "source": "lewis-ideas-dignified-work.txt.json",
-          "quote": "Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit"
+          "quote": "A bill of rights for gig workers."
         }
       ]
     },
     {
-      "issueId": "public-ownership-expansion",
+      "issueId": "public-ownership-market-competition",
       "summary": [
         {
-          "claim": "Create a low-cost public grocery option cutting costs by 30–40% via warehouse model",
+          "claim": "Create a low-cost public alternative to the big grocery chains using a high-volume, warehouse-style model that could cut grocery costs by as much as 30–40%",
           "source": "lewis-ideas-public-options.txt.json",
-          "quote": "grocery costs could be cut by as much as 30-40%."
+          "quote": "A low-cost public alternative to the big grocery chains. By using a high volume, warehouse style model with subsidized rent and utilities, and backed up by networked local and regional food hubs to bring in local foods, grocery costs could be cut by as much as 30-40%."
         },
         {
-          "claim": "Build a network of public telecom providers modelled on SaskTel for universal connectivity",
+          "claim": "Introduce a range of public options to lower telecom prices, including a network of public telecom service providers inspired by Saskatchewan's publicly-owned SaskTel",
           "source": "lewis-ideas-public-options.txt.json",
-          "quote": "a network of public telecom service providers —inspired by the success of Saskatchewan's publicly-owned SaskTel"
+          "quote": "A range of public options to lower telecom prices across the country, including a network of public telecom service providers —inspired by the success of Saskatchewan's publicly-owned SaskTel"
         },
         {
-          "claim": "Re-establish Connaught Labs as a public pharmaceutical manufacturer (Connaught 2.0)",
+          "claim": "Introduce postal banking to break the payday lenders' monopoly, keep more money in the local economy, and protect the most vulnerable",
           "source": "lewis-ideas-public-options.txt.json",
-          "quote": "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma"
+          "quote": "Postal banking breaks the payday lenders' monopoly, keeps more money in the local economy and protects the most vulnerable."
         },
         {
-          "claim": "Restore postal banking through Canada Post to break the payday lenders' monopoly",
+          "claim": "Establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains",
           "source": "lewis-ideas-public-options.txt.json",
-          "quote": "Banking services through the post office like France and Italy so all Canadians have access to affordable accounts"
+          "quote": "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains"
         }
       ]
     },
     {
-      "issueId": "wealth-and-tax-policy",
+      "issueId": "wealth-and-corporate-taxation",
       "summary": [
         {
-          "claim": "Impose a 1–3% annual wealth tax on the top 1%, generating $40 billion per year",
+          "claim": "Implement a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year",
           "source": "lewis-ideas-tax-policy.txt.json",
-          "quote": "a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year."
+          "quote": "With a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year."
         },
         {
-          "claim": "Treat capital gains the same as employment income for tax purposes",
+          "claim": "Treat capital gains the same as employment income",
           "source": "lewis-ideas-tax-policy.txt.json",
           "quote": "Treat capital gains the same as employment income."
         },
         {
-          "claim": "Introduce an inheritance tax on wealth transfers over $5 million",
+          "claim": "Implement a tax on inheritance of wealth over $5 million",
           "source": "lewis-ideas-tax-policy.txt.json",
           "quote": "implementing a tax on inheritance of wealth over $5 million."
         },
         {
-          "claim": "Tax excess corporate profits and crack down on offshore tax havens",
+          "claim": "Impose a tax on excess corporate profits and crack down on tax havens that are starving essential public services of much-needed funds",
           "source": "lewis-ideas-tax-policy.txt.json",
-          "quote": "A tax on excess corporate profits, a crackdown on tax havens that are starving our essential public services"
+          "quote": "A tax on excess corporate profits, a crackdown on tax havens that are starving our essential public services of much-needed funds"
         }
       ]
     },
     {
-      "issueId": "migrant-worker-rights",
+      "issueId": "fossil-fuel-sector-future",
       "summary": [
         {
-          "claim": "Eliminate exploitative work permit restrictions that tie migrant workers to a single employer",
+          "claim": "No federal approvals for new pipelines, offshore oil projects, or liquified natural gas terminals",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+        },
+        {
+          "claim": "Institute a windfall profits tax to help finance the energy transition and sustainable jobs",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "institute a windfall profits tax to help finance the energy transition and sustainable jobs."
+        },
+        {
+          "claim": "End fossil fuel subsidies",
+          "source": "lewis-ideas-tax-policy.txt.json",
+          "quote": "End fossil fuel subsidies and keep costly consultants out of the public service."
+        },
+        {
+          "claim": "Canada cannot keep increasing fossil fuel production; government dependence on fossil fuel revenues is itself an addiction",
+          "source": "lewis-news.txt.json",
+          "quote": "We cannot keep increasing fossil fuel production in this country. It is as much an addiction to the revenues from fossil fuels from provincial and federal governments as it is an addiction to the substance itself."
+        }
+      ]
+    },
+    {
+      "issueId": "migrant-worker-rights-immigration",
+      "summary": [
+        {
+          "claim": "Eliminate exploitative work permit restrictions",
           "source": "lewis-ideas-dignified-work.txt.json",
           "quote": "Eliminate exploitative work permit restrictions."
         },
         {
-          "claim": "Build a single-tier immigration system based on permanent resident status and equal rights",
+          "claim": "Build a single-tier immigration system based on permanent resident status for all and equal rights",
           "source": "lewis-ideas-dignified-work.txt.json",
           "quote": "Build a single-tier immigration system based on permanent resident status for all and equal rights."
+        },
+        {
+          "claim": "Be super welcoming to progressive people who want to flee American fascism and come to Canada",
+          "source": "lewis-news.txt.json",
+          "quote": "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
         }
       ]
     },
     {
-      "issueId": "climate-theory-of-change",
+      "issueId": "guaranteed-employment-income-floor",
       "summary": [
         {
-          "claim": "Champion a Canadian Green New Deal investing 2% of GDP to link climate and economic crises",
-          "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "champion a Canadian Green New Deal to address both our climate and economic crises at once"
+          "claim": "Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall",
+          "source": "lewis-ideas-tax-policy.txt.json",
+          "quote": "Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall."
         },
         {
-          "claim": "Dedicate 1% of GDP to a Green Jobs Transfer fund, front-loaded for fossil-fuel-reliant workers",
-          "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
+          "claim": "Increase EI benefits to 75% of previous earnings and eliminate the 50-week limit on combined parental special benefits and regular benefits",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit on combined parental special benefits and regular benefits."
         },
         {
-          "claim": "Significantly expand the Youth Climate Corps to train and employ young people",
+          "claim": "Significantly expand the Youth Climate Corps to train and employ tens of thousands of young people in meaningful jobs in their communities",
           "source": "lewis-ideas-green-new-deal.txt.json",
-          "quote": "We will also significantly expand the Youth Climate Corps, to train and employ tens of thousands of young people"
+          "quote": "We will also significantly expand the Youth Climate Corps, to train and employ tens of thousands of young people in meaningful jobs in their communities."
+        }
+      ]
+    },
+    {
+      "issueId": "electoral-democratic-reform",
+      "summary": [
+        {
+          "claim": "Re-democratise the NDP party by going back to the base with humility",
+          "source": "lewis-news.txt.json",
+          "quote": "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
+        }
+      ]
+    },
+    {
+      "issueId": "healthcare-expansion-delivery",
+      "summary": [
+        {
+          "claim": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
         },
         {
-          "claim": "Establish new public enterprises to build and deploy clean energy technology",
+          "claim": "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."
+        },
+        {
+          "claim": "Ensure access to primary health care teams in every community",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Ensure access to primary health care teams in every community."
+        },
+        {
+          "claim": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."
+        }
+      ]
+    },
+    {
+      "issueId": "economic-growth-model",
+      "summary": [
+        {
+          "claim": "Champion a Canadian Green New Deal to address both climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "champion a Canadian Green New Deal to address both our climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs"
+        },
+        {
+          "claim": "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health and wellbeing first."
+        },
+        {
+          "claim": "Establish a new generation of public enterprises to build and deploy clean energy technology",
           "source": "lewis-ideas-green-new-deal.txt.json",
           "quote": "We will establish a new generation of public enterprises to build and deploy this technology."
         }
       ]
     },
     {
-      "issueId": "ai-and-technology-regulation",
+      "issueId": "us-tariffs-economic-sovereignty",
       "summary": [
         {
-          "claim": "Pause expansion of AI data centres to protect clean water and energy for human needs",
-          "source": "lewis-ideas-dignified-work.txt.json",
-          "quote": "Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health"
+          "claim": "Push back against Trump's tariffs with a tax on oil and gas exports to the US",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "An Avi-led NDP will push back against Trump's tariffs with a tax on oil and gas exports to the US"
         },
         {
-          "claim": "Implement a humans-first AI policy to protect entry-level jobs from generative AI displacement",
-          "source": "lewis-ideas-dignified-work.txt.json",
-          "quote": "when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."
+          "claim": "Promote renewable energy exports between provinces and reduce economic dependence on the US",
+          "source": "lewis-ideas-green-new-deal.txt.json",
+          "quote": "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
         },
         {
-          "claim": "Require employer transparency and worker consent before deploying AI in the workplace",
-          "source": "lewis-ideas-dignified-work.txt.json",
-          "quote": "Ensure transparency and consent for the use of AI in the workplace."
+          "claim": "No more blank cheques for corporations that take public money and move production south of the border or overseas",
+          "source": "lewis-ideas-tax-policy.txt.json",
+          "quote": "No more blank cheques for corporations that take our money and move production south of the border or overseas."
         }
       ]
     },
     {
-      "issueId": "healthcare-expansion-scope",
-      "summary": [
-        {
-          "claim": "Bring pharmacare, dental, vision, hearing, and mental health under universal public coverage",
-          "source": "lewis-ideas-health-and-care-economy.txt.json",
-          "quote": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
-        },
-        {
-          "claim": "Remove profit from long-term care and regulate it under the Canada Health Act",
-          "source": "lewis-ideas-health-and-care-economy.txt.json",
-          "quote": "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."
-        },
-        {
-          "claim": "Double public and non-profit childcare spaces and expand $10-a-day childcare nationwide",
-          "source": "lewis-ideas-health-and-care-economy.txt.json",
-          "quote": "Double the number of high-quality spaces in the public and non-profit sectors."
-        },
-        {
-          "claim": "Make post-secondary education tuition-free for care workers to expand the care workforce",
-          "source": "lewis-ideas-health-and-care-economy.txt.json",
-          "quote": "making post-secondary education tuition-free"
-        }
-      ]
-    },
-    {
-      "issueId": "electoral-reform-and-cooperation",
+      "issueId": "palestine-foreign-policy",
       "summary": []
     },
     {
-      "issueId": "ndp-party-rebuilding",
+      "issueId": "party-renewal-electoral-strategy",
       "summary": [
         {
-          "claim": "Re-democratize the NDP's internal structures by returning power to the grassroots base",
+          "claim": "Go back to the party base with humility and focus on re-democratising the party",
           "source": "lewis-news.txt.json",
           "quote": "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
         },
         {
-          "claim": "Return the NDP to its class-based roots as a party fighting a system rigged for the rich",
-          "source": "lewis-home.txt.json",
-          "quote": "It's time for the NDP to return to its roots—fighting a system rigged for the rich that leaves the rest of us behind."
+          "claim": "Questions whether Canada really wants to become a two-party system like the US",
+          "source": "lewis-news.txt.json",
+          "quote": "Do we really want to be a two-party system like the U.S.?"
         }
       ]
+    },
+    {
+      "issueId": "pharmacare-dental-implementation",
+      "summary": [
+        {
+          "claim": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
+        },
+        {
+          "claim": "End the long waitlists and expand $10-a-day childcare in communities large and small",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "we need thousands more early childhood educators, to end the long waitlists and expand $10-a-day childcare in communities large and small."
+        }
+      ]
+    },
+    {
+      "issueId": "nato-defence-spending",
+      "summary": [
+        {
+          "claim": "Opposes driving up military spending while slashing public spending and tax revenue",
+          "source": "lewis-ideas-tax-policy.txt.json",
+          "quote": "the dangerous and divisive fiscal crisis PM Carney is creating by driving up military spending while slashing public spending and tax revenue."
+        }
+      ]
+    },
+    {
+      "issueId": "drug-policy-harm-reduction",
+      "summary": [
+        {
+          "claim": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."
+        }
+      ]
+    },
+    {
+      "issueId": "immigration-levels-refugee-policy",
+      "summary": [
+        {
+          "claim": "Build a single-tier immigration system based on permanent resident status for all and equal rights",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Build a single-tier immigration system based on permanent resident status for all and equal rights."
+        },
+        {
+          "claim": "Be super welcoming to progressive people who want to flee American fascism and come to Canada",
+          "source": "lewis-news.txt.json",
+          "quote": "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
+        }
+      ]
+    },
+    {
+      "issueId": "criminal-justice-police-reform",
+      "summary": []
+    },
+    {
+      "issueId": "childcare-defence-expansion",
+      "summary": [
+        {
+          "claim": "Double the number of high-quality childcare spaces in the public and non-profit sectors",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Double the number of high-quality spaces in the public and non-profit sectors."
+        },
+        {
+          "claim": "Rapidly expand the number of people working as nurses, personal support workers, in childcare, and other essential carework roles by streamlining foreign credential recognition, increasing wages and benefits, and making post-secondary education tuition-free",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."
+        },
+        {
+          "claim": "Improve access to culturally-appropriate childcare",
+          "source": "lewis-ideas-health-and-care-economy.txt.json",
+          "quote": "Improve access to culturally-appropriate childcare."
+        }
+      ]
+    },
+    {
+      "issueId": "ai-governance-digital-rights",
+      "summary": [
+        {
+          "claim": "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health and wellbeing first."
+        },
+        {
+          "claim": "Ensure transparency and consent for the use of AI in the workplace",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Ensure transparency and consent for the use of AI in the workplace."
+        },
+        {
+          "claim": "When generative AI puts entry-level jobs at risk, push back with a humans-first AI policy",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."
+        },
+        {
+          "claim": "Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services",
+          "source": "lewis-ideas-dignified-work.txt.json",
+          "quote": "Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services."
+        }
+      ]
+    },
+    {
+      "issueId": "quebec-western-canada-strategy",
+      "summary": []
     }
   ]
 }

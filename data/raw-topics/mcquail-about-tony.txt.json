@@ -20,24 +20,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Uniting progressive political forces",
-      "stance": "supports",
-      "evidence": [
-        "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Addressing root causes of inequality",
-      "stance": "supports",
-      "evidence": [
-        "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse.",
-        "fairness over unchecked inequality"
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Addressing environmental collapse",
+      "label": "Uniting progressive forces to address inequality and environmental collapse",
       "stance": "supports",
       "evidence": [
         "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse."
@@ -48,12 +31,12 @@
       "label": "Renewable energy over resource depletion",
       "stance": "supports",
       "evidence": [
-        "renewable energy over resource depletion"
+        "his approach prioritizes cooperation over division, renewable energy over resource depletion, and fairness over unchecked inequality"
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Redistribution of wealth/resources",
+      "label": "Redistribution to address inequality",
       "stance": "supports",
       "evidence": [
         "Built on the pillars of Representation, Regeneration, and Redistribution, his approach prioritizes cooperation over division, renewable energy over resource depletion, and fairness over unchecked inequality."
@@ -61,19 +44,18 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Cooperation over political division",
+      "label": "Farmer training and rural development support",
       "stance": "supports",
       "evidence": [
-        "his approach prioritizes cooperation over division"
+        "he co-founded the Ecological Farmers Association of Ontario, helped launch the Collaborative Regional Alliance for Farmer Training, and served as president of both the Huron County Federation of Agriculture and the Huron Local of the National Farmers Union."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Rural development and farmer support",
-      "stance": "supports",
+      "label": "Opposition to unchecked inequality",
+      "stance": "opposes",
       "evidence": [
-        "For more than 50 years, Tony has been a leader in sustainable agriculture and rural development.",
-        "helped launch the Collaborative Regional Alliance for Farmer Training"
+        "his approach prioritizes cooperation over division, renewable energy over resource depletion, and fairness over unchecked inequality"
       ],
       "explicitness": "explicit"
     }

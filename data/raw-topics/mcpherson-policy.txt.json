@@ -9,21 +9,21 @@
       "explicitness": "implied"
     },
     {
+      "label": "NDP internal party rebuilding and structural reform",
+      "stance": "supports",
+      "evidence": ["Rebuilding from the Ground Up:\nA stronger, fairer NDP for a stronger, fairer Canada"],
+      "explicitness": "implied"
+    },
+    {
       "label": "Job guarantee and career pathways for young Canadians",
       "stance": "supports",
       "evidence": ["Building Canada. Building Careers.\nA job guarantee and career pathways for young Canadians"],
-      "explicitness": "implied"
+      "explicitness": "explicit"
     },
     {
       "label": "Green jobs and climate action plan for workers",
       "stance": "supports",
       "evidence": ["Good Jobs, Cleaner Future:\nA Plan for Workers and the Climate"],
-      "explicitness": "implied"
-    },
-    {
-      "label": "NDP internal party reform and grassroots rebuilding",
-      "stance": "supports",
-      "evidence": ["Rebuilding from the Ground Up:\nA stronger, fairer NDP for a stronger, fairer Canada"],
       "explicitness": "implied"
     }
   ]

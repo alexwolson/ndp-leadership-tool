@@ -6,7 +6,7 @@
       "label": "Addressing affordability crisis",
       "stance": "supports",
       "evidence": [
-        "people are facing an affordability crisis and growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
+        "The issues that matter to Canadians are the same issues I hear people talk about in the break room or over coffee with friends: being able to afford the basics like a roof over your head and food on the table; looking forward to a comfortable retirement, and still having enough left over to enjoy life with your loved ones. Instead, people are facing an affordability crisis and growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
       ],
       "explicitness": "implied"
     },
@@ -14,9 +14,17 @@
       "label": "Reducing inequality between ordinary people and the ultra-rich",
       "stance": "supports",
       "evidence": [
-        "growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
+        "Instead, people are facing an affordability crisis and growing inequality, as the gap between ordinary people and the ultra-rich widens year after year."
       ],
       "explicitness": "implied"
+    },
+    {
+      "label": "Fighting for workers and labour rights",
+      "stance": "supports",
+      "evidence": [
+        "During my career, I've fought for workers and I've fought for my community. I've built coalitions across movements fighting for fairness and equity."
+      ],
+      "explicitness": "explicit"
     },
     {
       "label": "Housing affordability",
@@ -27,37 +35,12 @@
       "explicitness": "implied"
     },
     {
-      "label": "Food affordability",
-      "stance": "supports",
-      "evidence": [
-        "being able to afford the basics like a roof over your head and food on the table"
-      ],
-      "explicitness": "implied"
-    },
-    {
       "label": "Retirement security",
       "stance": "supports",
       "evidence": [
-        "looking forward to a comfortable retirement, and still having enough left over to enjoy life with your loved ones."
+        "looking forward to a comfortable retirement, and still having enough left over to enjoy life with your loved ones"
       ],
       "explicitness": "implied"
-    },
-    {
-      "label": "Fighting for workers and labour rights",
-      "stance": "supports",
-      "evidence": [
-        "During my career, I've fought for workers and I've fought for my community.",
-        "I know what it means to put in a hard day's work, to worry if the paycheque will stretch far enough, and to stand shoulder-to-shoulder with others to take on the boss – and win."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Building coalitions for fairness and equity",
-      "stance": "supports",
-      "evidence": [
-        "I've built coalitions across movements fighting for fairness and equity."
-      ],
-      "explicitness": "explicit"
     }
   ]
 }

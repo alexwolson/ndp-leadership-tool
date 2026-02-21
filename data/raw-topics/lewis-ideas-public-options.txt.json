@@ -3,6 +3,14 @@
   "candidateId": "lewis",
   "topics": [
     {
+      "label": "Expanding public ownership to lower costs",
+      "stance": "supports",
+      "evidence": [
+        "That means expanding public ownership to lower bills and improve services while creating good union jobs in the process."
+      ],
+      "explicitness": "explicit"
+    },
+    {
       "label": "Public option for groceries",
       "stance": "supports",
       "evidence": [
@@ -19,10 +27,26 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Public homebuilder to deliver one million homes",
+      "label": "Universal affordable high-speed internet including for rural, remote and Indigenous communities",
+      "stance": "supports",
+      "evidence": [
+        "to guarantee universal, affordable and high-speed connectivity, including in rural, remote and Indigenous communities."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Public homebuilder to deliver one million social, co-op, non-profit and supportive homes",
       "stance": "supports",
       "evidence": [
         "A public builder to deliver one million social, co-op, non-profit and supportive homes within five years, cutting costs and speeding construction by using federal lands where appropriate, adopting modular and pre-fab designs, and using scalable, repeatable construction techniques to speed delivery."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Use of federal lands for public housing construction",
+      "stance": "supports",
+      "evidence": [
+        "cutting costs and speeding construction by using federal lands where appropriate, adopting modular and pre-fab designs, and using scalable, repeatable construction techniques to speed delivery."
       ],
       "explicitness": "explicit"
     },
@@ -35,50 +59,50 @@
       "explicitness": "explicit"
     },
     {
+      "label": "Breaking payday lenders' monopoly through postal banking",
+      "stance": "supports",
+      "evidence": [
+        "Postal banking breaks the payday lenders' monopoly, keeps more money in the local economy and protects the most vulnerable."
+      ],
+      "explicitness": "explicit"
+    },
+    {
       "label": "Public pharmaceutical manufacturer (Connaught 2.0)",
       "stance": "supports",
       "evidence": [
-        "Canada once had a world-renowned public pharmaceutical company, Connaught Labs, until it was privatized by Brian Mulroney's government. We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
+        "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Expanding public ownership to lower costs and create union jobs",
+      "label": "Reducing reliance on multinational pharma and foreign supply chains",
       "stance": "supports",
       "evidence": [
-        "That means expanding public ownership to lower bills and improve services while creating good union jobs in the process."
+        "to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to corporate monopolies and price gouging",
-      "stance": "opposes",
+      "label": "Breaking up corporate monopolies in groceries, telecom, and banking",
+      "stance": "supports",
       "evidence": [
         "It's time to take the power back from the price-fixing corporate cartels that have a stranglehold on our economy and put it in the hands of the people."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Use of federal lands for housing construction",
-      "stance": "supports",
+      "label": "Opposition to privatization of public assets",
+      "stance": "opposes",
       "evidence": [
-        "cutting costs and speeding construction by using federal lands where appropriate"
+        "Canada once had a world-renowned public pharmaceutical company, Connaught Labs, until it was privatized by Brian Mulroney's government."
       ],
-      "explicitness": "explicit"
+      "explicitness": "implied"
     },
     {
-      "label": "Universal affordable high-speed internet connectivity including rural and Indigenous communities",
+      "label": "Creating good union jobs through public ownership expansion",
       "stance": "supports",
       "evidence": [
-        "to guarantee universal, affordable and high-speed connectivity, including in rural, remote and Indigenous communities."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Reducing reliance on foreign pharmaceutical supply chains",
-      "stance": "supports",
-      "evidence": [
-        "rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains to ensure reliable and affordable pharmaceutical supplies for Canadians."
+        "That means expanding public ownership to lower bills and improve services while creating good union jobs in the process."
       ],
       "explicitness": "explicit"
     }

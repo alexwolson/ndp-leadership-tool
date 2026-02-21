@@ -3,123 +3,148 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Universal pharmacare",
+      "label": "Universal pharmacare, dental, vision, hearing, and mental health care",
       "stance": "supports",
-      "evidence": ["Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Universal dental care",
-      "stance": "supports",
-      "evidence": ["Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Universal vision and hearing care",
-      "stance": "supports",
-      "evidence": ["Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Universal mental health care",
-      "stance": "supports",
-      "evidence": ["Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."],
+      "evidence": [
+        "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Primary health care teams in every community",
       "stance": "supports",
-      "evidence": ["Ensure access to primary health care teams in every community."],
+      "evidence": [
+        "Ensure access to primary health care teams in every community."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Defending reproductive healthcare and abortion access",
+      "label": "Defending and expanding reproductive healthcare and abortion access",
       "stance": "supports",
-      "evidence": ["Defend reproductive healthcare and ensure equal access to abortion services across the country."],
+      "evidence": [
+        "Defend reproductive healthcare and ensure equal access to abortion services across the country."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Harm reduction services for the toxic drug crisis",
       "stance": "supports",
-      "evidence": ["Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."],
+      "evidence": [
+        "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Removing profit from long-term care",
+      "label": "Removing profit from long-term care and bringing it under public/non-profit control",
       "stance": "supports",
-      "evidence": ["Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Regulating long-term care under the Canada Health Act",
-      "stance": "supports",
-      "evidence": ["Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."],
+      "evidence": [
+        "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "National standards for long-term care quality",
       "stance": "supports",
-      "evidence": ["Establish and enforce national standards for high-quality care."],
+      "evidence": [
+        "Establish and enforce national standards for high-quality care."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Doubling public and non-profit childcare spaces",
+      "label": "Funding local and creative aging and care options in communities",
       "stance": "supports",
-      "evidence": ["Double the number of high-quality spaces in the public and non-profit sectors."],
+      "evidence": [
+        "Fund creative and local options for aging and care in communities across Canada."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Culturally-appropriate childcare access",
+      "label": "Doubling childcare spaces in public and non-profit sectors",
       "stance": "supports",
-      "evidence": ["Improve access to culturally-appropriate childcare."],
+      "evidence": [
+        "Double the number of high-quality spaces in the public and non-profit sectors."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Canada Post care packages for new parents",
+      "label": "Culturally-appropriate childcare",
       "stance": "supports",
-      "evidence": ["Use Canada Post to send a free care package containing essentials to new parents."],
+      "evidence": [
+        "Improve access to culturally-appropriate childcare."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Using Canada Post to send free care packages to new parents",
+      "stance": "supports",
+      "evidence": [
+        "Use Canada Post to send a free care package containing essentials to new parents."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Streamlining recognition of foreign credentials for care workers",
       "stance": "supports",
-      "evidence": ["Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."],
+      "evidence": [
+        "Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Increasing wages and benefits for care workers",
       "stance": "supports",
-      "evidence": ["Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."],
+      "evidence": [
+        "Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free.",
+        "More than three million people work in the care economy. These underpaid and undervalued essential workers provide the very connective tissue of society."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Tuition-free post-secondary education for care workers",
       "stance": "supports",
-      "evidence": ["Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."],
+      "evidence": [
+        "making post-secondary education tuition-free."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposing privatization of healthcare by provincial governments",
-      "stance": "opposes",
-      "evidence": ["Our universal healthcare system is under threat like it never has been before: from Conservative premiers selling it off piece by piece, and a Liberal federal government that lets them do it while starving the system of funding."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Home care to support aging in place and people with disabilities",
+      "label": "Expanding home care for seniors to age in place",
       "stance": "supports",
-      "evidence": ["we need to train and employ thousands more personal support workers to ensure quality long-term care, and available home care so that seniors can age in place and people with disabilities get the support they need to live their fullest lives."],
+      "evidence": [
+        "we need to train and employ thousands more personal support workers to ensure quality long-term care, and available home care so that seniors can age in place and people with disabilities get the support they need to live their fullest lives."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Expanding $10-a-day childcare",
       "stance": "supports",
-      "evidence": ["We also need thousands more early childhood educators, to end the long waitlists and expand $10-a-day childcare in communities large and small."],
+      "evidence": [
+        "we need thousands more early childhood educators, to end the long waitlists and expand $10-a-day childcare in communities large and small."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Care work as part of a Green New Deal",
+      "label": "Expanding the care economy as part of a Green New Deal",
       "stance": "supports",
-      "evidence": ["care work is low-carbon climate work: vastly expanding and improving these jobs is a key part of a Canadian Green New Deal."],
+      "evidence": [
+        "care work is low-carbon climate work: vastly expanding and improving these jobs is a key part of a Canadian Green New Deal."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to privatisation of public healthcare by provincial premiers",
+      "stance": "opposes",
+      "evidence": [
+        "Our universal healthcare system is under threat like it never has been before: from Conservative premiers selling it off piece by piece, and a Liberal federal government that lets them do it while starving the system of funding."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Federal enforcement of the Canada Health Act over long-term care",
+      "stance": "supports",
+      "evidence": [
+        "bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."
+      ],
       "explicitness": "explicit"
     }
   ]

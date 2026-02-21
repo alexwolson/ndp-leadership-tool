@@ -9,27 +9,33 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Defence of public health care",
+      "label": "Public health care defence",
       "stance": "supports",
-      "evidence": ["defend public health care"],
+      "evidence": ["advanced legislation to ... defend public health care"],
       "explicitness": "explicit"
     },
     {
       "label": "Strengthening environmental reviews",
       "stance": "supports",
-      "evidence": ["strengthen environmental reviews"],
+      "evidence": ["advanced legislation to ... strengthen environmental reviews"],
       "explicitness": "explicit"
     },
     {
       "label": "Support for people living with ADHD",
       "stance": "supports",
-      "evidence": ["support people living with ADHD"],
+      "evidence": ["advanced legislation to ... support people living with ADHD"],
       "explicitness": "explicit"
     },
     {
       "label": "Human rights and global justice",
       "stance": "supports",
-      "evidence": ["working for human rights, sustainable development, and global justice", "forced government action on building a more peaceful and just world"],
+      "evidence": ["working for human rights, sustainable development, and global justice"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Building a more peaceful and just world",
+      "stance": "supports",
+      "evidence": ["She has forced government action on building a more peaceful and just world"],
       "explicitness": "explicit"
     },
     {

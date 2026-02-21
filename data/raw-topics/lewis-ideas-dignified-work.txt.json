@@ -3,19 +3,25 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "National Worker Ownership Fund",
+      "label": "Create a National Worker Ownership Fund",
       "stance": "supports",
       "evidence": ["Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate."],
       "explicitness": "explicit"
     },
     {
-      "label": "Right of First Refusal legislation for workers",
+      "label": "Right of First Refusal legislation for workers to purchase workplaces",
       "stance": "supports",
       "evidence": ["Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace."],
       "explicitness": "explicit"
     },
     {
-      "label": "Right to strike and union formation",
+      "label": "Defend the right to strike",
+      "stance": "supports",
+      "evidence": ["Defend the right to strike and make it easier for workers to form a union."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Make it easier for workers to form a union",
       "stance": "supports",
       "evidence": ["Defend the right to strike and make it easier for workers to form a union."],
       "explicitness": "explicit"
@@ -27,7 +33,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Human guarantee for access to federal services",
+      "label": "Public-service human guarantee for federal services",
       "stance": "supports",
       "evidence": ["Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services."],
       "explicitness": "explicit"
@@ -39,25 +45,25 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Transparency and consent for AI use in the workplace",
+      "label": "Transparency and consent requirements for AI use in the workplace",
       "stance": "supports",
       "evidence": ["Ensure transparency and consent for the use of AI in the workplace."],
       "explicitness": "explicit"
     },
     {
-      "label": "Defending telework arrangements",
+      "label": "Defend telework arrangements",
       "stance": "supports",
       "evidence": ["Defend telework arrangements and fully implement pay equity in the public service."],
       "explicitness": "explicit"
     },
     {
-      "label": "Pay equity in the public service",
+      "label": "Full implementation of pay equity in the public service",
       "stance": "supports",
       "evidence": ["Defend telework arrangements and fully implement pay equity in the public service."],
       "explicitness": "explicit"
     },
     {
-      "label": "Expanding employment insurance to be accessible and universal",
+      "label": "Expand employment insurance to be accessible and universal",
       "stance": "supports",
       "evidence": ["Expand employment insurance so that it's accessible and universal."],
       "explicitness": "explicit"
@@ -69,51 +75,51 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Eliminate 50-week limit on combined parental and regular EI benefits",
+      "label": "Eliminate the 50-week limit on combined parental and regular EI benefits",
       "stance": "supports",
       "evidence": ["Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit on combined parental special benefits and regular benefits."],
       "explicitness": "explicit"
     },
     {
-      "label": "Eliminating exploitative work permit restrictions for migrant workers",
+      "label": "Eliminate exploitative work permit restrictions for migrant workers",
       "stance": "supports",
       "evidence": ["Eliminate exploitative work permit restrictions."],
       "explicitness": "explicit"
     },
     {
-      "label": "Single-tier immigration system based on permanent resident status",
+      "label": "Build a single-tier immigration system based on permanent resident status",
       "stance": "supports",
       "evidence": ["Build a single-tier immigration system based on permanent resident status for all and equal rights."],
       "explicitness": "explicit"
     },
     {
-      "label": "Welcoming refugees",
+      "label": "Welcome refugees",
       "stance": "supports",
       "evidence": ["Welcome refugees."],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to government interference with the right to strike",
+      "label": "Oppose union busting",
       "stance": "opposes",
       "evidence": ["Some of these threats have been the same for decades: union busting, governments trampling on the right to strike, and big corporations threatening to close up shop and move production elsewhere."],
       "explicitness": "implied"
     },
     {
-      "label": "Worker buyouts of closing plants",
+      "label": "Support worker buyouts of closing plants",
       "stance": "supports",
       "evidence": ["When a plant closes, we will be there to help workers buy it and run it themselves."],
       "explicitness": "explicit"
     },
     {
-      "label": "Humans-first AI policy to protect entry-level jobs",
+      "label": "Protect creative industry workers from AI displacement",
       "stance": "supports",
-      "evidence": ["when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."],
+      "evidence": ["When tech billionaires threaten the livelihoods of workers in creative industries, we will fight to protect the fruits of their labour."],
       "explicitness": "explicit"
     },
     {
-      "label": "Protecting creative industry workers from tech billionaire AI displacement",
+      "label": "Humans-first AI policy",
       "stance": "supports",
-      "evidence": ["When tech billionaires threaten the livelihoods of workers in creative industries, we will fight to protect the fruits of their labour."],
+      "evidence": ["when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."],
       "explicitness": "explicit"
     }
   ]

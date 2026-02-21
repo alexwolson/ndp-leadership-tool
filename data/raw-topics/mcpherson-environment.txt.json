@@ -3,15 +3,48 @@
   "candidateId": "mcpherson",
   "topics": [
     {
-      "label": "Exceed Paris Agreement and 1.5°C warming commitments",
+      "label": "Reject the jobs-vs-environment false choice",
       "stance": "supports",
       "evidence": [
-        "The importance of this work goes beyond meeting the international commitments we've made, including the Paris Agreement and the goal of limiting warming to 1.5 degrees Celsius. Yes, we have to meet those commitments, but Canada can and should do more."
+        "The false choice between good-paying jobs and a clean environment is one that Liberals and Conservatives consistently push – and it consistently delivers failure on both fronts."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "End subsidies to fossil fuel polluters",
+      "label": "Create union jobs through clean technology and renewable energy investment",
+      "stance": "supports",
+      "evidence": [
+        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing.",
+        "When we invest in clean technologies, renewable energy projects, and energy efficiency, we're not just tackling the climate crisis, we're creating opportunities for this generation and the next."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Meet Paris Agreement and 1.5°C warming commitments",
+      "stance": "supports",
+      "evidence": [
+        "The importance of this work goes beyond meeting the international commitments we've made, including the Paris Agreement and the goal of limiting warming to 1.5 degrees Celsius. Yes, we have to meet those commitments"
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Exceed international climate commitments",
+      "stance": "supports",
+      "evidence": [
+        "Canada can and should do more."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Respect Indigenous free, prior, and informed consent on resource projects",
+      "stance": "supports",
+      "evidence": [
+        "to build prosperity that lasts and benefits everyone, we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "End fossil fuel subsidies",
       "stance": "supports",
       "evidence": [
         "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone."
@@ -27,37 +60,11 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Invest in clean technologies and renewable energy",
-      "stance": "supports",
-      "evidence": [
-        "When we invest in clean technologies, renewable energy projects, and energy efficiency, we're not just tackling the climate crisis, we're creating opportunities for this generation and the next.",
-        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Invest in energy efficiency",
-      "stance": "supports",
-      "evidence": [
-        "When we invest in clean technologies, renewable energy projects, and energy efficiency, we're not just tackling the climate crisis, we're creating opportunities for this generation and the next."
-      ],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Build public transit infrastructure",
       "stance": "supports",
       "evidence": [
         "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone.",
         "Build a Transit System that Works for Everyone"
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Support workers in transition to green economy",
-      "stance": "supports",
-      "evidence": [
-        "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs, we can tackle the climate crisis while building an economy that works for everyone.",
-        "Create and Support Jobs in a Green Economy"
       ],
       "explicitness": "explicit"
     },
@@ -70,23 +77,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Free, prior, and informed consent of Indigenous peoples on resource/environmental decisions",
+      "label": "Support workers in the green economy transition",
       "stance": "supports",
       "evidence": [
-        "to build prosperity that lasts and benefits everyone, we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
+        "Create and Support Jobs in a Green Economy"
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Respect Indigenous inherent and treaty rights",
-      "stance": "supports",
-      "evidence": [
-        "we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Rethink the Major Projects Office",
+      "label": "Reform the Major Projects Office",
       "stance": "supports",
       "evidence": [
         "Rethink the Major Projects Office"
@@ -102,7 +101,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Community and customer-centred clean energy",
+      "label": "Community- and customer-centred clean energy",
       "stance": "supports",
       "evidence": [
         "Put Communities and Customers at the Centre of Clean Energy"
@@ -110,7 +109,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Commit to a green future and end profiting from the climate crisis",
+      "label": "Commit to ending profiting from the climate crisis",
       "stance": "supports",
       "evidence": [
         "Commit to a Green Future and End Profiting from the Climate Crisis"
@@ -118,40 +117,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Rejection of false jobs-vs-environment trade-off framing",
-      "stance": "opposes",
+      "label": "Leverage Canada's critical minerals for clean economy",
+      "stance": "supports",
       "evidence": [
-        "The false choice between good-paying jobs and a clean environment is one that Liberals and Conservatives consistently push – and it consistently delivers failure on both fronts.",
-        "This plan shows that protecting our environment and creating good jobs aren't competing priorities. They are the same fight."
+        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Critical minerals development as part of green economy",
-      "stance": "supports",
-      "evidence": [
-        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Sustainable forestry",
-      "stance": "supports",
-      "evidence": [
-        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Clean manufacturing",
-      "stance": "supports",
-      "evidence": [
-        "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Union jobs in the green economy",
+      "label": "Promote sustainable forestry",
       "stance": "supports",
       "evidence": [
         "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."

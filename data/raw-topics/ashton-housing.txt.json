@@ -3,7 +3,7 @@
   "candidateId": "ashton",
   "topics": [
     {
-      "label": "Triple public, co-op, and non-profit housing construction",
+      "label": "Triple public, non-profit, and co-op housing construction",
       "stance": "supports",
       "evidence": [
         "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever because they're kept out of the speculative market — and grow Canada's non-market housing supply to 20% by 2040."
@@ -19,7 +19,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Use public funds for affordable (not luxury) housing",
+      "label": "Use public funds for affordable homes, not luxury units",
       "stance": "supports",
       "evidence": [
         "Use public funds to build homes ordinary people can actually afford — not luxury units for investors."
@@ -35,7 +35,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Zoning reform to allow duplexes, triplexes, and gentle density",
+      "label": "Zoning reform to allow gentle density (duplexes, triplexes)",
       "stance": "supports",
       "evidence": [
         "Modernize zoning to allow duplexes, triplexes, and gentle density in every community."
@@ -43,7 +43,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Indigenous housing investment and strategy",
+      "label": "Indigenous Housing Strategy",
       "stance": "supports",
       "evidence": [
         "Invest in housing in Indigenous communities and in an Indigenous Housing Strategy for urban, rural, and northern communities."
@@ -51,15 +51,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Require Canadian materials in housing construction",
-      "stance": "supports",
-      "evidence": [
-        "Use Canadian steel, cement, lumber, and manufactured products."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Tie federal housing dollars to prevailing wages and labour standards",
+      "label": "Tie federal housing dollars to labour standards and prevailing wages",
       "stance": "supports",
       "evidence": [
         "Tie all federal housing dollars to prevailing wages, apprenticeship requirements, and strong labour standards."
@@ -67,7 +59,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Establish regional prefab plants for local jobs",
+      "label": "Establish regional prefab plants for local job creation",
       "stance": "supports",
       "evidence": [
         "Establish regional prefab plants to create local jobs."
@@ -83,6 +75,14 @@
       "explicitness": "explicit"
     },
     {
+      "label": "Use Canadian materials (steel, cement, lumber) in housing construction",
+      "stance": "supports",
+      "evidence": [
+        "Use Canadian steel, cement, lumber, and manufactured products."
+      ],
+      "explicitness": "explicit"
+    },
+    {
       "label": "Ban corporate landlords from buying affordable apartment buildings and starter homes",
       "stance": "supports",
       "evidence": [
@@ -91,7 +91,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support non-profits and co-ops to acquire rental buildings",
+      "label": "Support non-profits, co-ops, and community housing providers to acquire buildings",
       "stance": "supports",
       "evidence": [
         "Support non-profits, co-ops, and community housing providers to acquire those buildings instead — keeping them affordable forever."
@@ -99,7 +99,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End federal subsidies and CMHC backing for landlords that renovict or price-gouge",
+      "label": "End federal subsidies and tax breaks for landlords who renovict or price-gouge",
       "stance": "supports",
       "evidence": [
         "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
@@ -107,7 +107,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ban rent-fixing algorithms and AI tools used by landlords",
+      "label": "Ban rent-fixing algorithms and AI tools used to coordinate rent hikes",
       "stance": "supports",
       "evidence": [
         "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
@@ -123,7 +123,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End renovictions and fixed-term lease tricks",
+      "label": "End renovictions and fixed-term lease loopholes",
       "stance": "supports",
       "evidence": [
         "End renovictions and fixed-term lease tricks used to force people out."
@@ -131,7 +131,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "National standards against landlord harassment and illegal evictions",
+      "label": "National standards to stop landlord harassment and illegal evictions",
       "stance": "supports",
       "evidence": [
         "Enforce national standards to stop harassment, illegal evictions, and abusive practices by landlords."
@@ -139,7 +139,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Support tenant unions and legal aid for renters",
+      "label": "Support for tenant unions and legal aid",
       "stance": "supports",
       "evidence": [
         "Support for tenant unions and legal aid."
@@ -147,7 +147,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Use federal transfers to incentivize provinces and municipalities to strengthen renter protections",
+      "label": "Use federal transfers to incentivize provinces and municipalities to adopt strong renter protections",
       "stance": "supports",
       "evidence": [
         "We will use federal transfers and programs to incentivize municipalities, Provinces and Territories to put in place strong regulations to protect renters."
@@ -155,7 +155,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Ban hedge funds and investors from acquiring single-family homes",
+      "label": "Ban hedge funds and rich investors from acquiring single-family homes",
       "stance": "supports",
       "evidence": [
         "Ban hedge funds and rich investors from acquiring single-family homes."
@@ -163,7 +163,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Build dedicated starter homes only for first-time buyers",
+      "label": "Build dedicated starter homes for first-time buyers only (not investors)",
       "stance": "supports",
       "evidence": [
         "Build dedicated starter homes only for first-time buyers, not investors."
@@ -195,7 +195,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "National Encampments Response Plan upholding right to housing",
+      "label": "National Encampments Response Plan",
       "stance": "supports",
       "evidence": [
         "Create a National Encampments Response Plan that upholds the right to housing, invests in permanent alternatives to encampments, and addresses the over-representation of Indigenous people in homelessness."
@@ -203,7 +203,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Homelessness Prevention and Housing Benefit for 50,000 people in critical need",
+      "label": "Homelessness Prevention and Housing Benefit (target 50,000 people)",
       "stance": "supports",
       "evidence": [
         "Launch a Homelessness Prevention & Housing Benefit to help 50,000 people in critical need get into stable homes."
@@ -215,12 +215,12 @@
       "stance": "supports",
       "evidence": [
         "Ending Homelessness by 2035",
-        "Put federal dollars behind community-led, permanent solutions, so every person in every community has a place to call home."
+        "Everyone deserves a safe place to live. Rob's plan confronts homelessness with dignity and real solutions, not half-measures."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Housing as a human right (opposition to treating housing as an investment asset)",
+      "label": "Housing as a human right",
       "stance": "supports",
       "evidence": [
         "The ruling class has made housing a stock market for the rich, instead of a basic human right.",
@@ -234,7 +234,7 @@
       "evidence": [
         "Foreign investors and speculators have been allowed to run wild while families get pushed out of the communities they built."
       ],
-      "explicitness": "explicit"
+      "explicitness": "implied"
     }
   ]
 }

@@ -9,13 +9,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "End corporate handouts",
-      "stance": "supports",
-      "evidence": ["End corporate handouts and break up monopolies"],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Break up monopolies",
+      "label": "End corporate handouts and break up monopolies",
       "stance": "supports",
       "evidence": ["End corporate handouts and break up monopolies"],
       "explicitness": "explicit"
@@ -27,25 +21,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Raise minimum/wage floor for workers",
+      "label": "Raise the income floor for all Canadians",
       "stance": "supports",
       "evidence": ["Raise the floor for all of us"],
       "explicitness": "explicit"
     },
     {
-      "label": "Save jobs threatened by automation/AI",
+      "label": "Save jobs and democratize the workplace",
       "stance": "supports",
       "evidence": ["Save jobs, democratize the workplace"],
       "explicitness": "explicit"
     },
     {
-      "label": "Democratize the workplace",
-      "stance": "supports",
-      "evidence": ["Save jobs, democratize the workplace"],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Regulate artificial intelligence",
+      "label": "Regulation of artificial intelligence",
       "stance": "supports",
       "evidence": ["Rein in artificial intelligence"],
       "explicitness": "explicit"
@@ -57,7 +45,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Reform Employment Insurance to better serve workers",
+      "label": "Employment Insurance reform to benefit workers",
       "stance": "supports",
       "evidence": ["EI that works for workers"],
       "explicitness": "explicit"
@@ -81,7 +69,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Remove housing from profit-driven market",
+      "label": "Reclaim housing from profit-driven interests",
       "stance": "supports",
       "evidence": ["Reclaim housing for people, not profit", "Homes for the many, not the money"],
       "explicitness": "explicit"
@@ -105,31 +93,37 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Comprehensive ('head to toe') public healthcare",
+      "label": "Comprehensive (head to toe) healthcare coverage",
       "stance": "supports",
       "evidence": ["Head to toe healthcare", "Fighting to save and expand our healthcare system and care economy."],
       "explicitness": "explicit"
     },
     {
-      "label": "Public elder and long-term care (not for profit)",
+      "label": "Non-profit elder and long-term care",
       "stance": "supports",
       "evidence": ["Elder and long-term care that serves people, not profit"],
       "explicitness": "explicit"
     },
     {
-      "label": "Expand and improve childcare",
+      "label": "Expanded and improved childcare",
       "stance": "supports",
       "evidence": ["Expanded and improved childcare"],
       "explicitness": "explicit"
     },
     {
-      "label": "Value and improve conditions for care workers",
+      "label": "Value care work as a career",
       "stance": "supports",
       "evidence": ["Making care work a valued career"],
       "explicitness": "explicit"
     },
     {
-      "label": "Create one million green jobs (sustainable jobs plan)",
+      "label": "Green New Deal for Canada",
+      "stance": "supports",
+      "evidence": ["A Green New Deal for Canada", "Address climate and economic crises at once."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Create one million green jobs",
       "stance": "supports",
       "evidence": ["A sustainable jobs plan to create 1 million good green jobs"],
       "explicitness": "explicit"
@@ -147,16 +141,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Prioritize power grid (powerlines) over pipelines",
+      "label": "Prioritise power lines over pipelines",
       "stance": "supports",
       "evidence": ["Powerlines not pipelines"],
       "explicitness": "explicit"
-    },
-    {
-      "label": "Oppose new pipeline infrastructure",
-      "stance": "opposes",
-      "evidence": ["Powerlines not pipelines"],
-      "explicitness": "implied"
     },
     {
       "label": "Make oil and gas companies pay for climate costs",
@@ -165,19 +153,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Address climate and economic crises together",
-      "stance": "supports",
-      "evidence": ["Address climate and economic crises at once."],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Public option for groceries",
       "stance": "supports",
-      "evidence": ["A public option for groceries"],
+      "evidence": ["A public option for groceries", "Bold public alternatives to break corporate monopolies."],
       "explicitness": "explicit"
     },
     {
-      "label": "Public telecom network",
+      "label": "Public telecom providers network",
       "stance": "supports",
       "evidence": ["A network of public telecom providers"],
       "explicitness": "explicit"
@@ -195,21 +177,9 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Break corporate monopolies through public alternatives",
-      "stance": "supports",
-      "evidence": ["Bold public alternatives to break corporate monopolies."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Public ownership of key sectors",
-      "stance": "supports",
-      "evidence": ["Solutions as big as the crises facing working Canadians. Avi's vision for a government that serves the many, not the money: public ownership, worker power, climate justice, and an economy built on care."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "NDP as a party for the 99% (anti-establishment orientation)",
-      "stance": "supports",
-      "evidence": ["Avi Lewis is running to build an NDP that fights for the 99%."],
+      "label": "Opposition to price gouging by corporations",
+      "stance": "opposes",
+      "evidence": ["Public Options to Stop Price Gouging", "Bold public alternatives to break corporate monopolies."],
       "explicitness": "explicit"
     }
   ]

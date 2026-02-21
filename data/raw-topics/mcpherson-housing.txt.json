@@ -12,7 +12,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Housing as a human right",
+      "label": "Housing as a human right, not a commodity",
       "stance": "supports",
       "evidence": [
         "New Democrats believe housing is a human right – a place for people to live and thrive, not a corporate investment opportunity."
@@ -24,13 +24,12 @@
       "stance": "supports",
       "evidence": [
         "Take Housing Back from Corporate Control",
-        "Stop Profiteering: End Corporate Control of Housing",
-        "New Democrats believe housing is a human right – a place for people to live and thrive, not a corporate investment opportunity."
+        "Stop Profiteering: End Corporate Control of Housing"
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Expand public housing construction",
+      "label": "Expand public housing builders and co-ops",
       "stance": "supports",
       "evidence": [
         "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
@@ -39,28 +38,17 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Expand housing co-operatives",
+      "label": "Use federal land for housing",
       "stance": "supports",
       "evidence": [
-        "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
-        "Build What Has Been Lost: Public Builders, Co-ops, and Real Affordability"
+        "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Renter protections and security",
+      "label": "Renter protections and security for tenants",
       "stance": "supports",
       "evidence": [
-        "Make It Fair: Security for Renters, Hope for Buyers",
-        "ensure every renter has a safe, affordable place to live"
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Support home ownership affordability",
-      "stance": "supports",
-      "evidence": [
-        "To make the dream of owning a home real",
         "Make It Fair: Security for Renters, Hope for Buyers"
       ],
       "explicitness": "explicit"
@@ -77,24 +65,23 @@
       "label": "End homelessness",
       "stance": "supports",
       "evidence": [
-        "End Homelessness: No One Left Without a Home",
-        "homelessness is increasing in every major city."
+        "End Homelessness: No One Left Without a Home"
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Use federal land for housing",
-      "stance": "supports",
-      "evidence": [
-        "A National Housing Emergency declaration would unlock federal land, funding, and coordination powers."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Public reporting and accountability on housing outcomes",
+      "label": "Public accountability and reporting on housing outcomes",
       "stance": "supports",
       "evidence": [
         "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact. Housing should be measured in homes built and lives changed, not just market prices."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Make home ownership accessible",
+      "stance": "supports",
+      "evidence": [
+        "To make the dream of owning a home real – and ensure every renter has a safe, affordable place to live"
       ],
       "explicitness": "explicit"
     }

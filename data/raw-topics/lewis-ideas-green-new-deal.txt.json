@@ -3,7 +3,7 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Green New Deal — address climate and economic crises simultaneously",
+      "label": "Green New Deal to address climate and economic crises simultaneously",
       "stance": "supports",
       "evidence": [
         "an Avi Lewis-led NDP will champion a Canadian Green New Deal to address both our climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs across this country and make life more affordable for everyone."
@@ -19,10 +19,18 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Green Jobs Transfer fund linked to climate infrastructure",
+      "label": "Green Jobs Transfer fund linked to climate infrastructure projects",
       "stance": "supports",
       "evidence": [
         "Of this, 1% will be dedicated to a Green Jobs Transfer linked to funding climate infrastructure projects like clean energy, building retrofits and public transit. The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Create 1 million good green jobs",
+      "stance": "supports",
+      "evidence": [
+        "A sustainable jobs plan to create 1 million good green jobs"
       ],
       "explicitness": "explicit"
     },
@@ -67,7 +75,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Public EV charging station infrastructure",
+      "label": "Public EV charging stations",
       "stance": "supports",
       "evidence": [
         "a renewed and strengthened commitment to the zero-emission vehicle mandate and public charging stations."
@@ -83,7 +91,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Solar panels on every roof and balcony",
+      "label": "Solar panels for every roof and balcony",
       "stance": "supports",
       "evidence": [
         "Heat pumps for all, solar panels for every roof and balcony, and a back-up storage battery for every home."
@@ -91,7 +99,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Home battery backup storage",
+      "label": "Home backup battery storage",
       "stance": "supports",
       "evidence": [
         "Heat pumps for all, solar panels for every roof and balcony, and a back-up storage battery for every home."
@@ -99,7 +107,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "New public enterprises to build and deploy clean energy technology",
+      "label": "New public enterprises for clean energy technology",
       "stance": "supports",
       "evidence": [
         "We will establish a new generation of public enterprises to build and deploy this technology."
@@ -107,7 +115,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "No federal approvals for new pipelines",
+      "label": "No new pipeline approvals",
       "stance": "supports",
       "evidence": [
         "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
@@ -115,7 +123,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "No federal approvals for new offshore oil projects",
+      "label": "No new offshore oil project approvals",
       "stance": "supports",
       "evidence": [
         "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
@@ -123,7 +131,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "No federal approvals for new LNG terminals",
+      "label": "No new LNG terminal approvals",
       "stance": "supports",
       "evidence": [
         "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
@@ -131,10 +139,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Coast-to-coast clean energy grid",
+      "label": "Coast-to-coast-to-coast clean energy grid",
       "stance": "supports",
       "evidence": [
-        "a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing our economic dependence on the US, and to propel the rapid decarbonization of our economy."
+        "Instead, a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing our economic dependence on the US, and to propel the rapid decarbonization of our economy."
       ],
       "explicitness": "explicit"
     },
@@ -142,7 +150,7 @@
       "label": "Renewable energy exports between provinces",
       "stance": "supports",
       "evidence": [
-        "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
+        "promoting renewable energy exports between provinces and reducing our economic dependence on the US, and to propel the rapid decarbonization of our economy."
       ],
       "explicitness": "explicit"
     },
@@ -150,7 +158,7 @@
       "label": "Tax on oil and gas exports to the US",
       "stance": "supports",
       "evidence": [
-        "An Avi-led NDP will push back against Trump's tariffs with a tax on oil and gas exports to the US"
+        "An Avi-led NDP will push back against Trump's tariffs with a tax on oil and gas exports to the US, and institute a windfall profits tax to help finance the energy transition and sustainable jobs."
       ],
       "explicitness": "explicit"
     },
@@ -163,10 +171,11 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Just transition — no energy worker left behind",
+      "label": "Just transition for fossil fuel workers",
       "stance": "supports",
       "evidence": [
-        "In doing so, we will not leave a single energy worker behind. Workers can't transition to a promise or an idea – the jobs need to be waiting. With a Green New Deal, they will be."
+        "In doing so, we will not leave a single energy worker behind. Workers can't transition to a promise or an idea – the jobs need to be waiting. With a Green New Deal, they will be.",
+        "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
       ],
       "explicitness": "explicit"
     },
@@ -179,10 +188,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "New public corporations for clean energy",
+      "label": "Reducing economic dependence on the US",
       "stance": "supports",
       "evidence": [
-        "Some of these initiatives will pay for themselves (like new public corporations)"
+        "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
       ],
       "explicitness": "explicit"
     }

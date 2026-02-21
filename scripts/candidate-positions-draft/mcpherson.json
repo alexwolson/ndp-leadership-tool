@@ -1,0 +1,266 @@
+{
+  "candidateId": "mcpherson",
+  "approaches": [
+    {
+      "issueId": "housing-supply-mechanism",
+      "summary": [
+        {
+          "claim": "Declare a National Housing Emergency to unlock federal land, funding, and coordination powers",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "we will marshal the necessary resources by declaring a National Housing Emergency",
+          "uncertain": false
+        },
+        {
+          "claim": "Put public builders, co-ops, and communities back at the centre of housing delivery",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story.",
+          "uncertain": false
+        },
+        {
+          "claim": "Partner with Indigenous leadership on Indigenous-led housing solutions",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Indigenous-Led Housing Solutions: Partner with Indigenous Leadership",
+          "uncertain": true,
+          "note": "Section heading only — no specific mechanism or funding commitment is spelled out in the scraped source text"
+        },
+        {
+          "claim": "Track every housing initiative through annual public reporting on units built and affordability",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "tenant-protection-rent-control",
+      "summary": [
+        {
+          "claim": "End corporate control of housing and stop profiteering by corporate landlords",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Stop Profiteering: End Corporate Control of Housing",
+          "uncertain": true,
+          "note": "Section heading only — the scraped text does not detail the specific legislative mechanism (e.g. rent cap, anti-speculation tax, vacancy control)"
+        },
+        {
+          "claim": "Ensure renter security and make home ownership real through a fairness plan",
+          "source": "mcpherson-housing.txt.json",
+          "quote": "Make It Fair: Security for Renters, Hope for Buyers",
+          "uncertain": true,
+          "note": "Section heading only — no specific policy instrument (e.g. rent control threshold, renoviction ban) is described in the scraped text"
+        }
+      ]
+    },
+    {
+      "issueId": "climate-transition-strategy",
+      "summary": [
+        {
+          "claim": "Meet and exceed Paris Agreement and 1.5°C commitments through clean job investment",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "Yes, we have to meet those commitments, but Canada can and should do more.",
+          "uncertain": false
+        },
+        {
+          "claim": "End subsidies to fossil fuel polluters and invest in green infrastructure and public transit",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs",
+          "uncertain": false
+        },
+        {
+          "claim": "Require free, prior, and informed consent of Indigenous peoples on all resource projects",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples.",
+          "uncertain": false
+        },
+        {
+          "claim": "Create union jobs through clean technology, renewable energy, and clean manufacturing investment",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "labour-rights-union-power",
+      "summary": [
+        {
+          "claim": "Table legislation protecting workers' right to a union that is democratic and independent of employers",
+          "source": "mcpherson-updates.txt.json",
+          "quote": "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent",
+          "uncertain": false
+        },
+        {
+          "claim": "Bring workplace leaders, union stewards, and labour councils into local NDP organising structures",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach.",
+          "uncertain": true,
+          "note": "This is a party-organising commitment, not a legislative labour-policy commitment — only indirectly relevant to strengthening workers' bargaining power"
+        }
+      ]
+    },
+    {
+      "issueId": "public-ownership-market-competition",
+      "summary": []
+    },
+    {
+      "issueId": "wealth-and-corporate-taxation",
+      "summary": []
+    },
+    {
+      "issueId": "fossil-fuel-sector-future",
+      "summary": [
+        {
+          "claim": "End subsidies to fossil fuel polluters as part of the climate and jobs plan",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers",
+          "uncertain": false
+        },
+        {
+          "claim": "Commit to ending profiting from the climate crisis",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "Commit to a Green Future and End Profiting from the Climate Crisis",
+          "uncertain": true,
+          "note": "Section heading only — no specific mechanism (windfall tax, production moratorium, export levy) is described in the scraped text"
+        }
+      ]
+    },
+    {
+      "issueId": "migrant-worker-rights-immigration",
+      "summary": []
+    },
+    {
+      "issueId": "guaranteed-employment-income-floor",
+      "summary": [
+        {
+          "claim": "Guarantee every young Canadian access to real jobs, training, and long-term career pathways",
+          "source": "mcpherson-youth_jobs.txt.json",
+          "quote": "Canada must guarantee access to real jobs, real experience, and a clear bridge to long-term careers",
+          "uncertain": false
+        },
+        {
+          "claim": "Create year-round community work placements for young Canadians nationwide",
+          "source": "mcpherson-youth_jobs.txt.json",
+          "quote": "A Year-Round Community Work Placement for Young Canadians",
+          "uncertain": true,
+          "note": "Section heading only — no detail on funding level, number of placements, or wage floor is available in the scraped text"
+        },
+        {
+          "claim": "Provide targeted support for youth facing systemic barriers to employment",
+          "source": "mcpherson-youth_jobs.txt.json",
+          "quote": "By recognizing systemic barriers and providing targeted support, this plan guarantees that every young person can access training, mentorship, and meaningful work.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "electoral-democratic-reform",
+      "summary": [
+        {
+          "claim": "Shift NDP decision-making power and resources to local EDAs and grassroots members",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots where our movement lives.",
+          "uncertain": true,
+          "note": "This is internal party reform, not electoral or constitutional reform — does not address proportional representation or Senate abolition"
+        }
+      ]
+    },
+    {
+      "issueId": "healthcare-expansion-delivery",
+      "summary": [
+        {
+          "claim": "Advanced legislation in Parliament to defend public health care",
+          "source": "mcpherson-home.txt.json",
+          "quote": "advanced legislation to ... defend public health care",
+          "uncertain": true,
+          "note": "Paraphrased summary from the candidate's homepage bio — no bill name or specific coverage expansion is named"
+        }
+      ]
+    },
+    {
+      "issueId": "economic-growth-model",
+      "summary": [
+        {
+          "claim": "Frame climate and green investment as compatible with conventional job creation, not degrowth",
+          "source": "mcpherson-environment.txt.json",
+          "quote": "protecting our environment and creating good jobs aren't competing priorities. They are the same fight.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "us-tariffs-economic-sovereignty",
+      "summary": []
+    },
+    {
+      "issueId": "palestine-foreign-policy",
+      "summary": [
+        {
+          "claim": "Explicitly characterise Israeli military actions in Gaza as genocide",
+          "source": "mcpherson-updates.txt.json",
+          "quote": "speaking out against the genocide that is taking place in Gaza",
+          "uncertain": false
+        },
+        {
+          "claim": "Stand in solidarity with the Palestinian people on the International Day of Solidarity",
+          "source": "mcpherson-updates.txt.json",
+          "quote": "I honour the Palestinian-Canadian community and Palestinian people around the world.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "party-renewal-electoral-strategy",
+      "summary": [
+        {
+          "claim": "Rebuild the NDP from the ground up by empowering local EDAs and regional networks",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "shifting power and resources to local organizers, engaging members as leaders, and turning every riding association into a community of organizing",
+          "uncertain": false
+        },
+        {
+          "claim": "Deepen ties with the labour movement — bring union stewards and labour councils into local organising",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach.",
+          "uncertain": false
+        },
+        {
+          "claim": "Replace top-down party hierarchy with transparent, inclusive, teamwork-based governance",
+          "source": "mcpherson-internal_democracy.txt.json",
+          "quote": "a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy.",
+          "uncertain": false
+        }
+      ]
+    },
+    {
+      "issueId": "pharmacare-dental-implementation",
+      "summary": []
+    },
+    {
+      "issueId": "nato-defence-spending",
+      "summary": []
+    },
+    {
+      "issueId": "drug-policy-harm-reduction",
+      "summary": []
+    },
+    {
+      "issueId": "immigration-levels-refugee-policy",
+      "summary": []
+    },
+    {
+      "issueId": "criminal-justice-police-reform",
+      "summary": []
+    },
+    {
+      "issueId": "childcare-defence-expansion",
+      "summary": []
+    },
+    {
+      "issueId": "ai-governance-digital-rights",
+      "summary": []
+    },
+    {
+      "issueId": "quebec-western-canada-strategy",
+      "summary": []
+    }
+  ]
+}

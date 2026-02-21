@@ -3,7 +3,7 @@
   "candidateId": "ashton",
   "topics": [
     {
-      "label": "Worker representation on corporate boards",
+      "label": "Mandatory worker representation on corporate boards",
       "stance": "supports",
       "evidence": ["Worker Representation on Corporate Boards – by requiring worker seats on corporate boards."],
       "explicitness": "explicit"
@@ -21,13 +21,13 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Repeal of section 107 (protecting the right to strike)",
+      "label": "Repeal section 107 to protect the right to strike",
       "stance": "supports",
       "evidence": ["Protect the Right to Strike – by repealing section 107."],
       "explicitness": "explicit"
     },
     {
-      "label": "Fair pay for government contracts",
+      "label": "Fair pay for government contractors",
       "stance": "supports",
       "evidence": ["Deliver Bigger Paycheques – with Fair pay for government contract and sectoral bargaining."],
       "explicitness": "explicit"
@@ -39,19 +39,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Repeal and replacement of the Temporary Foreign Workers Program",
+      "label": "Repeal and replace the Temporary Foreign Workers Program",
       "stance": "supports",
       "evidence": ["Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers, their status and their labour."],
       "explicitness": "explicit"
     },
     {
-      "label": "Equal wages for all workers doing the same job (anti-wage-suppression)",
+      "label": "Equal wages for temporary foreign workers and domestic workers",
       "stance": "supports",
-      "evidence": ["Protects your wages by holding employers accountable —  when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."],
+      "evidence": ["Protects your wages by holding employers accountable — when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."],
       "explicitness": "explicit"
     },
     {
-      "label": "Path to permanent residency for migrant workers",
+      "label": "Permanent residency pathway for migrant workers",
       "stance": "supports",
       "evidence": ["migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear, which means stronger unions and better wages for everyone"],
       "explicitness": "explicit"
@@ -63,25 +63,31 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Right of migrant workers to unionize",
+      "label": "Union access and organizing rights for migrant workers",
       "stance": "supports",
       "evidence": ["migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear, which means stronger unions and better wages for everyone"],
       "explicitness": "explicit"
     },
     {
-      "label": "Employer requirement to prove inability to find qualified Canadian workers before using TFWP",
+      "label": "Labour market test requiring employers to prove inability to hire Canadian workers",
       "stance": "supports",
-      "evidence": ["Keeps jobs fair — employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
+      "evidence": ["employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
       "explicitness": "explicit"
     },
     {
-      "label": "Union oversight of Temporary Foreign Workers Program hiring",
+      "label": "Union oversight of Temporary Foreign Workers Program labour market assessments",
       "stance": "supports",
-      "evidence": ["Keeps jobs fair — employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
+      "evidence": ["employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."],
       "explicitness": "explicit"
     },
     {
-      "label": "Current Temporary Foreign Workers Program exploits vulnerable workers",
+      "label": "Stronger union coverage and collective bargaining rights",
+      "stance": "supports",
+      "evidence": ["Union coverage has trended down for decades, hurting workers and our economy.", "Countries with strong unions and worker representation enjoy higher productivity, lower inequality, and more stable economies."],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposition to corporate exploitation of the Temporary Foreign Workers Program",
       "stance": "opposes",
       "evidence": ["Under Liberals and Conservatives, the TFWP is being abused by big bosses to line their pockets by exploiting vulnerable workers and driving down wages."],
       "explicitness": "explicit"

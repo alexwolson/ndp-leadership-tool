@@ -3,25 +3,43 @@
   "candidateId": "johnston",
   "topics": [
     {
-      "label": "Co-operative economic model to end poverty",
+      "label": "Ending poverty in Canada",
       "stance": "supports",
       "evidence": ["Co-Operative Prosperity: Ending Poverty in Canada"],
-      "explicitness": "implied"
+      "explicitness": "explicit"
     },
     {
-      "label": "Democratic renewal within Canada and the NDP",
+      "label": "Co-operative economic model",
+      "stance": "supports",
+      "evidence": ["Co-Operative Prosperity: Ending Poverty in Canada"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Renewing democracy in Canada",
       "stance": "supports",
       "evidence": ["Renewing Democracy in Canada & the NDP"],
-      "explicitness": "implied"
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Internal NDP democratic renewal",
+      "stance": "supports",
+      "evidence": ["Renewing Democracy in Canada & the NDP"],
+      "explicitness": "explicit"
     },
     {
       "label": "Indigenous reconciliation and empowerment",
       "stance": "supports",
       "evidence": ["Indigenous Reconciliation & Empowerment"],
-      "explicitness": "implied"
+      "explicitness": "explicit"
     },
     {
       "label": "Prioritising people and planet over AI",
+      "stance": "supports",
+      "evidence": ["People & Planet First Over Artificial Intelligence (AI)"],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Regulating or limiting AI in favour of human and environmental interests",
       "stance": "supports",
       "evidence": ["People & Planet First Over Artificial Intelligence (AI)"],
       "explicitness": "implied"

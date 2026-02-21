@@ -11,7 +11,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Halt increases in fossil fuel production",
+      "label": "Halt increase in fossil fuel production",
       "stance": "opposes",
       "evidence": [
         "We cannot keep increasing fossil fuel production in this country. It is as much an addiction to the revenues from fossil fuels from provincial and federal governments as it is an addiction to the substance itself."
@@ -19,12 +19,12 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Green New Deal",
+      "label": "Welcoming progressive American migrants fleeing far-right politics",
       "stance": "supports",
       "evidence": [
-        "Lewis Pitches Green New Deal in Race to Lead NDP"
+        "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
       ],
-      "explicitness": "implied"
+      "explicitness": "explicit"
     },
     {
       "label": "Public option for groceries",
@@ -35,18 +35,18 @@
       "explicitness": "implied"
     },
     {
-      "label": "Creating unionized jobs",
+      "label": "Green New Deal",
       "stance": "supports",
       "evidence": [
-        "Avi Lewis: How to create thousands of unionized jobs"
+        "Lewis Pitches Green New Deal in Race to Lead NDP"
       ],
       "explicitness": "implied"
     },
     {
-      "label": "Welcoming progressive American migrants fleeing far-right politics",
+      "label": "Re-democratizing the NDP party",
       "stance": "supports",
       "evidence": [
-        "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
+        "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
       ],
       "explicitness": "explicit"
     },
@@ -59,39 +59,7 @@
       "explicitness": "implied"
     },
     {
-      "label": "Electoral reform",
-      "stance": "supports",
-      "evidence": [
-        "You can't beat Canada's far-right with a broken electoral system"
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Re-democratizing the NDP",
-      "stance": "supports",
-      "evidence": [
-        "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "NDP labour plan / worker protections",
-      "stance": "supports",
-      "evidence": [
-        "Avi Lewis's NDP Labour Plan Is A Remarkable Document"
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Targeting AI data centres",
-      "stance": "supports",
-      "evidence": [
-        "NDP leadership candidate Avi Lewis goes after AI data centres"
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Prioritising climate policy",
+      "label": "Putting climate back on the political agenda",
       "stance": "supports",
       "evidence": [
         "NDP's Avi Lewis wants to put climate back on the table"
@@ -99,19 +67,42 @@
       "explicitness": "implied"
     },
     {
-      "label": "Challenging Canada's billionaire class / wealthy elite",
+      "label": "Creating unionized jobs",
       "stance": "supports",
       "evidence": [
-        "The NDP's next leader must be ready to challenge Canada's billionaire class",
-        "Avi Lewis in Canadian media: making the case for a party that serves the many, not the money, with solutions as big as the crises facing working Canadians."
+        "Avi Lewis: How to create thousands of unionized jobs"
       ],
       "explicitness": "implied"
     },
     {
-      "label": "Opposition to Alberta energy deal / pipeline deal",
+      "label": "Opposing AI data centre expansion (as currently constituted)",
       "stance": "opposes",
       "evidence": [
-        "'Sellout of the century': NDP leadership candidates decry Alberta energy deal in first debate"
+        "NDP leadership candidate Avi Lewis goes after AI data centres"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Challenging Canada's billionaire class",
+      "stance": "supports",
+      "evidence": [
+        "The NDP's next leader must be ready to challenge Canada's billionaire class"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Maintaining multi-party system (opposing two-party consolidation)",
+      "stance": "supports",
+      "evidence": [
+        "Do we really want to be a two-party system like the U.S.?"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "NDP Labour Plan (bold labour policies)",
+      "stance": "supports",
+      "evidence": [
+        "Avi Lewis's NDP Labour Plan Is A Remarkable Document"
       ],
       "explicitness": "implied"
     }

@@ -3,7 +3,7 @@
   "candidateId": "lewis",
   "topics": [
     {
-      "label": "Worker-controlled democratic businesses",
+      "label": "Support for worker-controlled businesses and economic democracy",
       "stance": "supports",
       "evidence": [
         "In 2004, his documentary The Take chronicled Argentina's movement of democratic, worker-controlled businesses—shown in occupied factories from Chicago to Cairo. This dedication continues through decades of collaboration with unions and social movements, always centring those fighting for economic democracy."
@@ -11,24 +11,7 @@
       "explicitness": "implied"
     },
     {
-      "label": "Climate justice action",
-      "stance": "supports",
-      "evidence": [
-        "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action.",
-        "His 2015 documentary This Changes Everything, based on his wife Naomi Klein's bestselling book, connected climate action to economic justice for audiences globally."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Linking climate policy to economic justice",
-      "stance": "supports",
-      "evidence": [
-        "His 2015 documentary This Changes Everything, based on his wife Naomi Klein's bestselling book, connected climate action to economic justice for audiences globally."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Addressing inequality",
+      "label": "Confronting climate crisis through grassroots action",
       "stance": "supports",
       "evidence": [
         "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action."
@@ -36,12 +19,29 @@
       "explicitness": "implied"
     },
     {
-      "label": "Anti-racism policy",
+      "label": "Linking climate action to economic justice",
+      "stance": "supports",
+      "evidence": [
+        "His 2015 documentary This Changes Everything, based on his wife Naomi Klein's bestselling book, connected climate action to economic justice for audiences globally."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Addressing inequality and racism alongside climate change",
       "stance": "supports",
       "evidence": [
         "In 2017, Avi co-founded The Leap, mobilizing thousands of Canadians to confront the intersecting crises of climate, inequality, and racism through grassroots action."
       ],
       "explicitness": "implied"
+    },
+    {
+      "label": "Reorienting the NDP toward working-class and grassroots politics",
+      "stance": "supports",
+      "evidence": [
+        "Join the Avi Lewis campaign for leader to return the NDP to its roots: a party for the many, not the money.",
+        "Avi Lewis is running to build an NDP that fights for the 99%."
+      ],
+      "explicitness": "explicit"
     },
     {
       "label": "Workers' rights and union collaboration",
@@ -53,29 +53,12 @@
       "explicitness": "explicit"
     },
     {
-      "label": "NDP as a party for working-class Canadians (not wealthy interests)",
+      "label": "Climate justice education",
       "stance": "supports",
       "evidence": [
-        "Join the Avi Lewis campaign for leader to return the NDP to its roots: a party for the many, not the money.",
-        "Avi Lewis is running to build an NDP that fights for the 99%."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Bold progressive policy agenda",
-      "stance": "supports",
-      "evidence": [
-        "His 2019 collaboration with Alexandria Ocasio-Cortez, Message from the Future, reached millions worldwide, demonstrating how bold ideas can capture public imagination."
+        "Between campaigns, he teaches Climate Justice and Documentary Film at UBC, preparing the next generation of organizers and storytellers."
       ],
       "explicitness": "implied"
-    },
-    {
-      "label": "Grassroots organizing and movement-building",
-      "stance": "supports",
-      "evidence": [
-        "Avi Lewis is a veteran journalist, educator and activist who brings 35 years of movement-building experience to the NDP, combining grassroots organizing with ability to reach millions."
-      ],
-      "explicitness": "explicit"
     }
   ]
 }

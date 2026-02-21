@@ -3,7 +3,17 @@
   "candidateId": "johnston",
   "topics": [
     {
-      "label": "Advocacy for frontline healthcare workers",
+      "label": "Advocacy for Indigenous peoples at the federal level",
+      "stance": "supports",
+      "evidence": [
+        "I'm supporting one of our own who has the lived experience of Indigenous People. Join me in supporting Tanille Johnston for Leader of The Federal NDP.",
+        "Collectively, our support will give Tanille the strength and determination to speak on our behalf at the National Level.",
+        "An Indigenous, young, woman's voice and perspective is what the NDP needs and the country needs to hear."
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Support for frontline healthcare workers",
       "stance": "supports",
       "evidence": [
         "Her strong and unwavering advocacy for healthcare workers is especially meaningful to me. Canada's hospitals need leaders who prioritize and protect frontline staff, particularly as we continue to face significant challenges."
@@ -19,20 +29,10 @@
       "explicitness": "implied"
     },
     {
-      "label": "Inclusion of young people in the party",
+      "label": "Support for young people in the party",
       "stance": "supports",
       "evidence": [
-        "I want to foster a party that works for young people."
-      ],
-      "explicitness": "implied"
-    },
-    {
-      "label": "Indigenous representation and leadership in federal politics",
-      "stance": "supports",
-      "evidence": [
-        "The time is here to support our own as Great Leaders once advised us including Chief Dan George, George Manuel, Eugene Steinhaur, Walter Deiter and Grand Chief Dave Courchene Sr.",
-        "Collectively, our support will give Tanille the strength and determination to speak on our behalf at the National Level. Our time is here! Time for an Indigenous Woman to lead the Federal NDP.",
-        "An Indigenous, young, woman's voice and perspective is what the NDP needs and the country needs to hear."
+        "When people gate keep by saying things like \"she's not ready yet\" or \"it's not her turn yet\"… I hate gatekeeping, and I want to foster a party that works for young people."
       ],
       "explicitness": "implied"
     }

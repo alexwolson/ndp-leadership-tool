@@ -20,16 +20,16 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Increase member power within the party",
+      "label": "Increase member power and participation in party decision-making",
       "stance": "supports",
       "evidence": [
         "Real power for members",
-        "We're putting the power back in the hands of the people who make the NDP work – our members, volunteers, and activists – so we can win together."
+        "Members want to help shape our party, but our structures have not always made that easy."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Transparent decision-making in party structures",
+      "label": "Transparent and accountable decision-making within the party",
       "stance": "supports",
       "evidence": [
         "Transparent decision making",
@@ -41,28 +41,22 @@
       "label": "Deeper engagement with labour movement and union members in party organizing",
       "stance": "supports",
       "evidence": [
-        "This includes working more closely with our labour partners and rank-and-file members of unions. When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach. When we engage workers directly, everyone benefits."
+        "This includes working more closely with our labour partners and rank-and-file members of unions. When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach. When we engage workers directly, everyone benefits.",
+        "Canada's workers, rank-and-file union members, and labour activists have always been at the heart of our movement. They have been showing up for fairness, better working conditions, and stronger communities long before election cycles. When their voices are not fully reflected in our structures, we miss opportunities to stay rooted in the people who built this party and to better engage those activists in the work of the party."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Diverse, inclusive, community-rooted party structure",
+      "label": "Building a diverse and inclusive party movement",
       "stance": "supports",
       "evidence": [
-        "A diverse, inclusive, community-rooted movement that takes care of one another"
+        "A diverse, inclusive, community-rooted movement that takes care of one another",
+        "Together, we can build a party as diverse, dynamic, and ambitious as Canada."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Reducing top-down hierarchy in party governance",
-      "stance": "supports",
-      "evidence": [
-        "This is not about new layers of process. It is about a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy."
-      ],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "Engagement with social and issue-based movements",
+      "label": "Engaging social and issue-based movements in party organizing",
       "stance": "supports",
       "evidence": [
         "We have ignored social and issue-based movements and have not always built relationships that last."
@@ -70,7 +64,7 @@
       "explicitness": "implied"
     },
     {
-      "label": "Building party presence and organizing capacity between elections",
+      "label": "Building party presence and capacity between elections",
       "stance": "supports",
       "evidence": [
         "When we organize from the ground up, we do more than elect candidates. We build a movement that lasts between elections, rooted in community, powered by people, and grounded in fairness, neighbourly care, and shared strength."
@@ -78,18 +72,19 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Member consultation in party planning",
+      "label": "Campaign strength and candidate readiness in every riding",
       "stance": "supports",
       "evidence": [
-        "Hundreds of Members from across the country joined a virtual Town Hall to review, discuss, and contribute to this plan."
+        "Campaign strength in every riding",
+        "Campaigns, Candidate Readiness, and Training"
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Campaign readiness and candidate training",
+      "label": "Replacing top-down hierarchy with collaborative party governance",
       "stance": "supports",
       "evidence": [
-        "Campaigns, Candidate Readiness, and Training"
+        "This is not about new layers of process. It is about a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy."
       ],
       "explicitness": "explicit"
     }

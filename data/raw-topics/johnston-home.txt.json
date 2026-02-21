@@ -51,25 +51,25 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Political cooperation or deal-making with the Green Party",
+      "label": "NDP-Green Party electoral or parliamentary cooperation",
       "stance": "supports",
       "evidence": ["\"I offer that if we can make a deal like that with liberals, what's stopping us from making a deal like that with the greens?\" Johnston said. \"Depending on how many seats they hold, depending on how many seats we get, that could be a pretty strong level for getting some things done.\""],
       "explicitness": "explicit"
     },
     {
-      "label": "Inclusion of marginalized communities in the NDP",
+      "label": "Inclusion of Indigenous, seniors, veterans, 2SLGBTQIA+, and disabled people in NDP",
       "stance": "supports",
       "evidence": ["\"Our First Nations, our Metis, our Inuit, our seniors population, our veterans, our 2SLGBTQIA community, our people of invisible and visible disabilities,\" Johnston said. \"There are so many people that I feel haven't felt like they're not completely included in the NDP, or don't see themselves in the NDP, and I want to make sure that they do, because we are their party. We are here for them. They are us.\""],
       "explicitness": "explicit"
     },
     {
-      "label": "Indigenous rights and reconciliation",
+      "label": "Reconciliation with First Nations in local government",
       "stance": "supports",
-      "evidence": ["\"Throughout her career, Johnston has been a tireless champion for social equity and Indigenous rights … Her campaign launch signals a clear break from the status quo, prioritizing authenticity and a leadership style rooted in integrity, inclusion and inspiration.\""],
-      "explicitness": "explicit"
+      "evidence": ["The significance of Johnston's election was front and centre as the largely ceremonial meeting was accompanied by an Indigenous presence that reflected progress towards reconciliation with First Nations in Campbell River's local government."],
+      "explicitness": "implied"
     },
     {
-      "label": "Rebuilding NDP connection with working-class voters",
+      "label": "NDP reconnecting with working-class voters",
       "stance": "supports",
       "evidence": ["\"Our work needs to start by going back to the people, and as soon as possible,\" Johnston said. \"We weren't showing up in the way that they needed us to, and so we need to return, own the criticisms that are going to come at us and say, 'Let's do it differently.'\""],
       "explicitness": "explicit"

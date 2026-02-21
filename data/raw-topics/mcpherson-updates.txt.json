@@ -12,7 +12,7 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Supporting human rights in Iran",
+      "label": "Supporting human rights in Iran and condemning the Iranian regime",
       "stance": "supports",
       "evidence": [
         "I strongly condemn the horrific attacks on brave Iranian people, and I am deeply concerned for the well-being of thousands of Iranian protesters, including the loved ones of many Canadians.",
@@ -21,10 +21,29 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Condemnation of antisemitism",
+      "label": "Canada taking stronger action on Sudan humanitarian crisis",
       "stance": "supports",
       "evidence": [
-        "My heart is with the Jewish community following the terrorist attack at a Hanukkah event in Australia. An act of antisemitism like this shatters more than a single gathering."
+        "Canada must take immediate action that it has so far refused to take.",
+        "The horrific crisis in Sudan is not simply a humanitarian crisis. It is a failure of the international community, including Canada, to stop the warring parties, despite months of calls from all experts, humanitarians, and Sudanese people that this crisis was worsening."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Opposing the Liberal budget",
+      "stance": "opposes",
+      "evidence": [
+        "Tonight I voted no to the Liberal budget.",
+        "Canadians are facing a cost-of-living crisis, communities are struggling with underfunded services, and people have been clear that they expect Parliament to deliver real, practical solutions. I reviewed this budget closely to see whether it met that test."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Addressing barriers faced by Indigenous veterans",
+      "stance": "supports",
+      "evidence": [
+        "Many Indigenous veterans still face barriers when they return home. Barriers to care, and to the dignity they deserve.",
+        "So, as we remember and show our appreciation, we must also commit to doing better."
       ],
       "explicitness": "explicit"
     },
@@ -37,15 +56,6 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to the Liberal government budget",
-      "stance": "opposes",
-      "evidence": [
-        "Tonight I voted no to the Liberal budget.",
-        "Canadians are facing a cost-of-living crisis, communities are struggling with underfunded services, and people have been clear that they expect Parliament to deliver real, practical solutions. I reviewed this budget closely to see whether it met that test."
-      ],
-      "explicitness": "explicit"
-    },
-    {
       "label": "Characterizing Israeli military actions in Gaza as genocide",
       "stance": "supports",
       "evidence": [
@@ -54,19 +64,26 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Improving supports and care for Indigenous veterans",
+      "label": "Combating antisemitism",
       "stance": "supports",
       "evidence": [
-        "Often, their fight doesn't end when their service does. Many Indigenous veterans still face barriers when they return home. Barriers to care, and to the dignity they deserve.",
-        "So, as we remember and show our appreciation, we must also commit to doing better."
+        "My heart is with the Jewish community following the terrorist attack at a Hanukkah event in Australia. An act of antisemitism like this shatters more than a single gathering."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Canada taking action on the Sudan humanitarian crisis",
+      "label": "Support for trans community and Trans Day of Remembrance",
       "stance": "supports",
       "evidence": [
-        "The horrific crisis in Sudan is not simply a humanitarian crisis. It is a failure of the international community, including Canada, to stop the warring parties, despite months of calls from all experts, humanitarians, and Sudanese people that this crisis was worsening. The blood is on our hands – and Canada must take immediate action that it has so far refused to take."
+        "Trans Day of Remembrance"
+      ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Recognition of the Sikh Genocide",
+      "stance": "supports",
+      "evidence": [
+        "This month, we remember the Sikhs who were targeted and killed in deliberate, state-led attacks in their own homes, meant to erase an entire people based solely on their beliefs."
       ],
       "explicitness": "explicit"
     },
@@ -79,12 +96,20 @@
       "explicitness": "implied"
     },
     {
-      "label": "Funding public services",
+      "label": "Increased funding for public services",
       "stance": "supports",
       "evidence": [
         "communities are struggling with underfunded services, and people have been clear that they expect Parliament to deliver real, practical solutions."
       ],
       "explicitness": "implied"
+    },
+    {
+      "label": "Union democracy and independence from employers",
+      "stance": "supports",
+      "evidence": [
+        "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent"
+      ],
+      "explicitness": "explicit"
     }
   ]
 }

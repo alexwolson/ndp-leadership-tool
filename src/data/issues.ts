@@ -4,378 +4,770 @@ import type { Issue } from '../types'
 export const issues: Issue[] = [
   {
     "id": "housing-supply-mechanism",
-    "problem": "How to fix housing affordability",
-    "context": "Every candidate agrees housing is unaffordable, but they differ sharply on the primary mechanism: some prioritize banning or taxing corporate landlords and speculators, others centre a new public builder at massive scale, and others frame the crisis as requiring an emergency declaration to unlock federal coordination powers.",
+    "problem": "How to build affordable housing",
+    "context": "All candidates agree more affordable housing is needed, but differ sharply on the mechanism: Lewis proposes a federal public builder to deliver one million social and co-op homes; Ashton prioritises tripling non-market construction and land acquisition; McPherson would declare a National Housing Emergency to unlock federal powers; Johnston emphasises partnership with social and co-op providers; McQuail calls for redesigning the housing system around communal and sustainable arrangements.",
     "informationGain": 1,
     "bundles": [
       {
         "candidateId": "ashton",
         "summary": [
-          "Triple public, co-op, and non-profit housing to 20% of supply by 2040",
-          "Ban corporate landlords and hedge funds from buying affordable homes and starter homes",
-          "Bring private land into public ownership for non-profit housing near transit",
-          "Enact national rent control and ban rent-fixing algorithms used by landlords"
+          "Triple the construction of public, co-op, and non-profit homes",
+          "Bring more private land into public ownership for the construction of non-profit, affordable homes, prioritising land close to rapid public transit",
+          "Modernize zoning to allow duplexes, triplexes, and gentle density in every community",
+          "Build dedicated starter homes only for first-time buyers, not investors"
         ]
       },
       {
         "candidateId": "johnston",
         "summary": [
-          "Implement a national affordable housing strategy with provincial, municipal, and nonprofit partners",
+          "Implement a national strategy to ensure secure, adequate, accessible and affordable housing, in partnership with provinces, municipalities, Indigenous communities, and nonprofit and private sector housing providers",
           "Support social and cooperative housing in cooperation with all levels of government"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Create a public builder to deliver one million social, co-op, and non-profit homes within five years",
-          "Implement a national cap on rent increases to end outrageous rent hikes",
-          "Tax big corporate landlords and investment properties driving up costs for renters",
-          "Establish a Federal Housing Secretariat to coordinate all federal housing levers"
+          "Build one million social, co-op, non-profit, and supportive homes via a public builder within five years",
+          "Establish a Federal Housing Secretariat to coordinate every federal housing lever",
+          "Launch a coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness",
+          "Work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects"
         ]
       },
       {
         "candidateId": "mcpherson",
         "summary": [
-          "Declare a National Housing Emergency to unlock federal land, funding, and coordination powers",
-          "Put public builders and co-operatives at the centre of housing construction",
-          "Take housing back from corporate control; end profiteering in housing",
-          "Track all housing initiatives through annual public reporting on units built"
+          "Declare a National Housing Emergency to marshal the necessary resources",
+          "Put public builders, co-ops, and communities back at the centre of Canada's housing story",
+          "Partner with Indigenous leadership on Indigenous-led housing solutions",
+          "Track every initiative through annual public reporting on units built, affordability, and impact"
         ]
       },
       {
         "candidateId": "mcquail",
         "summary": [
-          "Redesign housing system to prioritise affordable, communal, sustainable arrangements"
+          "Redesign housing system to prioritise affordable, communal, and sustainable housing arrangements"
         ]
       }
     ]
   },
   {
-    "id": "worker-power-mechanisms",
-    "problem": "Strengthening workers vs. employers",
-    "context": "While all candidates support unions, they differ on the specific mechanisms: proposals range from sectoral bargaining and worker seats on corporate boards, to a National Worker Ownership Fund giving employees the right to buy their workplaces, to reforming the Bank of Canada's mandate to target full employment.",
-    "informationGain": 0.8,
+    "id": "climate-transition-strategy",
+    "problem": "Decarbonising the economy and managing fossil fuel phase-out",
+    "context": "Candidates differ on the pace, mechanism, and framing of the climate transition: Lewis centres a Canadian Green New Deal with 2% of GDP investment, a moratorium on all new pipeline and LNG approvals, and a coast-to-coast clean energy grid; McPherson frames climate action as inseparable from job creation through clean manufacturing and critical minerals, with commitments to exceed Paris targets; Johnston supports binding GHG targets, a revenue-generating carbon market, and halting nuclear expansion; McQuail rejects the growth model entirely in favour of ecosystem regeneration; Ashton treats climate as a jobs programme but is less specific on fossil fuel phase-out timelines.",
+    "informationGain": 1,
     "bundles": [
       {
         "candidateId": "ashton",
         "summary": [
-          "Restore one-step union certification and crack down on union-busting tactics",
-          "Expand sectoral bargaining so whole sectors can negotiate better wages",
-          "Require worker seats on corporate boards",
-          "Reform Bank of Canada mandate to target full employment, not just inflation"
+          "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs",
+          "States that the climate crisis is real and that in Canada it is workers who are paying the price"
         ]
       },
       {
         "candidateId": "johnston",
         "summary": [
-          "Set federal minimum wage at $20/hour indexed to inflation and ban scab labour federally",
-          "Support workers forming and joining unions for collective bargaining and better wages",
-          "Abolish unpaid internships and guarantee equal pay for work of equal value"
+          "Establish binding targets and clear standards to cut greenhouse gas emissions",
+          "Create a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government",
+          "Invest in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy",
+          "Halt nuclear expansion and upgrade the safety and security of current nuclear energy and waste management facilities"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Create a National Worker Ownership Fund to help employees buy out workplaces",
-          "Pass Right of First Refusal legislation giving workers first chance to buy their workplace",
+          "Create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency",
+          "Make a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing economic dependence on the US",
+          "Deliver free and fast public transit, public high-speed rail, and a public inter-community electric bus service",
+          "Front-load transition funding to protect workers in fossil-fuel reliant provinces first, ensuring no one in the industry is left behind"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Meet existing climate commitments, and do more",
+          "End subsidies to polluters, invest in green infrastructure, support workers, and build the public transit system Canada needs",
+          "Commit to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples",
+          "Create good, union jobs through critical minerals, renewable energy, sustainable forestry, and clean manufacturing, while protecting the planet"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Go beyond 'sustainability' by rebuilding what has been lost",
+          "Support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guaranteed-employment-income-floor",
+    "problem": "Guaranteeing jobs or income for all Canadians",
+    "context": "Candidates differ between a jobs-based and income-based approach to ensuring economic security: Ashton proposes an explicit federal job guarantee ensuring every willing worker can find a union-backed job in housing, care, or environmental work; McPherson's youth job guarantee provides career pathways and year-round placements specifically for young Canadians; Lewis proposes both 1 million green jobs and a national framework for a guaranteed liveable basic income; McQuail explicitly supports a Universal Basic Income; Johnston focuses on poverty elimination through income security and EI reform rather than a job guarantee.",
+    "informationGain": 1,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Guarantee a job for everyone who wants one — if you're ready to work, there will be a place for you",
+          "Jobs available will include building homes, building the infrastructure communities need, caring for others, restoring the environment, or strengthening communities",
+          "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Eliminate the two-week waiting period and bring the EI eligibility threshold back to a minimum of 360 working hours",
+          "Increase the EI benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period",
+          "Launch a national strategy to eliminate poverty in Canada, with a focus on the core priorities of income security, housing and social inclusion"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall",
+          "Increase EI benefits to 75% of previous earnings and eliminate the 50-week limit on combined parental special benefits and regular benefits",
+          "Significantly expand the Youth Climate Corps to train and employ tens of thousands of young people in meaningful jobs in their communities"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Guarantee every young Canadian access to real jobs, real experience, and a clear bridge to long-term careers",
+          "Create a year-round community work placement for young Canadians",
+          "Recognise systemic barriers and provide targeted support so every young person can access training, mentorship, and meaningful work"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Establish a Universal Basic Income to ensure nobody falls through the cracks"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electoral-democratic-reform",
+    "problem": "Reforming Canada's electoral and democratic systems",
+    "context": "Candidates differ on the urgency and scope of democratic reform: Johnston supports mixed member proportional representation, abolishing the Senate, and lowering the voting age to 16; McQuail supports proportional representation and proposes strategic electoral cooperation with the Greens and Bloc until PR is achieved; Ashton supports electoral reform and PR but treats it as one issue among many rather than a structural priority; McPherson focuses on internal NDP democratic reform — shifting power to grassroots EDAs and rank-and-file members — rather than constitutional or electoral change; Lewis is less vocal on this topic.",
+    "informationGain": 1,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Supports electoral reform and proportional representation, and calls for pushing to have the voices of every Canadian heard and represented in elections"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Reform Canada's electoral system through mixed member proportional representation",
+          "Lower the legal voting age from 18 years to 16 years",
+          "Abolish the unelected and unnecessary Senate"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Re-democratise the NDP party by going back to the base with humility"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Adopt a proportional representation electoral system so that everyone's vote counts",
+          "Until PR is achieved, strategically cooperate with the Greens, the Bloc, and whoever else will help"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economic-growth-model",
+    "problem": "Whether to pursue growth or redesign the economy",
+    "context": "A deep divergence exists on whether economic growth is the right goal: McQuail explicitly rejects infinite growth and calls for redesigning the economy to fit within planetary carrying capacity, prioritising small-scale community-led projects; Lewis's Green New Deal is explicitly jobs-focused and growth-positive but redirects investment toward green sectors; Ashton's federal job guarantee and Bank of Canada mandate change are premised on maximising employment and economic activity; McPherson frames green investment as compatible with conventional job creation; this frames a genuine difference in theory of change between degrowth and green growth approaches.",
+    "informationGain": 1,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Invest in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development",
+          "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
+          "Establish a ministry of Cooperative and Community Economic Development"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Champion a Canadian Green New Deal to address both climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs",
+          "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
+          "Establish a new generation of public enterprises to build and deploy clean energy technology"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Assert that protecting the environment and creating good jobs are not competing priorities but the same fight"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Fundamentally redesign the economy to better fit within the carrying capacity of the planet",
+          "Stop chasing infinite growth, which is both impossible and certain not to benefit the average Canadian",
+          "Use a Holistic Goal for Canada to manage the economy so it serves Canadians"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tenant-protection-rent-control",
+    "problem": "Protecting renters from rent hikes",
+    "context": "Candidates diverge on how to restrain rents and protect tenants: Ashton calls for legislated national rent control and banning corporate landlords from buying affordable buildings; Lewis proposes a national rent cap and taxing corporate landlords and investment properties; McPherson focuses on ending corporate control of housing and stopping profiteering; Johnston's platform is less specific on rent-side intervention and emphasises social housing supply instead.",
+    "informationGain": 0.8,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Implement real rent control that stops rent-gouging",
+          "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes",
+          "End renovictions and fixed-term lease tricks used to force people out",
+          "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Focus on income security, housing, and social inclusion as core priorities of the national poverty elimination strategy"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Introduce a national cap on rent increases to end outrageous rent hikes",
+          "Enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing",
+          "Tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Stop profiteering and end corporate control of housing",
+          "Provide security for renters and hope for buyers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "labour-rights-union-power",
+    "problem": "Strengthening workers' bargaining power",
+    "context": "Candidates agree on supporting unions but differ on the structural mechanisms: Ashton's signature proposal combines one-step certification, sectoral bargaining, mandatory worker seats on corporate boards, and repealing section 107 to restore the right to strike; Lewis proposes Right of First Refusal legislation and a National Worker Ownership Fund enabling worker buyouts of businesses; Johnston emphasises a $20/hr minimum wage, a scab-labour ban, and collective bargaining rights; McPherson focuses on protecting union democracy from employer interference.",
+    "informationGain": 0.8,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Bring back one-step union certification and crack down on union-busting tactics",
+          "Protect the right to strike by repealing section 107",
+          "Deliver fair pay for government contract workers and implement sectoral bargaining",
+          "Require worker seats on corporate boards"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Implement a federal minimum wage of at least $20 per hour, indexed to inflation",
+          "Ban scab labour in all disputes under federal jurisdiction",
+          "Support workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work",
+          "Require employers to ensure worker safety is not compromised and limit job loss"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace",
+          "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate",
           "Defend the right to strike and make it easier for workers to form a union",
-          "Expand EI to 75% of previous earnings and make it universally accessible"
+          "Enact a bill of rights for gig workers"
         ]
       },
       {
         "candidateId": "mcpherson",
         "summary": [
-          "Legislate to protect workers' right to a democratic, independent union",
-          "Guarantee year-round job placements, training, and mentorship for young Canadians",
-          "Create union jobs in green economy: renewables, critical minerals, clean manufacturing"
+          "Table legislation to protect workers' fundamental right to be represented by a union that is democratic and independent",
+          "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach"
         ]
       }
     ]
   },
   {
-    "id": "climate-theory-of-change",
-    "problem": "Theory of change on climate",
-    "context": "Candidates disagree on the overarching climate strategy: a Green New Deal framing that links climate and economic crises with massive GDP-level public investment, a carbon market with binding targets, a jobs-first green economy built on worker transitions, or a community-scale, anti-growth regenerative approach.",
+    "id": "public-ownership-market-competition",
+    "problem": "Role of public ownership in essential sectors",
+    "context": "Candidates differ fundamentally on whether to compete with or supplant private sector dominance: Lewis proposes an expansive suite of public options — public grocery stores, a network of public telecom providers, postal banking, and a public pharmaceutical manufacturer — as direct alternatives to oligopolies; Johnston supports postal banking, a Crown pharmaceutical corporation, and opposes all PPPs; Ashton favours conditional public subsidies and investment rather than new Crown ownership; McPherson takes a more pragmatic mixed approach; McQuail prefers small-scale community-led models over large state enterprises.",
+    "informationGain": 0.8,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Require every corporation that takes public money to protect Canadian jobs and treat workers with respect",
+          "No more subsidies for CEOs who pocket bonuses while laying off staff, and no more blank cheques to the ruling class"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Re-establish a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post",
+          "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada",
+          "Halt public private partnerships (PPPs), which are wasteful and inefficient models for delivering public services",
+          "Create a publicly owned telecommunications Crown corporation with the mandate to increase access to internet and cell phone service at affordable prices"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Create a low-cost public alternative to the big grocery chains using a high-volume, warehouse-style model that could cut grocery costs by as much as 30–40%",
+          "Introduce a range of public options to lower telecom prices, including a network of public telecom service providers inspired by Saskatchewan's publicly-owned SaskTel",
+          "Introduce postal banking to break the payday lenders' monopoly, keep more money in the local economy, and protect the most vulnerable",
+          "Establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Focus on small-scale, sustainable, community-led projects that meet the needs of communities",
+          "Connect rural Canadians with the services in their communities through non-profit rideshare programs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wealth-and-corporate-taxation",
+    "problem": "Taxing wealth and corporate profits",
+    "context": "Candidates propose different tax architectures: Lewis proposes a tiered wealth tax (1–3% on the top 1%), treating capital gains as employment income, and an inheritance tax on estates over $5 million; Johnston proposes an 80% marginal rate on income over $1 million, a 1% ultra-wealth tax on fortunes over $20 million, and restoring the corporate tax rate to 18%; McQuail proposes a progressive wealth tax and closing loopholes; Ashton focuses on Bank of Canada mandate reform and conditional corporate subsidies rather than structural tax changes; McPherson is less specific on tax mechanisms.",
+    "informationGain": 0.8,
+    "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Change the Bank of Canada's mandate so its job is not just to protect investors from inflation but to make sure everyone who wants to work can find a good job"
+        ]
+      },
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Implement a marginal tax rate of 80% on annual personal income over $1,000,000",
+          "Apply a 1% annual ultra-wealth tax to fortunes over $20 million",
+          "Restore the corporate tax rate to 18%",
+          "Establish a Pandemic and Disaster Excess Profit Tax of at least double the tax rate, applied to increased corporate profits during times of crisis"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Implement a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year",
+          "Treat capital gains the same as employment income",
+          "Implement a tax on inheritance of wealth over $5 million",
+          "Impose a tax on excess corporate profits and crack down on tax havens that are starving essential public services of much-needed funds"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Implement a progressive wealth tax",
+          "Close tax loopholes that elites use to avoid paying what they owe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fossil-fuel-sector-future",
+    "problem": "Future of oil, gas, and fossil fuel industries",
+    "context": "Candidates diverge on whether and how to wind down fossil fuel production: Lewis commits to no new federal approvals for pipelines, offshore oil, or LNG terminals, and a windfall profits tax on oil and gas exports to the US; Johnston would rescind all fossil fuel subsidies and discourages bulk exports of unprocessed fossil fuels; McPherson emphasises ending subsidies and aligning with Paris commitments without explicit production moratoria; Ashton acknowledges the climate crisis and supports clean energy investment but is not explicit on new fossil fuel project approvals; McQuail calls for renewable energy over resource depletion as a general principle.",
     "informationGain": 0.8,
     "bundles": [
       {
         "candidateId": "johnston",
         "summary": [
-          "Establish binding greenhouse gas emission reduction targets with clear standards",
-          "Create a revenue-generating carbon market to ensure industry meets government-set GHG targets",
-          "Invest in green economy job creation with transition programs prioritizing union jobs"
+          "Rescind tax breaks and subsidies for fossil fuel industries, while protecting workers, communities and the surrounding environment",
+          "Discourage bulk exports of unprocessed natural resources and fossil fuels and support responsible upgrading, refining and petrochemical manufacturing in Canada"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Champion a Canadian Green New Deal investing 2% of GDP to link climate and economic crises",
-          "Dedicate 1% of GDP to a Green Jobs Transfer fund, front-loaded for fossil-fuel-reliant workers",
-          "Significantly expand the Youth Climate Corps to train and employ young people",
-          "Establish new public enterprises to build and deploy clean energy technology"
+          "No federal approvals for new pipelines, offshore oil projects, or liquified natural gas terminals",
+          "Institute a windfall profits tax to help finance the energy transition and sustainable jobs",
+          "End fossil fuel subsidies",
+          "Canada cannot keep increasing fossil fuel production; government dependence on fossil fuel revenues is itself an addiction"
         ]
       },
       {
         "candidateId": "mcpherson",
         "summary": [
-          "Exceed Paris Agreement targets; Canada must go beyond 1.5°C commitments",
-          "Reject the jobs-vs-environment trade-off framing explicitly",
-          "Require free, prior, and informed consent of Indigenous peoples on resource decisions",
-          "End profiting from the climate crisis; rethink the Major Projects Office"
+          "End subsidies to polluters",
+          "Commit to a green future and end profiting from the climate crisis"
         ]
       },
       {
         "candidateId": "mcquail",
         "summary": [
-          "Focus on small-scale, community-led projects that regenerate ecosystems",
-          "Fund programs to regenerate industrial sites, roadsides, and backyards",
-          "Reject infinite-growth model; prioritise renewable energy over resource depletion"
+          "His approach prioritizes renewable energy over resource depletion"
         ]
       }
     ]
   },
   {
-    "id": "ndp-party-rebuilding",
-    "problem": "How to rebuild the NDP",
-    "context": "Candidates offer distinct theories of party renewal: some emphasize shifting power and resources to grassroots Electoral District Associations and deepening ties with unions, others focus on re-democratizing the party's internal structures and returning to a class-based identity, and others prioritize broadening the coalition to include marginalized communities not currently reached.",
+    "id": "healthcare-expansion-delivery",
+    "problem": "Expanding and defending public healthcare",
+    "context": "While all candidates support expanding healthcare coverage, they differ on delivery mechanisms and scope: Lewis would bring pharmacare, dental, vision, hearing, and mental health under the public system, and would remove profit from long-term care by regulating it under the Canada Health Act; Johnston supports expanding public healthcare to include dental, pharmacare, auditory, vision and mental health, and would build publicly owned long-term care homes; McQuail supports expanding to include dental, pharmacare, and mental health; McPherson commits to defending public healthcare but focuses more on structural reforms; candidates differ on whether to enshrine new coverage in legislation or deliver it through federal-provincial agreements.",
     "informationGain": 0.8,
     "bundles": [
       {
         "candidateId": "johnston",
         "summary": [
-          "Return to grassroots organizing, go back to communities, and own past failures",
-          "Broaden NDP coalition to include Indigenous, 2SLGBTQIA+, disability, and seniors communities"
+          "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
+          "Eliminate profit from long-term care and build more publicly owned and operated long-term care homes",
+          "Fight the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Re-democratize the NDP's internal structures by returning power to the grassroots base",
-          "Return the NDP to its class-based roots as a party fighting a system rigged for the rich"
+          "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
+          "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act",
+          "Ensure access to primary health care teams in every community",
+          "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services"
         ]
       },
       {
         "candidateId": "mcpherson",
         "summary": [
-          "Shift power and resources from central party to Electoral District Associations",
-          "Deepen ties with labour by bringing union stewards into local NDP organising",
-          "Replace top-down hierarchy with transparent, member-driven decision-making",
-          "Build between-election community presence, not just campaign-period organising"
+          "Advanced legislation to defend public health care"
         ]
       },
       {
         "candidateId": "mcquail",
         "summary": [
-          "Rebuild the NDP from the grassroots ground up",
-          "Unite progressive forces under Representation, Regeneration, Redistribution pillars"
+          "Expand universal healthcare system to include dental care, pharmacare, and mental health"
         ]
       }
     ]
   },
   {
-    "id": "fossil-fuel-transition-pace",
-    "problem": "Speed and scope of fossil fuel phaseout",
-    "context": "Candidates diverge on whether to approve new pipelines and LNG infrastructure during the transition. Some call for an immediate halt to all new fossil fuel approvals, while others focus on ending subsidies and supporting worker transitions without ruling out new projects.",
-    "informationGain": 0.6,
+    "id": "party-renewal-electoral-strategy",
+    "problem": "NDP renewal and path to government",
+    "context": "After a difficult electoral period, candidates differ on how to rebuild the party — through grassroots organising and membership growth, through closer ties with the labour movement, through cooperation with other progressive parties (Greens), or through competing hard for centrist voters. This includes differences on whether the NDP's goal is to form government, hold the balance of power, or be a principled opposition.",
+    "informationGain": 0.8,
     "bundles": [
       {
         "candidateId": "johnston",
         "summary": [
-          "Rescind all tax breaks and subsidies for fossil fuel industries while protecting workers",
-          "Invest in solar, wind, wave, and geothermal; share clean energy across provinces",
-          "Oppose new pipeline projects outright"
+          "Acknowledge that the NDP wasn't showing up in the way people needed, and commit to owning the criticisms that will come",
+          "Raise the question of why the NDP couldn't make a deal with the Greens similar to the deal made with the Liberals",
+          "Name First Nations, Metis, Inuit, seniors, veterans, the 2SLGBTQIA community, and people of invisible and visible disabilities as communities the NDP should serve"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Issue no federal approvals for new pipelines, offshore oil projects, or LNG terminals",
-          "Invest 2% of GDP in tackling the climate emergency, creating over one million green union jobs",
-          "Institute a windfall profits tax on fossil fuel companies to finance the energy transition",
-          "Build a coast-to-coast clean energy grid and end all fossil fuel subsidies"
+          "Go back to the party base with humility and focus on re-democratising the party",
+          "Questions whether Canada really wants to become a two-party system like the US"
         ]
       },
       {
         "candidateId": "mcpherson",
         "summary": [
-          "End all subsidies to fossil fuel polluters",
-          "Invest in green infrastructure, renewable energy, and energy efficiency",
-          "Build national public transit infrastructure to reduce fossil fuel dependence"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "wealth-and-tax-policy",
-    "problem": "Taxing the wealthy and corporations",
-    "context": "All candidates favour higher taxes on the rich, but differ on the instruments: options include a progressive wealth tax, an inheritance tax, treating capital gains as employment income, an 80% marginal income tax rate over $1 million, or a windfall profits tax on fossil fuel companies specifically.",
-    "informationGain": 0.6,
-    "bundles": [
-      {
-        "candidateId": "johnston",
-        "summary": [
-          "Apply 80% marginal income tax rate on personal income over $1 million annually",
-          "Apply 1% annual ultra-wealth tax on fortunes over $20 million",
-          "Restore corporate tax rate to 18% and close offshore tax havens and loopholes",
-          "Establish a Pandemic and Disaster Excess Profit Tax at double the normal rate during crises"
-        ]
-      },
-      {
-        "candidateId": "lewis",
-        "summary": [
-          "Impose a 1–3% annual wealth tax on the top 1%, generating $40 billion per year",
-          "Treat capital gains the same as employment income for tax purposes",
-          "Introduce an inheritance tax on wealth transfers over $5 million",
-          "Tax excess corporate profits and crack down on offshore tax havens"
+          "Shift power and resources to local organizers, engage members as leaders, and turn every riding association into a community of organizing",
+          "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach",
+          "Adopt a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy"
         ]
       },
       {
         "candidateId": "mcquail",
         "summary": [
-          "Implement a progressive wealth tax on the wealthy",
-          "Close tax loopholes used by elites to avoid paying owed taxes"
+          "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse",
+          "Strategically cooperate with the Greens, the Bloc, and whoever else will help build a more fair, regenerative and representative society"
         ]
       }
     ]
   },
   {
-    "id": "migrant-worker-rights",
-    "problem": "Migrant workers and immigration system",
-    "context": "Candidates differ on the right framework for migrant labour: some call for repealing the Temporary Foreign Worker Program and replacing it with open permits and a path to permanency, while others advocate for a single-tier immigration system based on permanent residency, and others set numerical targets for annual immigration levels.",
+    "id": "migrant-worker-rights-immigration",
+    "problem": "Rights of migrant and temporary foreign workers",
+    "context": "Candidates differ on how to reform the Temporary Foreign Worker Programme and the immigration system: Ashton would repeal and replace the TFWP with open work permits, a path to permanency, union oversight of labour market assessments, and equal pay requirements; Lewis would abolish exploitative work permit restrictions and replace the current system with a single-tier permanent resident system for all; Johnston would prioritise permanent immigration over temporary worker programmes and implement a regularisation programme with a moratorium on deportations; McPherson's platform is less detailed on this issue.",
     "informationGain": 0.6,
     "bundles": [
       {
         "candidateId": "ashton",
         "summary": [
-          "Repeal and replace the Temporary Foreign Worker Program from the ground up",
-          "Give migrant workers open work permits and a clear path to permanency",
-          "Require employer proof they cannot find Canadian workers, with union verification",
-          "Guarantee equal pay for equal work to stop migrant labour suppressing wages"
+          "Repeal and replace the Temporary Foreign Workers Program with a fair program built from the ground up to protect all workers, their status and their labour",
+          "Migrant workers will have a clean path to permanency, open work permits, and can join unions and organize without fear",
+          "When everyone doing the job earns the same fair wage, no one can be used to drag paycheques down",
+          "Employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legitimate"
         ]
       },
       {
         "candidateId": "johnston",
         "summary": [
-          "Prioritize permanent immigration over temporary worker programs as the basis of immigration policy",
-          "Set annual immigration at 1% of population for workforce needs and family reunification"
+          "Build a Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs",
+          "Implement a regularization program with a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Eliminate exploitative work permit restrictions that tie migrant workers to a single employer",
-          "Build a single-tier immigration system based on permanent resident status and equal rights"
+          "Eliminate exploitative work permit restrictions",
+          "Build a single-tier immigration system based on permanent resident status for all and equal rights",
+          "Be super welcoming to progressive people who want to flee American fascism and come to Canada"
         ]
       }
     ]
   },
   {
-    "id": "healthcare-expansion-scope",
-    "problem": "Expanding universal healthcare coverage",
-    "context": "All candidates support expanding medicare beyond hospital and doctor care, but differ on scope and mechanism: some propose truly universal head-to-toe coverage including vision, hearing, mental health, dental, and pharmacare under the Canada Health Act, while others prioritize a phased or cooperative approach with provinces.",
-    "informationGain": 0.6,
-    "bundles": [
-      {
-        "candidateId": "johnston",
-        "summary": [
-          "Expand medicare to cover dental, mental health, pharmaceutical, auditory, and vision care",
-          "Eliminate profit from long-term care and build more publicly owned LTC homes",
-          "Make mental health and substance use services universally available through public healthcare"
-        ]
-      },
-      {
-        "candidateId": "lewis",
-        "summary": [
-          "Bring pharmacare, dental, vision, hearing, and mental health under universal public coverage",
-          "Remove profit from long-term care and regulate it under the Canada Health Act",
-          "Double public and non-profit childcare spaces and expand $10-a-day childcare nationwide",
-          "Make post-secondary education tuition-free for care workers to expand the care workforce"
-        ]
-      },
-      {
-        "candidateId": "mcquail",
-        "summary": [
-          "Expand medicare to cover dental care, pharmacare, and mental health",
-          "Establish a Universal Basic Income to prevent people falling through cracks"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "electoral-reform-and-cooperation",
-    "problem": "Electoral reform and inter-party strategy",
-    "context": "Candidates diverge on both the urgency of electoral reform and what to do in the meantime: some explicitly call for proportional representation and strategic cooperation with the Greens and Bloc until reform passes, while others support PR as a long-term goal without endorsing inter-party electoral deals.",
+    "id": "us-tariffs-economic-sovereignty",
+    "problem": "Responding to US tariffs and economic pressure",
+    "context": "With the Trump administration imposing tariffs and making provocative statements about Canadian sovereignty, candidates are likely to differ on the appropriate economic and diplomatic response — ranging from targeted counter-tariffs and industrial policy to diversifying trade relationships and building domestic supply chains.",
     "informationGain": 0.6,
     "bundles": [
       {
         "candidateId": "ashton",
         "summary": [
-          "Support proportional representation to ensure every Canadian vote is represented"
+          "States that certain actions are dangerous, direct, and need a serious response",
+          "Use Canadian steel, cement, lumber, and manufactured products"
         ]
       },
       {
         "candidateId": "johnston",
         "summary": [
-          "Reform to mixed-member proportional representation and lower voting age to 16",
-          "Pursue electoral cooperation deals with the Green Party depending on seat counts",
-          "Abolish the unelected Senate"
+          "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
+          "Subject all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Push back against Trump's tariffs with a tax on oil and gas exports to the US",
+          "Promote renewable energy exports between provinces and reduce economic dependence on the US",
+          "No more blank cheques for corporations that take public money and move production south of the border or overseas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pharmacare-dental-implementation",
+    "problem": "Implementing pharmacare and dental care",
+    "context": "The NDP's supply-and-confidence agreement with the Liberals produced pharmacare and dental care legislation, but full implementation remains incomplete. Candidates differ on how fast to move, how comprehensive coverage should be, whether to deliver through federal-provincial agreements or a standalone federal program, and how to defend these programs against future Conservative rollback.",
+    "informationGain": 0.6,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
+          "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
+          "End the long waitlists and expand $10-a-day childcare in communities large and small"
         ]
       },
       {
         "candidateId": "mcquail",
         "summary": [
-          "Adopt proportional representation so every vote counts in parliament",
-          "Strategically cooperate with Greens, Bloc, and others until PR passes"
+          "Expand universal healthcare system to include dental care, pharmacare, and mental health"
         ]
       }
     ]
   },
   {
-    "id": "public-ownership-expansion",
-    "problem": "Role of public enterprise in the economy",
-    "context": "Candidates split on whether to create new public enterprises to compete with corporate monopolies — including public grocery stores, telecom providers, and a pharmaceutical manufacturer — versus focusing public investment on housing and infrastructure without new Crown corporations in consumer markets.",
-    "informationGain": 0.4,
+    "id": "nato-defence-spending",
+    "problem": "Military spending and NATO obligations",
+    "context": "Canada faces sustained pressure from NATO allies to reach the 2% of GDP defence spending target. Candidates are likely to diverge sharply: some may resist military spending increases in favour of redirecting funds to social programs; others may accept some increase while specifying what it should be spent on (e.g. peacekeeping over combat); Johnston's platform explicitly opposes militarisation of development aid and prioritises UN-sanctioned peacekeeping.",
+    "informationGain": 0.6,
     "bundles": [
       {
         "candidateId": "johnston",
         "summary": [
-          "Create a publicly owned telecom Crown corporation to provide affordable internet and cell service",
-          "Re-establish a Crown Corporation to manufacture vaccines, pharmaceuticals, and medical devices",
-          "Re-establish publicly owned postal banking service under Canada Post",
-          "Halt all public-private partnerships and oppose privatization of public services"
+          "Make peace building the top military priority and affirm that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies",
+          "Stop the militarisation of development aid",
+          "Stand against nuclear arms build-up and reject any ballistic missile defence program",
+          "Subject any proposed military intervention to a Parliamentary vote"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Create a low-cost public grocery option cutting costs by 30–40% via warehouse model",
-          "Build a network of public telecom providers modelled on SaskTel for universal connectivity",
-          "Re-establish Connaught Labs as a public pharmaceutical manufacturer (Connaught 2.0)",
-          "Restore postal banking through Canada Post to break the payday lenders' monopoly"
+          "Opposes driving up military spending while slashing public spending and tax revenue"
+        ]
+      },
+      {
+        "candidateId": "mcquail",
+        "summary": [
+          "Do not buy tanks and bombs as Carney is doing; invest instead in the real needs of Canadians"
         ]
       }
     ]
   },
   {
-    "id": "ai-and-technology-regulation",
-    "problem": "Governing AI and automation",
-    "context": "Candidates diverge on how aggressively to regulate artificial intelligence: some call for pausing AI data centre expansion and a humans-first AI policy to protect jobs, others emphasize employer accountability and union consent before AI deployment, and others frame AI primarily as a threat to planet and workers to be subordinated to public interest.",
-    "informationGain": 0.4,
+    "id": "ai-governance-digital-rights",
+    "problem": "AI regulation and digital rights",
+    "context": "Rapid AI deployment is displacing workers, concentrating data power in few corporations, and raising accountability questions in public services. Candidates differ on whether to pause AI data centre expansion, mandate human oversight in public services, require transparency and consent in workplace AI use, and protect creative workers — versus taking a more permissive approach that seeks to capture economic benefits of AI for Canadians.",
+    "informationGain": 0.6,
     "bundles": [
+      {
+        "candidateId": "ashton",
+        "summary": [
+          "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes"
+        ]
+      },
       {
         "candidateId": "johnston",
         "summary": [
-          "Require employer accountability and union consent before AI deployment in workplaces",
-          "Mandate employers to ensure worker safety is not compromised and limit AI-driven job loss",
-          "Prioritize people and planet over corporate-run AI expansion"
+          "Hold employers accountable for the use of AI and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces",
+          "Prioritise people and planet over Artificial Intelligence (AI)"
         ]
       },
       {
         "candidateId": "lewis",
         "summary": [
-          "Pause expansion of AI data centres to protect clean water and energy for human needs",
-          "Implement a humans-first AI policy to protect entry-level jobs from generative AI displacement",
-          "Require employer transparency and worker consent before deploying AI in the workplace"
+          "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
+          "Ensure transparency and consent for the use of AI in the workplace",
+          "When generative AI puts entry-level jobs at risk, push back with a humans-first AI policy",
+          "Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "palestine-foreign-policy",
+    "problem": "Palestine, Gaza, and foreign policy principles",
+    "context": "The ongoing conflict in Gaza has created real dividing lines among NDP candidates. Some have explicitly used the word 'genocide' and called for arms embargoes on Israel; others have taken more cautious positions. More broadly, candidates differ on Canada's international posture — arms sales, trade agreements, and the conditions under which military action should be supported.",
+    "informationGain": 0.4,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Suspend the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld",
+          "End all trade and economic cooperation with illegal settlements in Israel-Palestine",
+          "Refer to the deaths as part of 'this genocide' and acknowledge those continuing to live under occupation",
+          "Prohibit the sale of arms to a country unless there is no risk of those arms being used to commit violations of human rights"
+        ]
+      },
+      {
+        "candidateId": "mcpherson",
+        "summary": [
+          "Speak out against the genocide taking place in Gaza",
+          "Honour the Palestinian-Canadian community and Palestinian people around the world"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drug-policy-harm-reduction",
+    "problem": "Drug policy and safe supply",
+    "context": "Candidates diverge on how far to go beyond harm reduction: whether to decriminalise personal possession of all drugs, establish a regulated safe supply, or pursue full legalisation of certain substances. The toxic drug crisis disproportionately affects the NDP's traditional constituencies and the policy responses range from expanded harm reduction services to structural decriminalisation.",
+    "informationGain": 0.4,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Adopt a harm reduction approach to substance abuse and permit the use of marijuana for medicinal purposes",
+          "Decriminalize marijuana possession with the goal of removing its production and distribution from the control of organized crime",
+          "Make mental health and substance use healthcare services available to everyone in Canada through the universal, public healthcare system"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "immigration-levels-refugee-policy",
+    "problem": "Immigration levels and refugee protection",
+    "context": "Political pressure to reduce immigration numbers is high across the spectrum. Candidates differ on the appropriate intake levels, the balance between economic immigrants and refugees, pathways to permanency for people already in Canada on temporary status, and how to respond to the politics of anti-immigration sentiment without abandoning NDP values.",
+    "informationGain": 0.4,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Set an annual immigration level of 1% of the population to meet workforce needs and family reunification requests",
+          "Promote the reunification of families as the main priority of Canadian immigration policy",
+          "Eliminate application and landing fees"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Build a single-tier immigration system based on permanent resident status for all and equal rights",
+          "Be super welcoming to progressive people who want to flee American fascism and come to Canada"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "childcare-defence-expansion",
+    "problem": "Defending and expanding $10/day childcare",
+    "context": "The $10/day national childcare system is an NDP-driven policy achievement that a Conservative government could roll back. Candidates differ on how to entrench it — through legislation, funding guarantees, or constitutional mechanisms — and on how to expand it, including eliminating waitlists, extending hours, improving wages for childcare workers, and ensuring culturally appropriate care.",
+    "informationGain": 0.4,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Establish a law to protect childcare by enshrining it in legislation, through a Canadian Early Childhood Learning and Care Act — to be a cornerstone of Canada, like the Canada Health Act",
+          "Ensure federal funding provides high-quality, accessible, affordable, non-profit universal services"
+        ]
+      },
+      {
+        "candidateId": "lewis",
+        "summary": [
+          "Double the number of high-quality childcare spaces in the public and non-profit sectors",
+          "Rapidly expand the number of people working as nurses, personal support workers, in childcare, and other essential carework roles by streamlining foreign credential recognition, increasing wages and benefits, and making post-secondary education tuition-free",
+          "Improve access to culturally-appropriate childcare"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "criminal-justice-police-reform",
+    "problem": "Criminal justice and police reform",
+    "context": "Candidates differ on the scope of criminal justice reform: decarceration, dismantling or reforming the RCMP, addressing systemic racism in policing and the courts, and approaches to public safety that do not rely on increased policing. This includes how to respond to Indigenous over-incarceration and the ongoing crises in federal prisons.",
+    "informationGain": 0.2,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "End racial profiling and cancel measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens",
+          "Prohibit any reinstatement of the death penalty",
+          "Stop the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quebec-western-canada-strategy",
+    "problem": "Building support in Quebec and Western Canada",
+    "context": "The NDP has historically struggled in Quebec and has seen its Prairie base erode significantly. Candidates differ on whether to invest in rebuilding in Quebec (including positions on asymmetrical federalism and language rights) versus consolidating in BC and Ontario, and on whether Western Canadian resource communities are winnable constituencies or ideological opponents.",
+    "informationGain": 0.2,
+    "bundles": [
+      {
+        "candidateId": "johnston",
+        "summary": [
+          "Affirm asymmetrical federalism, recognize Quebec's need for appropriate tools to meet its unique challenges, and recognize that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction"
         ]
       }
     ]

@@ -5,110 +5,156 @@
     {
       "label": "National rent cap",
       "stance": "supports",
-      "evidence": ["A national cap on rent increases to give power back to renters and make life more affordable by putting an end to outrageous rent hikes."],
+      "evidence": [
+        "A national cap on rent increases to give power back to renters and make life more affordable by putting an end to outrageous rent hikes."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "New tenant protections enshrined in law",
+      "stance": "supports",
+      "evidence": [
+        "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Protections against renovictions and displacement",
       "stance": "supports",
-      "evidence": ["We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."],
+      "evidence": [
+        "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Access to legal services for tenants",
+      "label": "Legal services access for tenants",
       "stance": "supports",
-      "evidence": ["We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."],
+      "evidence": [
+        "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Support for tenant organizing",
       "stance": "supports",
-      "evidence": ["support tenant organizing so renters can defend their rights"],
+      "evidence": [
+        "support tenant organizing so renters can defend their rights"
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Taxing corporate landlords",
       "stance": "supports",
-      "evidence": ["It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."],
+      "evidence": [
+        "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Taxing real estate investment properties",
+      "label": "Taxing investment properties",
       "stance": "supports",
-      "evidence": ["fairly tax investment properties that are driving up costs for renters and homeowners"],
+      "evidence": [
+        "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Federal Housing Secretariat",
       "stance": "supports",
-      "evidence": ["We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever and ensure Ottawa works with other levels of government to treat home-building like the nation-building project it is."],
+      "evidence": [
+        "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever and ensure Ottawa works with other levels of government to treat home-building like the nation-building project it is."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Public builder for social, co-op, non-profit, and supportive housing",
+      "label": "Public builder to deliver one million social, co-op, non-profit, and supportive homes",
       "stance": "supports",
-      "evidence": ["A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years."],
-      "explicitness": "explicit"
-    },
-    {
-      "label": "One million public homes in five years",
-      "stance": "supports",
-      "evidence": ["A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years."],
+      "evidence": [
+        "A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Investment in community commons (childcare, libraries, rec centres)",
       "stance": "supports",
-      "evidence": ["Coupled with investment in community commons, that include childcare, libraries and rec centres where people can congregate and thrive."],
+      "evidence": [
+        "Coupled with investment in community commons, that include childcare, libraries and rec centres where people can congregate and thrive."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Coordinated plan to end homelessness across all levels of government",
       "stance": "supports",
-      "evidence": ["A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities."],
+      "evidence": [
+        "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Priority on preventing youth homelessness",
       "stance": "supports",
-      "evidence": ["with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities"],
+      "evidence": [
+        "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness and addressing the disproportionate impact of homelessness on marginalized communities."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Supportive housing with wraparound services",
       "stance": "supports",
-      "evidence": ["We will ensure that supportive housing with wraparound services is a priority and informed by a practitioner-led advisory council."],
+      "evidence": [
+        "We will ensure that supportive housing with wraparound services is a priority and informed by a practitioner-led advisory council."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "Practitioner-led advisory council for supportive housing",
       "stance": "supports",
-      "evidence": ["informed by a practitioner-led advisory council"],
+      "evidence": [
+        "We will ensure that supportive housing with wraparound services is a priority and informed by a practitioner-led advisory council."
+      ],
       "explicitness": "explicit"
     },
     {
       "label": "For Indigenous, By Indigenous Housing Strategy",
       "stance": "supports",
-      "evidence": ["We will work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects."],
+      "evidence": [
+        "We will work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Treating housing as a human right rather than a speculative asset",
+      "label": "Housing as a human right",
       "stance": "supports",
-      "evidence": ["We can restore housing as a human right for everyone, not a get-rich-quick scheme for speculators."],
+      "evidence": [
+        "We can restore housing as a human right for everyone, not a get-rich-quick scheme for speculators."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Opposition to housing speculation by corporate landlords and real estate investors",
+      "label": "Opposition to housing speculation and speculative investment",
       "stance": "opposes",
-      "evidence": ["While corporate landlords and real estate investors profit from speculation, working class Canadians are forced to choose between paying the rent, buying groceries, and filling prescriptions."],
-      "explicitness": "implied"
+      "evidence": [
+        "We can restore housing as a human right for everyone, not a get-rich-quick scheme for speculators.",
+        "While corporate landlords and real estate investors profit from speculation, working class Canadians are forced to choose between paying the rent, buying groceries, and filling prescriptions."
+      ],
+      "explicitness": "explicit"
     },
     {
-      "label": "Closing the Indigenous housing gap",
+      "label": "Federal coordination with other levels of government on housing",
       "stance": "supports",
-      "evidence": ["the federal government has abjectly failed in its responsibility to close the housing gap between Indigenous and non-Indigenous communities"],
-      "explicitness": "implied"
+      "evidence": [
+        "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever and ensure Ottawa works with other levels of government to treat home-building like the nation-building project it is."
+      ],
+      "explicitness": "explicit"
+    },
+    {
+      "label": "Closing the housing gap between Indigenous and non-Indigenous communities",
+      "stance": "supports",
+      "evidence": [
+        "the federal government has abjectly failed in its responsibility to close the housing gap between Indigenous and non-Indigenous communities.",
+        "Real reconciliation means ensuring that Indigenous communities have safe, affordable, and dignified housing."
+      ],
+      "explicitness": "explicit"
     }
   ]
 }

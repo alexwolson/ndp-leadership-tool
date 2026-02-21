@@ -2,58 +2,119 @@
   "issues": [
     {
       "id": "housing-supply-mechanism",
-      "problem": "How to fix housing affordability",
-      "context": "Every candidate agrees housing is unaffordable, but they differ sharply on the primary mechanism: some prioritize banning or taxing corporate landlords and speculators, others centre a new public builder at massive scale, and others frame the crisis as requiring an emergency declaration to unlock federal coordination powers."
+      "problem": "How to build affordable housing",
+      "context": "All candidates agree more affordable housing is needed, but differ sharply on the mechanism: Lewis proposes a federal public builder to deliver one million social and co-op homes; Ashton prioritises tripling non-market construction and land acquisition; McPherson would declare a National Housing Emergency to unlock federal powers; Johnston emphasises partnership with social and co-op providers; McQuail calls for redesigning the housing system around communal and sustainable arrangements."
     },
     {
-      "id": "fossil-fuel-transition-pace",
-      "problem": "Speed and scope of fossil fuel phaseout",
-      "context": "Candidates diverge on whether to approve new pipelines and LNG infrastructure during the transition. Some call for an immediate halt to all new fossil fuel approvals, while others focus on ending subsidies and supporting worker transitions without ruling out new projects."
+      "id": "tenant-protection-rent-control",
+      "problem": "Protecting renters from rent hikes",
+      "context": "Candidates diverge on how to restrain rents and protect tenants: Ashton calls for legislated national rent control and banning corporate landlords from buying affordable buildings; Lewis proposes a national rent cap and taxing corporate landlords and investment properties; McPherson focuses on ending corporate control of housing and stopping profiteering; Johnston's platform is less specific on rent-side intervention and emphasises social housing supply instead."
     },
     {
-      "id": "worker-power-mechanisms",
-      "problem": "Strengthening workers vs. employers",
-      "context": "While all candidates support unions, they differ on the specific mechanisms: proposals range from sectoral bargaining and worker seats on corporate boards, to a National Worker Ownership Fund giving employees the right to buy their workplaces, to reforming the Bank of Canada's mandate to target full employment."
+      "id": "climate-transition-strategy",
+      "problem": "Decarbonising the economy and managing fossil fuel phase-out",
+      "context": "Candidates differ on the pace, mechanism, and framing of the climate transition: Lewis centres a Canadian Green New Deal with 2% of GDP investment, a moratorium on all new pipeline and LNG approvals, and a coast-to-coast clean energy grid; McPherson frames climate action as inseparable from job creation through clean manufacturing and critical minerals, with commitments to exceed Paris targets; Johnston supports binding GHG targets, a revenue-generating carbon market, and halting nuclear expansion; McQuail rejects the growth model entirely in favour of ecosystem regeneration; Ashton treats climate as a jobs programme but is less specific on fossil fuel phase-out timelines."
     },
     {
-      "id": "public-ownership-expansion",
-      "problem": "Role of public enterprise in the economy",
-      "context": "Candidates split on whether to create new public enterprises to compete with corporate monopolies — including public grocery stores, telecom providers, and a pharmaceutical manufacturer — versus focusing public investment on housing and infrastructure without new Crown corporations in consumer markets."
+      "id": "labour-rights-union-power",
+      "problem": "Strengthening workers' bargaining power",
+      "context": "Candidates agree on supporting unions but differ on the structural mechanisms: Ashton's signature proposal combines one-step certification, sectoral bargaining, mandatory worker seats on corporate boards, and repealing section 107 to restore the right to strike; Lewis proposes Right of First Refusal legislation and a National Worker Ownership Fund enabling worker buyouts of businesses; Johnston emphasises a $20/hr minimum wage, a scab-labour ban, and collective bargaining rights; McPherson focuses on protecting union democracy from employer interference."
     },
     {
-      "id": "wealth-and-tax-policy",
-      "problem": "Taxing the wealthy and corporations",
-      "context": "All candidates favour higher taxes on the rich, but differ on the instruments: options include a progressive wealth tax, an inheritance tax, treating capital gains as employment income, an 80% marginal income tax rate over $1 million, or a windfall profits tax on fossil fuel companies specifically."
+      "id": "public-ownership-market-competition",
+      "problem": "Role of public ownership in essential sectors",
+      "context": "Candidates differ fundamentally on whether to compete with or supplant private sector dominance: Lewis proposes an expansive suite of public options — public grocery stores, a network of public telecom providers, postal banking, and a public pharmaceutical manufacturer — as direct alternatives to oligopolies; Johnston supports postal banking, a Crown pharmaceutical corporation, and opposes all PPPs; Ashton favours conditional public subsidies and investment rather than new Crown ownership; McPherson takes a more pragmatic mixed approach; McQuail prefers small-scale community-led models over large state enterprises."
     },
     {
-      "id": "migrant-worker-rights",
-      "problem": "Migrant workers and immigration system",
-      "context": "Candidates differ on the right framework for migrant labour: some call for repealing the Temporary Foreign Worker Program and replacing it with open permits and a path to permanency, while others advocate for a single-tier immigration system based on permanent residency, and others set numerical targets for annual immigration levels."
+      "id": "wealth-and-corporate-taxation",
+      "problem": "Taxing wealth and corporate profits",
+      "context": "Candidates propose different tax architectures: Lewis proposes a tiered wealth tax (1–3% on the top 1%), treating capital gains as employment income, and an inheritance tax on estates over $5 million; Johnston proposes an 80% marginal rate on income over $1 million, a 1% ultra-wealth tax on fortunes over $20 million, and restoring the corporate tax rate to 18%; McQuail proposes a progressive wealth tax and closing loopholes; Ashton focuses on Bank of Canada mandate reform and conditional corporate subsidies rather than structural tax changes; McPherson is less specific on tax mechanisms."
     },
     {
-      "id": "climate-theory-of-change",
-      "problem": "Theory of change on climate",
-      "context": "Candidates disagree on the overarching climate strategy: a Green New Deal framing that links climate and economic crises with massive GDP-level public investment, a carbon market with binding targets, a jobs-first green economy built on worker transitions, or a community-scale, anti-growth regenerative approach."
+      "id": "fossil-fuel-sector-future",
+      "problem": "Future of oil, gas, and fossil fuel industries",
+      "context": "Candidates diverge on whether and how to wind down fossil fuel production: Lewis commits to no new federal approvals for pipelines, offshore oil, or LNG terminals, and a windfall profits tax on oil and gas exports to the US; Johnston would rescind all fossil fuel subsidies and discourages bulk exports of unprocessed fossil fuels; McPherson emphasises ending subsidies and aligning with Paris commitments without explicit production moratoria; Ashton acknowledges the climate crisis and supports clean energy investment but is not explicit on new fossil fuel project approvals; McQuail calls for renewable energy over resource depletion as a general principle."
     },
     {
-      "id": "ai-and-technology-regulation",
-      "problem": "Governing AI and automation",
-      "context": "Candidates diverge on how aggressively to regulate artificial intelligence: some call for pausing AI data centre expansion and a humans-first AI policy to protect jobs, others emphasize employer accountability and union consent before AI deployment, and others frame AI primarily as a threat to planet and workers to be subordinated to public interest."
+      "id": "migrant-worker-rights-immigration",
+      "problem": "Rights of migrant and temporary foreign workers",
+      "context": "Candidates differ on how to reform the Temporary Foreign Worker Programme and the immigration system: Ashton would repeal and replace the TFWP with open work permits, a path to permanency, union oversight of labour market assessments, and equal pay requirements; Lewis would abolish exploitative work permit restrictions and replace the current system with a single-tier permanent resident system for all; Johnston would prioritise permanent immigration over temporary worker programmes and implement a regularisation programme with a moratorium on deportations; McPherson's platform is less detailed on this issue."
     },
     {
-      "id": "healthcare-expansion-scope",
-      "problem": "Expanding universal healthcare coverage",
-      "context": "All candidates support expanding medicare beyond hospital and doctor care, but differ on scope and mechanism: some propose truly universal head-to-toe coverage including vision, hearing, mental health, dental, and pharmacare under the Canada Health Act, while others prioritize a phased or cooperative approach with provinces."
+      "id": "guaranteed-employment-income-floor",
+      "problem": "Guaranteeing jobs or income for all Canadians",
+      "context": "Candidates differ between a jobs-based and income-based approach to ensuring economic security: Ashton proposes an explicit federal job guarantee ensuring every willing worker can find a union-backed job in housing, care, or environmental work; McPherson's youth job guarantee provides career pathways and year-round placements specifically for young Canadians; Lewis proposes both 1 million green jobs and a national framework for a guaranteed liveable basic income; McQuail explicitly supports a Universal Basic Income; Johnston focuses on poverty elimination through income security and EI reform rather than a job guarantee."
     },
     {
-      "id": "electoral-reform-and-cooperation",
-      "problem": "Electoral reform and inter-party strategy",
-      "context": "Candidates diverge on both the urgency of electoral reform and what to do in the meantime: some explicitly call for proportional representation and strategic cooperation with the Greens and Bloc until reform passes, while others support PR as a long-term goal without endorsing inter-party electoral deals."
+      "id": "electoral-democratic-reform",
+      "problem": "Reforming Canada's electoral and democratic systems",
+      "context": "Candidates differ on the urgency and scope of democratic reform: Johnston supports mixed member proportional representation, abolishing the Senate, and lowering the voting age to 16; McQuail supports proportional representation and proposes strategic electoral cooperation with the Greens and Bloc until PR is achieved; Ashton supports electoral reform and PR but treats it as one issue among many rather than a structural priority; McPherson focuses on internal NDP democratic reform — shifting power to grassroots EDAs and rank-and-file members — rather than constitutional or electoral change; Lewis is less vocal on this topic."
     },
     {
-      "id": "ndp-party-rebuilding",
-      "problem": "How to rebuild the NDP",
-      "context": "Candidates offer distinct theories of party renewal: some emphasize shifting power and resources to grassroots Electoral District Associations and deepening ties with unions, others focus on re-democratizing the party's internal structures and returning to a class-based identity, and others prioritize broadening the coalition to include marginalized communities not currently reached."
+      "id": "healthcare-expansion-delivery",
+      "problem": "Expanding and defending public healthcare",
+      "context": "While all candidates support expanding healthcare coverage, they differ on delivery mechanisms and scope: Lewis would bring pharmacare, dental, vision, hearing, and mental health under the public system, and would remove profit from long-term care by regulating it under the Canada Health Act; Johnston supports expanding public healthcare to include dental, pharmacare, auditory, vision and mental health, and would build publicly owned long-term care homes; McQuail supports expanding to include dental, pharmacare, and mental health; McPherson commits to defending public healthcare but focuses more on structural reforms; candidates differ on whether to enshrine new coverage in legislation or deliver it through federal-provincial agreements."
+    },
+    {
+      "id": "economic-growth-model",
+      "problem": "Whether to pursue growth or redesign the economy",
+      "context": "A deep divergence exists on whether economic growth is the right goal: McQuail explicitly rejects infinite growth and calls for redesigning the economy to fit within planetary carrying capacity, prioritising small-scale community-led projects; Lewis's Green New Deal is explicitly jobs-focused and growth-positive but redirects investment toward green sectors; Ashton's federal job guarantee and Bank of Canada mandate change are premised on maximising employment and economic activity; McPherson frames green investment as compatible with conventional job creation; this frames a genuine difference in theory of change between degrowth and green growth approaches."
+    }
+    ,
+    {
+      "id": "us-tariffs-economic-sovereignty",
+      "problem": "Responding to US tariffs and economic pressure",
+      "context": "With the Trump administration imposing tariffs and making provocative statements about Canadian sovereignty, candidates are likely to differ on the appropriate economic and diplomatic response — ranging from targeted counter-tariffs and industrial policy to diversifying trade relationships and building domestic supply chains."
+    },
+    {
+      "id": "palestine-foreign-policy",
+      "problem": "Palestine, Gaza, and foreign policy principles",
+      "context": "The ongoing conflict in Gaza has created real dividing lines among NDP candidates. Some have explicitly used the word 'genocide' and called for arms embargoes on Israel; others have taken more cautious positions. More broadly, candidates differ on Canada's international posture — arms sales, trade agreements, and the conditions under which military action should be supported."
+    },
+    {
+      "id": "party-renewal-electoral-strategy",
+      "problem": "NDP renewal and path to government",
+      "context": "After a difficult electoral period, candidates differ on how to rebuild the party — through grassroots organising and membership growth, through closer ties with the labour movement, through cooperation with other progressive parties (Greens), or through competing hard for centrist voters. This includes differences on whether the NDP's goal is to form government, hold the balance of power, or be a principled opposition."
+    },
+    {
+      "id": "pharmacare-dental-implementation",
+      "problem": "Implementing pharmacare and dental care",
+      "context": "The NDP's supply-and-confidence agreement with the Liberals produced pharmacare and dental care legislation, but full implementation remains incomplete. Candidates differ on how fast to move, how comprehensive coverage should be, whether to deliver through federal-provincial agreements or a standalone federal program, and how to defend these programs against future Conservative rollback."
+    },
+    {
+      "id": "nato-defence-spending",
+      "problem": "Military spending and NATO obligations",
+      "context": "Canada faces sustained pressure from NATO allies to reach the 2% of GDP defence spending target. Candidates are likely to diverge sharply: some may resist military spending increases in favour of redirecting funds to social programs; others may accept some increase while specifying what it should be spent on (e.g. peacekeeping over combat); Johnston's platform explicitly opposes militarisation of development aid and prioritises UN-sanctioned peacekeeping."
+    },
+    {
+      "id": "drug-policy-harm-reduction",
+      "problem": "Drug policy and safe supply",
+      "context": "Candidates diverge on how far to go beyond harm reduction: whether to decriminalise personal possession of all drugs, establish a regulated safe supply, or pursue full legalisation of certain substances. The toxic drug crisis disproportionately affects the NDP's traditional constituencies and the policy responses range from expanded harm reduction services to structural decriminalisation."
+    },
+    {
+      "id": "immigration-levels-refugee-policy",
+      "problem": "Immigration levels and refugee protection",
+      "context": "Political pressure to reduce immigration numbers is high across the spectrum. Candidates differ on the appropriate intake levels, the balance between economic immigrants and refugees, pathways to permanency for people already in Canada on temporary status, and how to respond to the politics of anti-immigration sentiment without abandoning NDP values."
+    },
+    {
+      "id": "criminal-justice-police-reform",
+      "problem": "Criminal justice and police reform",
+      "context": "Candidates differ on the scope of criminal justice reform: decarceration, dismantling or reforming the RCMP, addressing systemic racism in policing and the courts, and approaches to public safety that do not rely on increased policing. This includes how to respond to Indigenous over-incarceration and the ongoing crises in federal prisons."
+    },
+    {
+      "id": "childcare-defence-expansion",
+      "problem": "Defending and expanding $10/day childcare",
+      "context": "The $10/day national childcare system is an NDP-driven policy achievement that a Conservative government could roll back. Candidates differ on how to entrench it — through legislation, funding guarantees, or constitutional mechanisms — and on how to expand it, including eliminating waitlists, extending hours, improving wages for childcare workers, and ensuring culturally appropriate care."
+    },
+    {
+      "id": "ai-governance-digital-rights",
+      "problem": "AI regulation and digital rights",
+      "context": "Rapid AI deployment is displacing workers, concentrating data power in few corporations, and raising accountability questions in public services. Candidates differ on whether to pause AI data centre expansion, mandate human oversight in public services, require transparency and consent in workplace AI use, and protect creative workers — versus taking a more permissive approach that seeks to capture economic benefits of AI for Canadians."
+    },
+    {
+      "id": "quebec-western-canada-strategy",
+      "problem": "Building support in Quebec and Western Canada",
+      "context": "The NDP has historically struggled in Quebec and has seen its Prairie base erode significantly. Candidates differ on whether to invest in rebuilding in Quebec (including positions on asymmetrical federalism and language rights) versus consolidating in BC and Ontario, and on whether Western Canadian resource communities are winnable constituencies or ideological opponents."
     }
   ]
 }

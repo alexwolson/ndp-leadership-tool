@@ -3,11 +3,11 @@
   "candidateId": "ashton",
   "topics": [
     {
-      "label": "Federal job guarantee",
+      "label": "Federal job guarantee program",
       "stance": "supports",
       "evidence": [
-        "It's a national commitment that everyone who wants to work can count on a good job with fair wages, safe conditions, dignity on the job, and a union to back them up.",
-        "If you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities. No more being cast aside because the \"market\" says you don't fit."
+        "Rob Ashton's Good Jobs Promise is a commitment to turn that around, to put power and prosperity back in the hands of the people who make this country run. It's a national commitment that everyone who wants to work can count on a good job with fair wages, safe conditions, dignity on the job, and a union to back them up.",
+        "A job for everyone who wants one.\nIf you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities. No more being cast aside because the \"market\" says you don't fit."
       ],
       "explicitness": "explicit"
     },
@@ -20,10 +20,10 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Raising wage floors for workers",
+      "label": "Raising the minimum wage floor",
       "stance": "supports",
       "evidence": [
-        "We'll raise the floor for everyone. These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse."
+        "Fair wages, strong standards.\nWe'll raise the floor for everyone."
       ],
       "explicitness": "explicit"
     },
@@ -52,15 +52,15 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Conditions on public subsidies to corporations (job protection requirements)",
+      "label": "Conditional public subsidies — job and worker protections required",
       "stance": "supports",
       "evidence": [
-        "Every public dollar will come with strings attached. If a corporation takes public money, it must protect Canadian jobs and treat workers with respect. No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
+        "No more corporate free rides.\nEvery public dollar will come with strings attached. If a corporation takes public money, it must protect Canadian jobs and treat workers with respect. No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Ending corporate subsidies without worker protections",
+      "label": "Opposing corporate subsidies without worker protections",
       "stance": "opposes",
       "evidence": [
         "No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
@@ -68,27 +68,35 @@
       "explicitness": "explicit"
     },
     {
-      "label": "Expanding the Bank of Canada mandate to include full employment",
+      "label": "Expanding Bank of Canada mandate to include full employment",
       "stance": "supports",
       "evidence": [
-        "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job — because an economy that serves capital instead of people is a broken one."
+        "A Central Bank that works for people.\nThe Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job — because an economy that serves capital instead of people is a broken one."
       ],
       "explicitness": "explicit"
     },
     {
-      "label": "Sole inflation-targeting mandate for the Bank of Canada",
+      "label": "Prioritizing inflation control as the sole Bank of Canada mandate",
       "stance": "opposes",
       "evidence": [
         "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job — because an economy that serves capital instead of people is a broken one."
       ],
+      "explicitness": "implied"
+    },
+    {
+      "label": "Public employment in environmental restoration",
+      "stance": "supports",
+      "evidence": [
+        "If you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities.",
+        "These are jobs that serve the public good: building homes, maintaining infrastructure, caring for people, restoring the environment, and protecting the future we share."
+      ],
       "explicitness": "explicit"
     },
     {
-      "label": "Public investment in environmental restoration as job creation",
+      "label": "Public employment in care work",
       "stance": "supports",
       "evidence": [
-        "These are jobs that serve the public good: building homes, maintaining infrastructure, caring for people, restoring the environment, and protecting the future we share.",
-        "If you're ready to work, there will be a place for you — building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities."
+        "These are jobs that serve the public good: building homes, maintaining infrastructure, caring for people, restoring the environment, and protecting the future we share."
       ],
       "explicitness": "explicit"
     }
