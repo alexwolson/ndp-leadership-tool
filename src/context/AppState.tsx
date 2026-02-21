@@ -3,9 +3,11 @@ import { createContext, useContext, useReducer } from 'react'
 import type { ReactNode } from 'react'
 import type { Screen, IssueAnswer, ComparisonResult } from '../types'
 import type { SortState } from '../lib/sort'
+import type { Depth } from '../lib/filter-issues'
 
 type State = {
   screen: Screen
+  depth: Depth
   issueAnswers: Record<string, IssueAnswer>
   alignmentScores: Record<string, number>       // set after compass phase
   sortState: SortState | null                    // null until pairwise phase begins
@@ -20,10 +22,12 @@ type Action =
   | { type: 'INIT_SORT'; sortState: SortState }
   | { type: 'RECORD_COMPARISON'; result: ComparisonResult; nextSortState: SortState }
   | { type: 'TOGGLE_EXCLUDED'; candidateId: string }
+  | { type: 'SELECT_DEPTH'; depth: Depth }
   | { type: 'RESET' }
 
 const initialState: State = {
   screen: 'landing',
+  depth: 'standard',
   issueAnswers: {},
   alignmentScores: {},
   sortState: null,
@@ -54,6 +58,8 @@ function reducer(state: State, action: Action): State {
           ? state.excluded.filter(id => id !== action.candidateId)
           : [...state.excluded, action.candidateId],
       }
+    case 'SELECT_DEPTH':
+      return { ...state, depth: action.depth }
     case 'RESET':
       return initialState
     default:
