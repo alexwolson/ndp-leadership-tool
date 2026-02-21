@@ -154,7 +154,21 @@ export default function PairwiseCard() {
               {relevantIssues.length === 0 ? (
                 <p className="text-sm text-gray-400 italic">No shared issues found.</p>
               ) : (
-                relevantIssues.map(i => renderIssueRow(i.id))
+                <>
+                  {evaluatedIssues.map(i => renderIssueRow(i.id))}
+
+                  {unevaluatedIssues.length > 0 && (
+                    <>
+                      <button
+                        onClick={() => setShowUnevaluated(v => !v)}
+                        className="w-full text-left text-xs text-gray-400 hover:text-gray-600 py-3 transition-colors"
+                      >
+                        {showUnevaluated ? 'Hide ▴' : 'Show all issues ▸'}
+                      </button>
+                      {showUnevaluated && unevaluatedIssues.map(i => renderIssueRow(i.id))}
+                    </>
+                  )}
+                </>
               )}
             </div>
           </div>
