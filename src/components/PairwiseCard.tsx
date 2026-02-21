@@ -58,6 +58,14 @@ export default function PairwiseCard() {
     if (!issue) return null
     const bundleA = issue.bundles.find(b => b.candidateId === comparison!.a)
     const bundleB = issue.bundles.find(b => b.candidateId === comparison!.b)
+    const compassRanking = issueAnswers[issueId]?.ranking ?? null
+    let preferredId: string | null = null
+    if (compassRanking) {
+      const idxA = compassRanking.indexOf(comparison!.a)
+      const idxB = compassRanking.indexOf(comparison!.b)
+      if (idxA !== -1 && (idxB === -1 || idxA < idxB)) preferredId = comparison!.a
+      else if (idxB !== -1) preferredId = comparison!.b
+    }
 
     return (
       <div key={issueId} className="border-b border-gray-100 last:border-0 py-4">
@@ -69,6 +77,9 @@ export default function PairwiseCard() {
             <p className="text-xs font-medium text-orange-700 mb-1">
               {candA.name.split(' ')[0]}
             </p>
+            {preferredId === comparison!.a && (
+              <p className="text-xs text-orange-600 font-medium mb-1">★ your pick</p>
+            )}
             <ul className="space-y-1">
               {bundleA?.summary.map((point, i) => (
                 <li key={i} className="text-xs text-gray-700 leading-snug">
@@ -81,6 +92,9 @@ export default function PairwiseCard() {
             <p className="text-xs font-medium text-orange-700 mb-1">
               {candB.name.split(' ')[0]}
             </p>
+            {preferredId === comparison!.b && (
+              <p className="text-xs text-orange-600 font-medium mb-1">★ your pick</p>
+            )}
             <ul className="space-y-1">
               {bundleB?.summary.map((point, i) => (
                 <li key={i} className="text-xs text-gray-700 leading-snug">
