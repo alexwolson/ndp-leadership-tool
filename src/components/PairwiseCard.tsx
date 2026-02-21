@@ -1,5 +1,5 @@
 // src/components/PairwiseCard.tsx
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { issues } from '../data/issues'
 import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
@@ -17,15 +17,20 @@ export default function PairwiseCard() {
     }
   }, [sortState, dispatch])
 
-  if (!sortState) return null
+  const total = countTotalComparisons(candidates.length)
+  const done = comparisonHistory.length
+  const [showUnevaluated, setShowUnevaluated] = useState(false)
+  const comparison = sortState ? getNextComparison(sortState) : null
 
-  const comparison = getNextComparison(sortState)
+  useEffect(() => {
+    setShowUnevaluated(false)
+  }, [comparison?.a, comparison?.b])
+
+  if (!sortState) return null
   if (!comparison) return null
 
   const candA = candidates.find(c => c.id === comparison.a)!
   const candB = candidates.find(c => c.id === comparison.b)!
-  const total = countTotalComparisons(candidates.length)
-  const done = comparisonHistory.length
 
   // Issues where both candidates have an approach bundle — these are the relevant comparisons
   const relevantIssues = issues
