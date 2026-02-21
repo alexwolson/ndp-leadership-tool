@@ -60,7 +60,7 @@ export default function PairwiseCard() {
     const bundleB = issue.bundles.find(b => b.candidateId === comparison!.b)
     const compassRanking = issueAnswers[issueId]?.ranking ?? null
     let preferredId: string | null = null
-    if (compassRanking) {
+    if (compassRanking && compassRanking.length > 0) {
       const idxA = compassRanking.indexOf(comparison!.a)
       const idxB = compassRanking.indexOf(comparison!.b)
       if (idxA !== -1 && (idxB === -1 || idxA < idxB)) preferredId = comparison!.a
