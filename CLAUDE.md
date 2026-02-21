@@ -12,7 +12,7 @@ The pipeline extracts candidate policy positions from scraped source material an
 
 For each file in `data/candidates_raw/` (`.txt` and `.pdf`):
 1. Read `scripts/prompts/phase1-extract-topics.md`
-2. Substitute `{FILENAME}` with the filename and `{CANDIDATE_ID}` with the filename prefix before any `-` or `.`
+2. Copy the prompt verbatim — substitute ONLY `{FILENAME}` with the filename and `{CANDIDATE_ID}` with the filename prefix before any `-` or `.`, do not rewrite or paraphrase any other part
 3. Dispatch a general-purpose sub-agent with the substituted prompt
 4. Run all file agents in parallel using the Task tool
 
@@ -30,11 +30,11 @@ Edit `scripts/candidate-questions.json` — remove/rephrase/add issues as needed
 
 ### Phase 3a — Advocate (parallel, one agent per candidate)
 
-Candidates: all IDs derived from files in `data/candidates_raw/` (the filename prefix before any `-` or `.`). Candidate names: ashton → Rob Ashton, johnston → Svend Johnston, lewis → Avi Lewis, mcpherson → Lindsay McPherson, mcquail → Tony McQuail.
+Candidates: all IDs derived from files in `data/candidates_raw/` (the filename prefix before any `-` or `.`). Candidate names: ashton → Rob Ashton, johnston → Tanille Johnston, lewis → Avi Lewis, mcpherson → Heather McPherson, mcquail → Tony McQuail.
 
 For each candidate:
 1. Read `scripts/prompts/phase3a-advocate.md`
-2. Substitute `{CANDIDATE_ID}` and `{CANDIDATE_NAME}`
+2. Copy the prompt verbatim — substitute ONLY `{CANDIDATE_ID}` and `{CANDIDATE_NAME}`, do not rewrite or paraphrase any other part
 3. Dispatch a general-purpose sub-agent with the substituted prompt
 4. Run all candidate agents in parallel using the Task tool
 
@@ -46,7 +46,7 @@ Output: `scripts/candidate-positions-draft/<id>.json` per candidate — format: 
 
 For each candidate:
 1. Read `scripts/prompts/phase3b-lawyer.md`
-2. Substitute `{CANDIDATE_ID}`
+2. Copy the prompt verbatim — substitute ONLY `{CANDIDATE_ID}`, do not rewrite or paraphrase any other part
 3. Dispatch a general-purpose sub-agent with the substituted prompt
 4. Run all candidate agents in parallel using the Task tool
 
