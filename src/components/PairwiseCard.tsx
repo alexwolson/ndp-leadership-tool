@@ -44,6 +44,8 @@ export default function PairwiseCard() {
       if (impA !== impB) return impA - impB
       return b.informationGain - a.informationGain
     })
+  const evaluatedIssues = relevantIssues.filter(i => issueAnswers[i.id] !== undefined)
+  const unevaluatedIssues = relevantIssues.filter(i => issueAnswers[i.id] === undefined)
 
   function choose(winnerId: string) {
     const result = { a: comparison!.a, b: comparison!.b, winner: winnerId }
