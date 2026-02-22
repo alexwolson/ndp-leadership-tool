@@ -34,4 +34,4 @@ export type ComparisonResult = {
   winner: string // candidateId
 }
 
-export type Screen = 'landing' | 'compass' | 'pairwise' | 'ranking'
+export type Screen = 'landing' | 'compass-intro' | 'compass' | 'pairwise-intro' | 'pairwise' | 'ranking'
