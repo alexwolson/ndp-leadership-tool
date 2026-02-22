@@ -187,7 +187,7 @@ export default function IssueRanking() {
             >
               {canProceed
                 ? isLast
-                  ? 'See my results →'
+                  ? 'Continue to Pairwise Ranking →'
                   : 'Next →'
                 : 'Tap an approach to continue'}
             </button>
