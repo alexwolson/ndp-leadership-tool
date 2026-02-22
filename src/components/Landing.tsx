@@ -65,7 +65,7 @@ export default function Landing() {
 
         <div className="text-center">
           <button
-            onClick={() => dispatch({ type: 'GO_TO', screen: 'compass' })}
+            onClick={() => dispatch({ type: 'GO_TO', screen: 'compass-intro' })}
             className="bg-orange-600 hover:bg-orange-700 text-white font-semibold text-lg px-10 py-4 rounded-xl transition-colors"
           >
             Start the Compass →
