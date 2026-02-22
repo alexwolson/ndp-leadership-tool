@@ -24,7 +24,7 @@ export default function PairwiseIntro() {
         <div className="max-w-2xl mx-auto">
 
           {/* Annotated mock-up */}
-          <div className="bg-surface rounded-xl border border-stroke overflow-hidden mb-10 shadow-sm">
+          <div aria-hidden="true" className="bg-surface rounded-xl border border-stroke overflow-hidden mb-10 shadow-sm">
 
             {/* Mock candidate header */}
             <div className="grid grid-cols-2 divide-x divide-stroke bg-canvas">
