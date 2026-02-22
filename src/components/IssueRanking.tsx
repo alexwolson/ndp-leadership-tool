@@ -77,7 +77,7 @@ export default function IssueRanking() {
         .sort((a, b) => (scores[b.id] ?? 0) - (scores[a.id] ?? 0))
         .map(c => c.id)
       dispatch({ type: 'INIT_SORT', sortState: initSortState(ordered) })
-      dispatch({ type: 'GO_TO', screen: 'pairwise' })
+      dispatch({ type: 'GO_TO', screen: 'pairwise-intro' })
     } else {
       setCurrentIndex(i => i + 1)
     }
