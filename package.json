@@ -19,7 +19,8 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "roughjs": "^4.6.6"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.76.0",

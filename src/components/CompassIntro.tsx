@@ -1,5 +1,6 @@
 // src/components/CompassIntro.tsx
 import { useAppDispatch } from '../context/AppState'
+import { SketchCallout } from './SketchCallout'
 
 export default function CompassIntro() {
   const dispatch = useAppDispatch()
@@ -69,15 +70,19 @@ export default function CompassIntro() {
                   </ul>
                 </div>
               </div>
-              {/* Annotation: rank mechanic */}
-              <p className="text-xs text-muted text-center">
-                <span aria-hidden="true">↑</span> 1st tap = your top pick
-              </p>
+              {/* Annotation: rank mechanic — arrow points up at the "1" badge */}
+              <div className="flex justify-center pt-1">
+                <SketchCallout arrow="up" color="#C85200" rotate={-1.5}>
+                  1st tap = your top pick
+                </SketchCallout>
+              </div>
 
-              {/* Annotation below cards */}
-              <p className="text-xs text-muted text-center pt-1">
-                Tap a second card to add a 2nd choice · tap a selected card to deselect it
-              </p>
+              {/* Annotation: secondary tip */}
+              <div className="flex justify-center pb-1">
+                <SketchCallout color="#6E6580" rotate={0.8}>
+                  tap a 2nd card to rank it · tap again to deselect
+                </SketchCallout>
+              </div>
             </div>
           </div>
 

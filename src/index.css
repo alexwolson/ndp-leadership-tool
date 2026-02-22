@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Source Sans 3', system-ui, sans-serif;
+  --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
+
+  --color-canvas: #F5F1EB;
+  --color-surface: #FDFCF8;
+  --color-ink: #1F1A2E;
+  --color-prose: #2D2840;
+  --color-muted: #6E6580;
+  --color-stroke: #E6E0D6;
+  --color-ember: #C85200;
+  --color-ember-soft: #FEF0E4;
+  --color-ember-deep: #9A3D00;
+}
+
+@layer base {
+  body {
+    font-family: 'Source Sans 3', system-ui, sans-serif;
+    background-color: #F5F1EB;
+    color: #2D2840;
+  }
+}

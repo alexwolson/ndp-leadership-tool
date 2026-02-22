@@ -1,5 +1,6 @@
 // src/components/PairwiseIntro.tsx
 import { useAppDispatch } from '../context/AppState'
+import { SketchCallout } from './SketchCallout'
 
 export default function PairwiseIntro() {
   const dispatch = useAppDispatch()
@@ -53,10 +54,20 @@ export default function PairwiseIntro() {
                 <p className="text-xs font-semibold text-muted uppercase tracking-wide mb-3">
                   Housing affordability
                 </p>
+                {/* Annotation above left column — arrow points down toward the ★ badge */}
+                <div className="grid grid-cols-2 mb-2">
+                  <div className="flex justify-center">
+                    <SketchCallout arrow="down" color="#C85200" rotate={-1.5}>
+                      ★ = your Compass choice
+                    </SketchCallout>
+                  </div>
+                  <div />
+                </div>
+
                 <div className="grid grid-cols-2 gap-3">
 
                   {/* Side A — with "your pick" badge */}
-                  <div className="relative bg-canvas rounded-md p-3 border border-stroke">
+                  <div className="bg-canvas rounded-md p-3 border border-stroke">
                     <p className="text-xs font-semibold text-ember mb-1">Candidate A</p>
                     <p className="text-xs text-ember font-medium mb-1">★ your pick</p>
                     <ul className="space-y-1">
@@ -64,12 +75,6 @@ export default function PairwiseIntro() {
                         Reform zoning laws near transit to allow higher density.
                       </li>
                     </ul>
-                    {/* Annotation */}
-                    <div className="absolute -top-5 left-0 right-0 flex justify-center">
-                      <span className="text-xs text-muted font-medium bg-canvas border border-stroke rounded px-2 py-0.5 shadow-sm whitespace-nowrap">
-                        ★ = your Compass choice
-                      </span>
-                    </div>
                   </div>
 
                   {/* Side B */}
@@ -102,10 +107,12 @@ export default function PairwiseIntro() {
                   I prefer Candidate B
                 </button>
               </div>
-              {/* Annotation */}
-              <p className="text-xs text-muted text-center mt-2">
-                pick who you prefer overall — you'll do this for every pair
-              </p>
+              {/* Annotation: arrow points up toward the choice buttons */}
+              <div className="flex justify-center mt-3">
+                <SketchCallout arrow="up" color="#6E6580" rotate={1.2}>
+                  pick who you prefer overall — every pair
+                </SketchCallout>
+              </div>
             </div>
 
           </div>
