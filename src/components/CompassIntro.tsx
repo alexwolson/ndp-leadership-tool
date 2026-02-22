@@ -24,7 +24,7 @@ export default function CompassIntro() {
         <div className="max-w-2xl mx-auto">
 
           {/* Annotated mock-up */}
-          <div className="bg-surface rounded-xl border border-stroke overflow-hidden mb-10 shadow-sm">
+          <div aria-hidden="true" className="bg-surface rounded-xl border border-stroke overflow-hidden mb-10 shadow-sm">
 
             {/* Mock issue heading */}
             <div className="px-5 pt-5 pb-3 border-b border-stroke">
