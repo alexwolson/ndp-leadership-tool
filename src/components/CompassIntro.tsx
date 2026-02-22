@@ -37,7 +37,7 @@ export default function CompassIntro() {
             <div className="p-4 flex flex-col gap-3">
 
               {/* Mock card — unselected */}
-              <div className="w-full text-left p-4 rounded-xl border-2 border-stroke bg-surface">
+              <div className="w-full p-4 rounded-xl border-2 border-stroke bg-surface">
                 <div className="flex items-start gap-3">
                   <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold bg-stroke text-muted">
                     ·
@@ -55,7 +55,7 @@ export default function CompassIntro() {
 
               {/* Mock card — selected (rank 1) with annotation */}
               <div className="relative">
-                <div className="w-full text-left p-4 rounded-xl border-2 border-ember bg-ember-soft">
+                <div className="w-full p-4 rounded-xl border-2 border-ember bg-ember-soft">
                   <div className="flex items-start gap-3">
                     <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold bg-ember text-white">
                       1
@@ -76,7 +76,7 @@ export default function CompassIntro() {
                   <span className="text-xs text-muted font-medium bg-canvas border border-stroke rounded px-2 py-0.5 whitespace-nowrap shadow-sm">
                     1st tap = your top pick
                   </span>
-                  <span className="text-muted text-xs">←</span>
+                  <span className="text-muted text-xs" aria-hidden="true">←</span>
                 </div>
               </div>
 
