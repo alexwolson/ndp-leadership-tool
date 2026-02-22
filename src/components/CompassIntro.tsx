@@ -28,7 +28,7 @@ export default function CompassIntro() {
 
             {/* Mock issue heading */}
             <div className="px-5 pt-5 pb-3 border-b border-stroke">
-              <h2 className="font-serif text-lg font-bold text-prose">Housing affordability</h2>
+              <p className="font-serif text-lg font-bold text-prose">Housing affordability</p>
               <p className="text-xs text-muted mt-0.5">
                 Tap the approaches you find most compelling, in order of preference. Tap again to deselect.
               </p>
@@ -54,31 +54,25 @@ export default function CompassIntro() {
               </div>
 
               {/* Mock card — selected (rank 1) with annotation */}
-              <div className="relative">
-                <div className="w-full p-4 rounded-xl border-2 border-ember bg-ember-soft">
-                  <div className="flex items-start gap-3">
-                    <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold bg-ember text-white">
-                      1
-                    </div>
-                    <ul className="flex-1 space-y-1">
-                      <li className="text-sm text-prose leading-snug">
-                        Reform zoning laws to allow higher-density housing near transit hubs.
-                      </li>
-                      <li className="text-sm text-prose leading-snug">
-                        Expand co-op housing funding through a new federal lending program.
-                      </li>
-                    </ul>
+              <div className="w-full p-4 rounded-xl border-2 border-ember bg-ember-soft">
+                <div className="flex items-start gap-3">
+                  <div className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold bg-ember text-white">
+                    1
                   </div>
-                </div>
-
-                {/* Annotation: rank badge */}
-                <div className="absolute -right-2 top-2 flex items-center gap-1.5">
-                  <span className="text-xs text-muted font-medium bg-canvas border border-stroke rounded px-2 py-0.5 whitespace-nowrap shadow-sm">
-                    1st tap = your top pick
-                  </span>
-                  <span className="text-muted text-xs" aria-hidden="true">←</span>
+                  <ul className="flex-1 space-y-1">
+                    <li className="text-sm text-prose leading-snug">
+                      Reform zoning laws to allow higher-density housing near transit hubs.
+                    </li>
+                    <li className="text-sm text-prose leading-snug">
+                      Expand co-op housing funding through a new federal lending program.
+                    </li>
+                  </ul>
                 </div>
               </div>
+              {/* Annotation: rank mechanic */}
+              <p className="text-xs text-muted text-center">
+                <span aria-hidden="true">↑</span> 1st tap = your top pick
+              </p>
 
               {/* Annotation below cards */}
               <p className="text-xs text-muted text-center pt-1">
