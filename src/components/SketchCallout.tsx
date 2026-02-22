@@ -16,13 +16,15 @@ interface Props {
   color?: string
   /** CSS rotate degrees — slight tilt for the hand-drawn feel. */
   rotate?: number
+  /** Font size in px. Defaults to 16. */
+  fontSize?: number
 }
 
 const PX = 12    // horizontal padding inside the rough box
 const PY = 7     // vertical padding inside the rough box
 const ARROW_H = 22  // arrow stem height (px extension beyond the box edge)
 
-export function SketchCallout({ children, arrow = 'none', color = '#C85200', rotate = 0 }: Props) {
+export function SketchCallout({ children, arrow = 'none', color = '#C85200', rotate = 0, fontSize = 16 }: Props) {
   const wrapRef  = useRef<HTMLDivElement>(null)
   const textRef  = useRef<HTMLSpanElement>(null)
   const svgRef   = useRef<SVGSVGElement>(null)
@@ -101,9 +103,9 @@ export function SketchCallout({ children, arrow = 'none', color = '#C85200', rot
 
   useEffect(() => {
     // Wait for Caveat to load so offsetWidth reflects the handwriting font.
-    document.fonts.load("500 14px 'Caveat'").then(draw).catch(draw)
+    document.fonts.load(`500 ${fontSize}px 'Caveat'`).then(draw).catch(draw)
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [arrow, color, children])
+  }, [arrow, color, children, fontSize])
 
   return (
     <div
@@ -121,7 +123,7 @@ export function SketchCallout({ children, arrow = 'none', color = '#C85200', rot
         style={{
           fontFamily:  "'Caveat', cursive",
           fontWeight:  500,
-          fontSize:    '14px',
+          fontSize:    `${fontSize}px`,
           color,
           lineHeight:  '1.2',
           display:     'inline-block',

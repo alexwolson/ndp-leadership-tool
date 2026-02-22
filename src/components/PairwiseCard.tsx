@@ -4,6 +4,7 @@ import { issues } from '../data/issues'
 import { candidates } from '../data/candidates'
 import { useAppState, useAppDispatch } from '../context/AppState'
 import { getNextComparison, recordComparison, isComplete, countTotalComparisons } from '../lib/sort'
+import { SketchCallout } from './SketchCallout'
 
 const IMPORTANCE_ORDER: Record<string, number> = { high: 0, normal: 1, low: 2 }
 
@@ -68,39 +69,43 @@ export default function PairwiseCard() {
     }
 
     return (
-      <div key={issueId} className="border-b border-gray-100 last:border-0 py-4">
-        <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3">
+      <div key={issueId} className="border-b border-stroke last:border-0 py-4">
+        <p className="text-xs font-semibold text-muted uppercase tracking-wide mb-3">
           {issue.problem}
         </p>
         <div className="grid grid-cols-2 gap-3">
-          <div className="bg-orange-50 rounded-lg p-3">
-            <p className="text-xs font-medium text-orange-700 mb-1">
+          <div className="bg-canvas rounded-md p-3 border border-stroke">
+            <p className="text-xs font-semibold text-ember mb-1">
               {candA.name.split(' ')[0]}
             </p>
             {preferredId === comparison!.a && (
-              <p className="text-xs text-orange-600 font-medium mb-1">★ your pick</p>
+              <div className="mb-1">
+                <SketchCallout color="#C85200" rotate={-1} fontSize={14}>★ your pick</SketchCallout>
+              </div>
             )}
             <ul className="space-y-1">
               {bundleA?.summary.map((point, i) => (
-                <li key={i} className="text-xs text-gray-700 leading-snug">
+                <li key={i} className="text-xs text-prose leading-snug">
                   {point}
                 </li>
-              )) ?? <li className="text-xs text-gray-400 italic">No position stated</li>}
+              )) ?? <li className="text-xs text-muted italic">No position stated</li>}
             </ul>
           </div>
-          <div className="bg-orange-50 rounded-lg p-3">
-            <p className="text-xs font-medium text-orange-700 mb-1">
+          <div className="bg-canvas rounded-md p-3 border border-stroke">
+            <p className="text-xs font-semibold text-ember mb-1">
               {candB.name.split(' ')[0]}
             </p>
             {preferredId === comparison!.b && (
-              <p className="text-xs text-orange-600 font-medium mb-1">★ your pick</p>
+              <div className="mb-1">
+                <SketchCallout color="#C85200" rotate={-1} fontSize={14}>★ your pick</SketchCallout>
+              </div>
             )}
             <ul className="space-y-1">
               {bundleB?.summary.map((point, i) => (
-                <li key={i} className="text-xs text-gray-700 leading-snug">
+                <li key={i} className="text-xs text-prose leading-snug">
                   {point}
                 </li>
-              )) ?? <li className="text-xs text-gray-400 italic">No position stated</li>}
+              )) ?? <li className="text-xs text-muted italic">No position stated</li>}
             </ul>
           </div>
         </div>
@@ -109,16 +114,16 @@ export default function PairwiseCard() {
   }
 
   return (
-    <div className="min-h-screen bg-orange-50 flex flex-col">
+    <div className="min-h-screen bg-canvas flex flex-col">
       {/* Progress */}
-      <div className="bg-white border-b border-gray-200 px-6 py-4">
+      <div className="bg-surface border-b border-stroke px-6 py-4">
         <div className="max-w-2xl mx-auto flex items-center justify-between mb-2">
-          <span className="text-sm text-gray-500">Comparison {done + 1} of ~{total}</span>
-          <span className="text-sm text-gray-500">Pairwise Ranking</span>
+          <span className="text-sm text-muted">Comparison {done + 1} of ~{total}</span>
+          <span className="text-sm text-muted">Pairwise Ranking</span>
         </div>
-        <div className="max-w-2xl mx-auto bg-gray-200 rounded-full h-2">
+        <div className="max-w-2xl mx-auto bg-stroke rounded-full h-0.5">
           <div
-            className="bg-orange-600 h-2 rounded-full transition-all"
+            className="bg-ember h-0.5 rounded-full transition-all"
             style={{ width: `${(done / total) * 100}%` }}
           />
         </div>
@@ -126,33 +131,33 @@ export default function PairwiseCard() {
 
       <main className="flex-1 flex items-center justify-center px-6 py-8">
         <div className="max-w-2xl w-full">
-          <h2 className="text-lg font-semibold text-gray-700 text-center mb-6">
+          <h2 className="font-serif text-xl font-bold text-prose text-center mb-6">
             Who do you prefer?
           </h2>
 
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-6">
+          <div className="bg-surface rounded-xl border border-stroke overflow-hidden mb-6">
             {/* Candidate header */}
-            <div className="grid grid-cols-2 divide-x divide-gray-100 bg-orange-50">
+            <div className="grid grid-cols-2 divide-x divide-stroke bg-canvas">
               {[candA, candB].map(cand => (
                 <div key={cand.id} className="p-4 text-center">
                   <img
                     src={cand.photo}
                     alt={cand.name}
-                    className="w-16 h-16 rounded-full mx-auto mb-2 object-cover bg-gray-200"
+                    className="w-16 h-16 rounded-full mx-auto mb-2 object-cover bg-stroke"
                     onError={e => { (e.target as HTMLImageElement).src = '/candidates/placeholder.png' }}
                   />
-                  <p className="font-semibold text-gray-900">{cand.name}</p>
+                  <p className="font-semibold text-prose">{cand.name}</p>
                 </div>
               ))}
             </div>
 
             {/* Issue-by-issue approach comparison */}
             <div className="p-4">
-              <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3">
+              <p className="text-xs font-semibold text-muted uppercase tracking-wide mb-3">
                 Their approaches
               </p>
               {relevantIssues.length === 0 ? (
-                <p className="text-sm text-gray-400 italic">No shared issues found.</p>
+                <p className="text-sm text-muted italic">No shared issues found.</p>
               ) : (
                 <>
                   {evaluatedIssues.map(i => renderIssueRow(i.id))}
@@ -162,7 +167,7 @@ export default function PairwiseCard() {
                       <button
                         onClick={() => setShowUnevaluated(v => !v)}
                         aria-expanded={showUnevaluated}
-                        className="w-full text-left text-xs text-gray-400 hover:text-gray-600 py-3 transition-colors"
+                        className="w-full text-left text-xs text-muted hover:text-prose py-3 transition-colors"
                       >
                         {showUnevaluated ? <>Hide <span aria-hidden="true">▴</span></> : <>Show all issues <span aria-hidden="true">▸</span></>}
                       </button>
@@ -178,13 +183,13 @@ export default function PairwiseCard() {
           <div className="grid grid-cols-2 gap-4">
             <button
               onClick={() => choose(comparison.a)}
-              className="py-4 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-xl transition-colors"
+              className="py-4 bg-ember hover:bg-ember-deep text-white font-semibold rounded-lg transition-colors"
             >
               I prefer {candA.name.split(' ')[0]}
             </button>
             <button
               onClick={() => choose(comparison.b)}
-              className="py-4 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-xl transition-colors"
+              className="py-4 bg-ember hover:bg-ember-deep text-white font-semibold rounded-lg transition-colors"
             >
               I prefer {candB.name.split(' ')[0]}
             </button>
