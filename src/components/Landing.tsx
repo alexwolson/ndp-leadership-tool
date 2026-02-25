@@ -18,7 +18,7 @@ export default function Landing() {
     <div className="min-h-screen bg-canvas flex flex-col">
       <header className="bg-ink px-6 py-12 text-center">
         <h1 className="font-serif text-4xl font-bold text-surface leading-tight mb-3">
-          NDP Leadership Vote Compass
+          NDP Leadership Voting Tool
         </h1>
         <p className="text-surface/55 text-base max-w-2xl mx-auto leading-relaxed">
           Answer questions about the issues that matter to you, then compare candidates
@@ -55,8 +55,8 @@ export default function Landing() {
                 aria-pressed={depth === value}
                 onClick={() => dispatch({ type: 'SELECT_DEPTH', depth: value })}
                 className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${depth === value
-                    ? 'bg-ember border-ember text-white'
-                    : 'bg-surface border-stroke text-muted hover:border-muted'
+                  ? 'bg-ember border-ember text-white'
+                  : 'bg-surface border-stroke text-muted hover:border-muted'
                   }`}
               >
                 {label} &middot; {count}
@@ -67,10 +67,10 @@ export default function Landing() {
 
         <div className="text-center">
           <button
-            onClick={() => dispatch({ type: 'GO_TO', screen: 'compass-intro' })}
+            onClick={() => dispatch({ type: 'GO_TO', screen: 'issue-intro' })}
             className="bg-ember hover:bg-ember-deep text-white font-semibold text-lg px-10 py-4 rounded-xl transition-colors"
           >
-            Start the Compass →
+            Start the Issues Phase →
           </button>
           <p className="text-muted text-sm mt-4">
             {DEPTH_OPTIONS.find(o => o.value === depth)?.time ?? '~5 min'}. No data is stored — everything stays in your browser.

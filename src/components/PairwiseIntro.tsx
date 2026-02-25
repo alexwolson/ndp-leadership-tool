@@ -58,7 +58,7 @@ export default function PairwiseIntro() {
                 <div className="grid grid-cols-2 mb-2">
                   <div className="flex justify-center">
                     <SketchCallout arrow="down" color="#C85200" rotate={-1.5}>
-                      ★ = your Compass choice
+                      ★ = your Issues Phase choice
                     </SketchCallout>
                   </div>
                   <div />

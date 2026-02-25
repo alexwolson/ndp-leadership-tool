@@ -91,7 +91,7 @@ export default function IssueRanking() {
           <span className="text-sm text-muted">
             Issue {currentIndex + 1} of {issues.length}
           </span>
-          <span className="text-sm text-muted">Leadership Compass</span>
+          <span className="text-sm text-muted">Issues Phase</span>
         </div>
         <div className="max-w-2xl mx-auto bg-stroke rounded-full h-2">
           <div

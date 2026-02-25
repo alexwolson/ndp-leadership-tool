@@ -1,8 +1,8 @@
-// src/components/CompassIntro.tsx
+// src/components/IssueIntro.tsx
 import { useAppDispatch } from '../context/AppState'
 import { SketchCallout } from './SketchCallout'
 
-export default function CompassIntro() {
+export default function IssueIntro() {
   const dispatch = useAppDispatch()
 
   return (
@@ -13,7 +13,7 @@ export default function CompassIntro() {
             Phase 1 of 2
           </p>
           <h1 className="font-serif text-4xl font-bold text-surface leading-tight">
-            How the Compass works
+            How the Issues phase works
           </h1>
           <p className="text-surface/55 text-base mt-3 max-w-lg leading-relaxed">
             For each issue, rank the approaches you find most compelling.
@@ -89,10 +89,10 @@ export default function CompassIntro() {
           {/* CTA */}
           <div className="text-center">
             <button
-              onClick={() => dispatch({ type: 'GO_TO', screen: 'compass' })}
+              onClick={() => dispatch({ type: 'GO_TO', screen: 'issues' })}
               className="bg-ember hover:bg-ember-deep text-white font-semibold text-lg px-12 py-4 rounded-lg transition-colors"
             >
-              Start the Compass →
+              Start the Issues Phase →
             </button>
           </div>
 
