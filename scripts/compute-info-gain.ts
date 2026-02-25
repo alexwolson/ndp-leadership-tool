@@ -9,8 +9,8 @@ const POSITIONS_DIR = join(__dirname, 'candidate-positions')
 const OUTPUT_PATH = join(__dirname, '../src/data/issues.ts')
 
 type IssueDef = { id: string; problem: string; context: string }
-type SummaryItem = { claim: string; source: string; quote: string }
-type Approach = { issueId: string; summary: SummaryItem[] }
+type SummaryItem = { source: string; quote: string }
+type Approach = { issueId: string; headline?: string; summary: SummaryItem[] }
 type CandidateFile = { candidateId: string; approaches: Approach[] }
 
 function main() {
@@ -25,8 +25,9 @@ function main() {
     process.exit(1)
   }
 
-  // Build lookup: candidateId → { issueId → summary[] }
-  const allApproaches: Record<string, Record<string, string[]>> = {}
+  // Build lookup: candidateId → { issueId → { headline, statements } }
+  type BundleData = { headline: string; statements: SummaryItem[] }
+  const allApproaches: Record<string, Record<string, BundleData>> = {}
 
   for (const file of positionFiles) {
     const { candidateId, approaches }: CandidateFile = JSON.parse(
@@ -34,7 +35,12 @@ function main() {
     )
     allApproaches[candidateId] = {}
     for (const a of approaches) {
-      allApproaches[candidateId][a.issueId] = a.summary.map(s => s.claim)
+      if (a.summary.length > 0) {
+        allApproaches[candidateId][a.issueId] = {
+          headline: a.headline ?? a.summary[0].quote,
+          statements: a.summary,
+        }
+      }
     }
   }
 
@@ -42,8 +48,12 @@ function main() {
 
   const issues = issueDefs.map(def => {
     const bundles = candidateIds
-      .filter(id => allApproaches[id][def.id]?.length > 0)
-      .map(id => ({ candidateId: id, summary: allApproaches[id][def.id] }))
+      .filter(id => allApproaches[id][def.id] != null)
+      .map(id => ({
+        candidateId: id,
+        headline: allApproaches[id][def.id].headline,
+        statements: allApproaches[id][def.id].statements,
+      }))
 
     // Diversity score: fraction of candidates with a distinct approach on this issue.
     // Issues where more candidates have approaches appear first in the UI.

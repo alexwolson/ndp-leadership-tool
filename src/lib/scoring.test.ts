@@ -14,9 +14,9 @@ const issue: Issue = {
   context: 'Test issue',
   informationGain: 1,
   bundles: [
-    { candidateId: 'a', summary: ['Build public housing'] },
-    { candidateId: 'b', summary: ['Ban corporate landlords'] },
-    { candidateId: 'c', summary: ['Market solutions'] },
+    { candidateId: 'a', headline: 'Build public housing', statements: [{ source: 'test', quote: 'Build public housing' }] },
+    { candidateId: 'b', headline: 'Ban corporate landlords', statements: [{ source: 'test', quote: 'Ban corporate landlords' }] },
+    { candidateId: 'c', headline: 'Market solutions', statements: [{ source: 'test', quote: 'Market solutions' }] },
   ],
 }
 
@@ -88,8 +88,8 @@ describe('computeAlignmentScores', () => {
       context: 'Test',
       informationGain: 1,
       bundles: [
-        { candidateId: 'a', summary: ['Clean energy'] },
-        { candidateId: 'b', summary: ['More oil'] },
+        { candidateId: 'a', headline: 'Clean energy', statements: [{ source: 'test', quote: 'Clean energy' }] },
+        { candidateId: 'b', headline: 'More oil', statements: [{ source: 'test', quote: 'More oil' }] },
       ],
     }
     // 'a' ranked 1st on housing (high), 2nd on climate (low)

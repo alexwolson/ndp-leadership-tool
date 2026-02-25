@@ -5,436 +5,395 @@
       "issueId": "housing-supply-mechanism",
       "summary": [
         {
-          "claim": "Implement a national strategy to ensure secure, adequate, accessible and affordable housing, in partnership with provinces, municipalities, Indigenous communities, and nonprofit and private sector housing providers",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Implementing a national strategy to ensure secure, adequate, accessible and affordable housing for Canadians in partnership with provinces, municipalities, Indigenous communities, nonprofit and private sector housing providers"
         },
         {
-          "claim": "Support social and cooperative housing in cooperation with all levels of government",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Supporting social and cooperative housing, in cooperation with all levels of government."
         }
-      ]
+      ],
+      "headline": "Partner with all levels of government to deliver affordable housing through social and co-operative providers."
     },
     {
       "issueId": "tenant-protection-rent-control",
       "summary": [
         {
-          "claim": "Focus on income security, housing, and social inclusion as core priorities of the national poverty elimination strategy",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "A focus on the core priorities of income security, housing and social inclusion"
         }
-      ]
+      ],
+      "headline": "Tackle poverty by focusing on income security, housing, and social inclusion."
     },
     {
       "issueId": "climate-transition-strategy",
       "summary": [
         {
-          "claim": "Establish binding targets and clear standards to cut greenhouse gas emissions",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing binding targets and clear standards to cut greenhouse gas emissions."
         },
         {
-          "claim": "Create a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Creating a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government."
         },
         {
-          "claim": "Invest in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "investing in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy"
         },
         {
-          "claim": "Halt nuclear expansion and upgrade the safety and security of current nuclear energy and waste management facilities",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Halting nuclear expansion and upgrading the safety and security of current nuclear energy and waste management facilities."
         }
-      ]
+      ],
+      "headline": "Set binding emission targets, create a carbon market, invest in renewables, and halt nuclear expansion."
     },
     {
       "issueId": "labour-rights-union-power",
       "summary": [
         {
-          "claim": "Implement a federal minimum wage of at least $20 per hour, indexed to inflation",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Implementing a federal minimum wage of at least $20 per hour and indexed to inflation"
         },
         {
-          "claim": "Ban scab labour in all disputes under federal jurisdiction",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "banning scab labour in all disputes under federal jurisdiction."
         },
         {
-          "claim": "Support workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Supporting workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work."
         },
         {
-          "claim": "Require employers to ensure worker safety is not compromised and limit job loss",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "requiring employers to ensure worker safety is not compromised and limit job loss."
         }
-      ]
+      ],
+      "headline": "Set minimum wage to $20/hr, indexed to inflation. Ban scab labour, strengthen union rights, and protect worker safety."
     },
     {
       "issueId": "public-ownership-market-competition",
       "summary": [
         {
-          "claim": "Re-establish a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Re-establishing a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post."
         },
         {
-          "claim": "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada"
         },
         {
-          "claim": "Halt public private partnerships (PPPs), which are wasteful and inefficient models for delivering public services",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Halting public private partnerships (PPP) which are wasteful and inefficient models for delivering public services."
         },
         {
-          "claim": "Create a publicly owned telecommunications Crown corporation with the mandate to increase access to internet and cell phone service at affordable prices",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "The creation of a publicly owned telecommunications crown corporation with the mandate to increase access to internet and cell phone service at affordable prices"
         }
-      ]
+      ],
+      "headline": "Create public options in banking, telecom, and pharmaceuticals, and end public-private partnerships."
     },
     {
       "issueId": "wealth-and-corporate-taxation",
       "summary": [
         {
-          "claim": "Implement a marginal tax rate of 80% on annual personal income over $1,000,000",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Implementing a marginal tax rate of 80% to annual personal income over $1,000,000."
         },
         {
-          "claim": "Apply a 1% annual ultra-wealth tax to fortunes over $20 million",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Applying a 1% annual ultra-wealth tax to fortunes over $20 million."
         },
         {
-          "claim": "Restore the corporate tax rate to 18%",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Restoring the corporate tax rate to 18%."
         },
         {
-          "claim": "Establish a Pandemic and Disaster Excess Profit Tax of at least double the tax rate, applied to increased corporate profits during times of crisis",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing a Pandemic and Disaster Excess Profit Tax of at least double the tax rate to be applied to increased corporate profits during times of crisis."
         }
-      ]
+      ],
+      "headline": "Tax $1m+ incomes at 80%, apply an ultra-wealth tax to over $20m, restore the corporate rate to 18%, and impose crisis profit taxes."
     },
     {
       "issueId": "fossil-fuel-sector-future",
       "summary": [
         {
-          "claim": "Rescind tax breaks and subsidies for fossil fuel industries, while protecting workers, communities and the surrounding environment",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Rescinding tax breaks and subsidies for fossil fuel industries, while protecting workers, communities and the surrounding environment."
         },
         {
-          "claim": "Discourage bulk exports of unprocessed natural resources and fossil fuels and support responsible upgrading, refining and petrochemical manufacturing in Canada",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Discouraging bulk exports of our unprocessed natural resources and fossil fuels and providing, responsible upgrading, refining and petrochemical manufacturing in Canada"
         }
-      ]
+      ],
+      "headline": "End fossil fuel subsidies while supporting affected workers, and discourage bulk exports of unprocessed resources."
     },
     {
       "issueId": "migrant-worker-rights-immigration",
       "summary": [
         {
-          "claim": "Build a Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "A Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs."
         },
         {
-          "claim": "Implement a regularization program with a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Implementing a regularization program that would allow for a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated"
         }
-      ]
+      ],
+      "headline": "Prioritize permanent immigration over temporary worker programs and regularize non-status workers with a deportation moratorium."
     },
     {
       "issueId": "guaranteed-employment-income-floor",
       "summary": [
         {
-          "claim": "Eliminate the two-week waiting period and bring the EI eligibility threshold back to a minimum of 360 working hours",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Eliminate the two-week waiting period; Bring the eligibility threshold back to a minimum of 360 working hours"
         },
         {
-          "claim": "Increase the EI benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Increase the benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period"
         },
         {
-          "claim": "Launch a national strategy to eliminate poverty in Canada, with a focus on the core priorities of income security, housing and social inclusion",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Launching a national strategy to eliminate poverty in Canada, including: A focus on the core priorities of income security, housing and social inclusion"
         }
-      ]
+      ],
+      "headline": "Reform EI with lower thresholds and higher benefits, and launch a national poverty elimination strategy."
     },
     {
       "issueId": "electoral-democratic-reform",
       "summary": [
         {
-          "claim": "Reform Canada's electoral system through mixed member proportional representation",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Reforming Canada's electoral system through mixed member proportional representation."
         },
         {
-          "claim": "Lower the legal voting age from 18 years to 16 years",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Lowering the legal voting age from 18 years to 16 years."
         },
         {
-          "claim": "Abolish the unelected and unnecessary Senate",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Abolishing the unelected and unnecessary Senate."
         }
-      ]
+      ],
+      "headline": "Adopt mixed member proportional representation, lower the voting age to 16, and abolish the Senate."
     },
     {
       "issueId": "healthcare-expansion-delivery",
       "summary": [
         {
-          "claim": "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."
         },
         {
-          "claim": "Eliminate profit from long-term care and build more publicly owned and operated long-term care homes",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Eliminating profit from long-term care. Building more publicly owned and operated long-term care homes."
         },
         {
-          "claim": "Fight the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Fighting the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act."
         }
-      ]
+      ],
+      "headline": "Expand public healthcare to all medically necessary services. End for-profit care and fight privatization."
     },
     {
       "issueId": "economic-growth-model",
       "summary": [
         {
-          "claim": "Invest in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Investing in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development."
         },
         {
-          "claim": "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing \"Buy Canadian\" procurement policies and fostering Canadian ownership and control of our major sectors."
         },
         {
-          "claim": "Establish a ministry of Cooperative and Community Economic Development",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing a ministry of Cooperative and Community Economic Development."
         }
-      ]
+      ],
+      "headline": "Build a green economy with Buy Canadian procurement, union job creation, and a cooperative economic development ministry."
     },
     {
       "issueId": "us-tariffs-economic-sovereignty",
       "summary": [
         {
-          "claim": "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing \"Buy Canadian\" procurement policies and fostering Canadian ownership and control of our major sectors."
         },
         {
-          "claim": "Subject all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Subjecting all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process."
         }
-      ]
+      ],
+      "headline": "Establish Buy Canadian procurement and require Parliamentary ratification of all trade agreements and treaties."
     },
     {
       "issueId": "palestine-foreign-policy",
       "summary": [
         {
-          "claim": "Suspend the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Suspending the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld."
         },
         {
-          "claim": "End all trade and economic cooperation with illegal settlements in Israel-Palestine",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Ending all trade and economic cooperation with illegal settlements in Israel-Palestine"
         },
         {
-          "claim": "Refer to the deaths as part of 'this genocide' and acknowledge those continuing to live under occupation",
           "source": "johnston-updates.txt.json",
           "quote": "we remember those killed in this genocide and those who continue to live under occupation."
         },
         {
-          "claim": "Prohibit the sale of arms to a country unless there is no risk of those arms being used to commit violations of human rights",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Prohibiting the sale of arms to a country unless there is no risk of those arms being used to commit violations of human rights."
         }
-      ]
+      ],
+      "headline": "Suspend arms trade with Israel, end settlement cooperation, name the genocide, and restrict arms sales more generally."
     },
     {
       "issueId": "party-renewal-electoral-strategy",
       "summary": [
         {
-          "claim": "Acknowledge that the NDP wasn't showing up in the way people needed, and commit to owning the criticisms that will come",
           "source": "johnston-home.txt.json",
           "quote": "We weren't showing up in the way that they needed us to, and so we need to return, own the criticisms that are going to come at us"
         },
         {
-          "claim": "Raise the question of why the NDP couldn't make a deal with the Greens similar to the deal made with the Liberals",
           "source": "johnston-home.txt.json",
           "quote": "if we can make a deal like that with liberals, what's stopping us from making a deal like that with the greens?"
         },
         {
-          "claim": "Name First Nations, Metis, Inuit, seniors, veterans, the 2SLGBTQIA community, and people of invisible and visible disabilities as communities the NDP should serve",
           "source": "johnston-home.txt.json",
           "quote": "Our First Nations, our Metis, our Inuit, our seniors population, our veterans, our 2SLGBTQIA community, our people of invisible and visible disabilities"
         }
-      ]
+      ],
+      "headline": "Own past shortcomings, explore cooperation with the Greens, and recommit to serving marginalized communities."
     },
     {
       "issueId": "pharmacare-dental-implementation",
       "summary": [
         {
-          "claim": "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."
         },
         {
-          "claim": "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis."
         }
-      ]
+      ],
+      "headline": "Expand public healthcare to include dental and establish a public pharma manufacturer."
     },
     {
       "issueId": "nato-defence-spending",
       "summary": [
         {
-          "claim": "Make peace building the top military priority and affirm that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Peace building will be the top military priority of a New Democrat government. Affirming that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies."
         },
         {
-          "claim": "Stop the militarisation of development aid",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Stopping the militarisation of development aid."
         },
         {
-          "claim": "Stand against nuclear arms build-up and reject any ballistic missile defence program",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Standing against nuclear arms build-up and rejecting any ballistic missile defence program."
         },
         {
-          "claim": "Subject any proposed military intervention to a Parliamentary vote",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Subjecting any proposed military intervention to a Parliamentary vote."
         }
-      ]
+      ],
+      "headline": "Prioritize peacekeeping, stop militarizing aid, reject nuclear build-up, and require Parliamentary votes on military action."
     },
     {
       "issueId": "drug-policy-harm-reduction",
       "summary": [
         {
-          "claim": "Adopt a harm reduction approach to substance abuse and permit the use of marijuana for medicinal purposes",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Adopting a harm reduction approach to substance abuse and permitting the use of marijuana for medicinal purposes."
         },
         {
-          "claim": "Decriminalize marijuana possession with the goal of removing its production and distribution from the control of organized crime",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Decriminalizing marijuana possession with the goal of removing its production and distribution from the control of organized crime."
         },
         {
-          "claim": "Make mental health and substance use healthcare services available to everyone in Canada through the universal, public healthcare system",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Making mental health and substance use healthcare services available to everyone in Canada through our universal, public healthcare system."
         }
-      ]
+      ],
+      "headline": "Adopt harm reduction, decriminalize marijuana, and integrate mental health and substance use care into the public system."
     },
     {
       "issueId": "immigration-levels-refugee-policy",
       "summary": [
         {
-          "claim": "Set an annual immigration level of 1% of the population to meet workforce needs and family reunification requests",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "An annual immigration level of 1% of the population to meet workforce needs and family reunification requests."
         },
         {
-          "claim": "Promote the reunification of families as the main priority of Canadian immigration policy",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Promoting the reunification of families as the main priority of the Canadian immigration policy"
         },
         {
-          "claim": "Eliminate application and landing fees",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Eliminating application and landing fees."
         }
-      ]
+      ],
+      "headline": "Set immigration at 1% of population, prioritize family reunification, eliminate application fees."
     },
     {
       "issueId": "criminal-justice-police-reform",
       "summary": [
         {
-          "claim": "End racial profiling and cancel measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Ending racial profiling and cancelling measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens."
         },
         {
-          "claim": "Prohibit any reinstatement of the death penalty",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Prohibiting any reinstatement of the death penalty."
         },
         {
-          "claim": "Stop the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Stopping the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns."
         }
-      ]
+      ],
+      "headline": "End racial profiling, prohibit reinstatement of the death penalty, and stop illegal firearms smuggling."
     },
     {
       "issueId": "childcare-defence-expansion",
       "summary": [
         {
-          "claim": "Establish a law to protect childcare by enshrining it in legislation, through a Canadian Early Childhood Learning and Care Act — to be a cornerstone of Canada, like the Canada Health Act",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Establishing a law which will protect childcare by enshrining it in legislation, with a Canadian Early Childhood Learning and Care Act – to be a cornerstone of Canada, like the Canada Health Act."
         },
         {
-          "claim": "Ensure federal funding provides high-quality, accessible, affordable, non-profit universal services",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Ensuring federal funding provides high-quality, accessible, affordable, non-profit universal services."
         }
-      ]
+      ],
+      "headline": "Enshrine childcare in law and ensure universal, affordable, non-profit services."
     },
     {
       "issueId": "ai-governance-digital-rights",
       "summary": [
         {
-          "claim": "Hold employers accountable for the use of AI and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Strong policies that hold employers accountable for the use of Artificial Intelligence (AI) and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces"
         },
         {
-          "claim": "Prioritise people and planet over Artificial Intelligence (AI)",
           "source": "johnston-platform.txt.json",
           "quote": "People & Planet First Over Artificial Intelligence (AI)"
         }
-      ]
+      ],
+      "headline": "Hold employers accountable for AI use in the workplace."
     },
     {
       "issueId": "quebec-western-canada-strategy",
       "summary": [
         {
-          "claim": "Affirm asymmetrical federalism, recognize Quebec's need for appropriate tools to meet its unique challenges, and recognize that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction",
           "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
           "quote": "Affirming asymmetrical federalism, recognizing Quebec's need for appropriate tools to meet its unique challenges. Recognizing that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction."
         }
-      ]
+      ],
+      "headline": "Affirm asymmetrical federalism and recognize Quebec's right to opt out of federal programs with compensation."
     }
   ]
 }

@@ -45,8 +45,31 @@ export default function PairwiseCard() {
       if (impA !== impB) return impA - impB
       return b.informationGain - a.informationGain
     })
-  const evaluatedIssues = relevantIssues.filter(i => issueAnswers[i.id] !== undefined)
-  const unevaluatedIssues = relevantIssues.filter(i => issueAnswers[i.id] === undefined)
+
+  let prefA = 0
+  let prefB = 0
+  relevantIssues.forEach(i => {
+    const compassRanking = issueAnswers[i.id]?.ranking ?? null
+    let preferredId: string | null = null
+    if (compassRanking && compassRanking.length > 0) {
+      const idxA = compassRanking.indexOf(comparison.a)
+      const idxB = compassRanking.indexOf(comparison.b)
+      if (idxA !== -1 && (idxB === -1 || idxA < idxB)) preferredId = comparison.a
+      else if (idxB !== -1) preferredId = comparison.b
+    }
+    if (preferredId === comparison.a) prefA++
+    else if (preferredId === comparison.b) prefB++
+  })
+  const totalPrefs = prefA + prefB
+
+  const evaluatedIssues = relevantIssues.filter(i => {
+    const ans = issueAnswers[i.id]
+    return ans && (ans.ranking.includes(comparison.a) || ans.ranking.includes(comparison.b))
+  })
+  const unevaluatedIssues = relevantIssues.filter(i => {
+    const ans = issueAnswers[i.id]
+    return !ans || (!ans.ranking.includes(comparison.a) && !ans.ranking.includes(comparison.b))
+  })
 
   function choose(winnerId: string) {
     const result = { a: comparison!.a, b: comparison!.b, winner: winnerId }
@@ -83,13 +106,23 @@ export default function PairwiseCard() {
                 <SketchCallout color="#C85200" rotate={-1} fontSize={14}>★ your pick</SketchCallout>
               </div>
             )}
-            <ul className="space-y-1">
-              {bundleA?.summary.map((point, i) => (
-                <li key={i} className="text-xs text-prose leading-snug">
-                  {point}
-                </li>
-              )) ?? <li className="text-xs text-muted italic">No position stated</li>}
-            </ul>
+            {bundleA ? (
+              <>
+                <p className="text-xs text-prose leading-snug">{bundleA.headline}</p>
+                {bundleA.statements.length > 0 && (
+                  <details className="mt-1">
+                    <summary className="text-xs text-ember hover:underline cursor-pointer">show statements</summary>
+                    <ul className="mt-1 space-y-1">
+                      {bundleA.statements.map((s, i) => (
+                        <li key={i} className="text-xs text-muted leading-snug">“{s.quote}”</li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </>
+            ) : (
+              <p className="text-xs text-muted italic">No position stated</p>
+            )}
           </div>
           <div className="bg-canvas rounded-md p-3 border border-stroke">
             <p className="text-xs font-semibold text-ember mb-1">
@@ -100,13 +133,23 @@ export default function PairwiseCard() {
                 <SketchCallout color="#C85200" rotate={-1} fontSize={14}>★ your pick</SketchCallout>
               </div>
             )}
-            <ul className="space-y-1">
-              {bundleB?.summary.map((point, i) => (
-                <li key={i} className="text-xs text-prose leading-snug">
-                  {point}
-                </li>
-              )) ?? <li className="text-xs text-muted italic">No position stated</li>}
-            </ul>
+            {bundleB ? (
+              <>
+                <p className="text-xs text-prose leading-snug">{bundleB.headline}</p>
+                {bundleB.statements.length > 0 && (
+                  <details className="mt-1">
+                    <summary className="text-xs text-ember hover:underline cursor-pointer">show statements</summary>
+                    <ul className="mt-1 space-y-1">
+                      {bundleB.statements.map((s, i) => (
+                        <li key={i} className="text-xs text-muted leading-snug">“{s.quote}”</li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </>
+            ) : (
+              <p className="text-xs text-muted italic">No position stated</p>
+            )}
           </div>
         </div>
       </div>
@@ -137,18 +180,69 @@ export default function PairwiseCard() {
 
           <div className="bg-surface rounded-xl border border-stroke overflow-hidden mb-6">
             {/* Candidate header */}
-            <div className="grid grid-cols-2 divide-x divide-stroke bg-canvas">
-              {[candA, candB].map(cand => (
-                <div key={cand.id} className="p-4 text-center">
+            <div className="flex bg-canvas p-6 items-center justify-between border-b border-stroke">
+              {/* Candidate A */}
+              <div className="flex-1 flex flex-col items-center">
+                <div className="relative mb-3">
                   <img
-                    src={cand.photo}
-                    alt={cand.name}
-                    className="w-16 h-16 rounded-full mx-auto mb-2 object-cover bg-stroke"
+                    src={candA.photo}
+                    alt={candA.name}
+                    className="w-20 h-20 rounded-full object-cover bg-stroke border-2 border-surface shadow-sm"
                     onError={e => { (e.target as HTMLImageElement).src = '/candidates/placeholder.png' }}
                   />
-                  <p className="font-semibold text-prose">{cand.name}</p>
+                  {prefA > prefB && totalPrefs > 0 && (
+                    <div className="absolute -bottom-2 -right-2 bg-ember text-white text-xs font-bold px-2 py-1 rounded-full shadow-sm">
+                      Leading
+                    </div>
+                  )}
                 </div>
-              ))}
+                <p className="font-semibold text-prose text-center leading-tight mb-1">{candA.name}</p>
+                {totalPrefs > 0 && (
+                  <div className="flex items-center gap-1.5 mt-1">
+                    <span className="text-2xl font-bold tabular-nums text-ember">
+                      {Math.round((prefA / totalPrefs) * 100)}%
+                    </span>
+                    <span className="text-xs text-muted leading-tight text-left">
+                      match<br />with you
+                    </span>
+                  </div>
+                )}
+              </div>
+
+              {/* Divider */}
+              <div className="px-4 flex flex-col items-center justify-center">
+                <div className="h-12 w-px bg-stroke mb-2"></div>
+                <span className="text-xs font-semibold text-muted uppercase tracking-widest">VS</span>
+                <div className="h-12 w-px bg-stroke mt-2"></div>
+              </div>
+
+              {/* Candidate B */}
+              <div className="flex-1 flex flex-col items-center">
+                <div className="relative mb-3">
+                  <img
+                    src={candB.photo}
+                    alt={candB.name}
+                    className="w-20 h-20 rounded-full object-cover bg-stroke border-2 border-surface shadow-sm"
+                    onError={e => { (e.target as HTMLImageElement).src = '/candidates/placeholder.png' }}
+                  />
+                  {prefB > prefA && totalPrefs > 0 && (
+                    <div className="absolute -bottom-2 -right-2 bg-ember text-white text-xs font-bold px-2 py-1 rounded-full shadow-sm">
+                      Leading
+                    </div>
+                  )}
+                </div>
+                <p className="font-semibold text-prose text-center leading-tight mb-1">{candB.name}</p>
+                {totalPrefs > 0 && (
+                  <div className="flex items-center gap-1.5 mt-1">
+                    <span className="text-2xl font-bold tabular-nums text-ember">
+                      {Math.round((prefB / totalPrefs) * 100)}%
+                    </span>
+                    <span className="text-xs text-muted leading-tight text-left">
+                      match<br />with you
+                    </span>
+                  </div>
+                )}
+              </div>
             </div>
 
             {/* Issue-by-issue approach comparison */}

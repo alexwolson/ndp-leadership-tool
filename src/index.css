@@ -16,6 +16,9 @@
 }
 
 @layer base {
+  html {
+    font-size: 17px;
+  }
   body {
     font-family: 'Source Sans 3', system-ui, sans-serif;
     background-color: #F5F1EB;

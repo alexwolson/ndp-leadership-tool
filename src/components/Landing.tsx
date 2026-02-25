@@ -1,12 +1,13 @@
 // src/components/Landing.tsx
 import { candidates } from '../data/candidates'
+import { issues } from '../data/issues'
 import { useAppState, useAppDispatch } from '../context/AppState'
-import type { Depth } from '../lib/filter-issues'
+import { type Depth, getFilteredIssues } from '../lib/filter-issues'
 
-const DEPTH_OPTIONS: { value: Depth; label: string; time: string }[] = [
-  { value: 'quick',    label: 'Quick · 7',    time: '~3 min' },
-  { value: 'standard', label: 'Standard · 13', time: '~5 min' },
-  { value: 'full',     label: 'Full · 20',     time: '~8 min' },
+const DEPTH_OPTIONS: { value: Depth; label: string; time: string; count: number }[] = [
+  { value: 'quick', label: 'Quick', time: '~3 min', count: getFilteredIssues(issues, 'quick').length },
+  { value: 'standard', label: 'Standard', time: '~5 min', count: getFilteredIssues(issues, 'standard').length },
+  { value: 'full', label: 'Full', time: '~8 min', count: getFilteredIssues(issues, 'full').length },
 ]
 
 export default function Landing() {
@@ -14,50 +15,51 @@ export default function Landing() {
   const dispatch = useAppDispatch()
 
   return (
-    <div className="min-h-screen bg-orange-50">
-      <header className="bg-orange-600 text-white py-12 px-6 text-center">
-        <h1 className="text-4xl font-bold mb-3">NDP Leadership Vote Compass</h1>
-        <p className="text-xl text-orange-100 max-w-2xl mx-auto">
+    <div className="min-h-screen bg-canvas flex flex-col">
+      <header className="bg-ink px-6 py-12 text-center">
+        <h1 className="font-serif text-4xl font-bold text-surface leading-tight mb-3">
+          NDP Leadership Vote Compass
+        </h1>
+        <p className="text-surface/55 text-base max-w-2xl mx-auto leading-relaxed">
           Answer questions about the issues that matter to you, then compare candidates
           head-to-head to build your ranked ballot for the 2026 NDP leadership election.
         </p>
       </header>
 
-      <main className="max-w-4xl mx-auto px-6 py-12">
-        <h2 className="text-2xl font-semibold text-gray-800 mb-6 text-center">The Candidates</h2>
+      <main className="max-w-4xl mx-auto px-6 py-12 w-full">
+        <h2 className="font-serif text-2xl font-bold text-prose mb-6 text-center">The Candidates</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {candidates.map(candidate => (
-            <div key={candidate.id} className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 text-center">
+            <div key={candidate.id} className="bg-surface rounded-xl shadow-sm border border-stroke p-6 text-center">
               <img
                 src={candidate.photo}
                 alt={candidate.name}
-                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover bg-gray-200"
+                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover bg-stroke"
                 onError={e => { (e.target as HTMLImageElement).src = '/candidates/placeholder.png' }}
               />
-              <h3 className="font-semibold text-lg text-gray-900">{candidate.name}</h3>
-              <p className="text-gray-500 text-sm mt-1 italic">"{candidate.tagline}"</p>
+              <h3 className="font-semibold text-lg text-prose">{candidate.name}</h3>
+              <p className="text-muted text-sm mt-1 italic">"{candidate.tagline}"</p>
             </div>
           ))}
         </div>
 
         {/* Depth picker */}
         <div className="mb-10 text-center">
-          <p className="text-sm font-medium text-gray-500 mb-3">
+          <p className="text-sm font-medium text-muted mb-3">
             How many questions do you want to answer?
           </p>
           <div className="flex gap-2 justify-center">
-            {DEPTH_OPTIONS.map(({ value, label }) => (
+            {DEPTH_OPTIONS.map(({ value, label, count }) => (
               <button
                 key={value}
                 aria-pressed={depth === value}
                 onClick={() => dispatch({ type: 'SELECT_DEPTH', depth: value })}
-                className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${
-                  depth === value
-                    ? 'bg-orange-600 border-orange-600 text-white'
-                    : 'bg-white border-gray-300 text-gray-600 hover:border-gray-400'
-                }`}
+                className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${depth === value
+                    ? 'bg-ember border-ember text-white'
+                    : 'bg-surface border-stroke text-muted hover:border-muted'
+                  }`}
               >
-                {label}
+                {label} &middot; {count}
               </button>
             ))}
           </div>
@@ -66,11 +68,11 @@ export default function Landing() {
         <div className="text-center">
           <button
             onClick={() => dispatch({ type: 'GO_TO', screen: 'compass-intro' })}
-            className="bg-orange-600 hover:bg-orange-700 text-white font-semibold text-lg px-10 py-4 rounded-xl transition-colors"
+            className="bg-ember hover:bg-ember-deep text-white font-semibold text-lg px-10 py-4 rounded-xl transition-colors"
           >
             Start the Compass →
           </button>
-          <p className="text-gray-400 text-sm mt-4">
+          <p className="text-muted text-sm mt-4">
             {DEPTH_OPTIONS.find(o => o.value === depth)?.time ?? '~5 min'}. No data is stored — everything stays in your browser.
           </p>
         </div>

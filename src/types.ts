@@ -10,9 +10,15 @@ export type Candidate = {
   tagline: string
 }
 
+export type Statement = {
+  source: string
+  quote: string
+}
+
 export type ApproachBundle = {
   candidateId: string   // internal only — not shown in UI
-  summary: string[]     // 2–4 bullet points
+  headline: string      // one-sentence summary of all planks
+  statements: Statement[]  // sourced claims (below-the-fold detail)
 }
 
 export type Issue = {

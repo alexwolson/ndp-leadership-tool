@@ -5,81 +5,73 @@
       "issueId": "housing-supply-mechanism",
       "summary": [
         {
-          "claim": "Declare a National Housing Emergency to marshal the necessary resources",
           "source": "mcpherson-housing.txt.json",
           "quote": "we will marshal the necessary resources by declaring a National Housing Emergency"
         },
         {
-          "claim": "Put public builders, co-ops, and communities back at the centre of Canada's housing story",
           "source": "mcpherson-housing.txt.json",
           "quote": "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story."
         },
         {
-          "claim": "Partner with Indigenous leadership on Indigenous-led housing solutions",
           "source": "mcpherson-housing.txt.json",
           "quote": "Indigenous-Led Housing Solutions: Partner with Indigenous Leadership"
         },
         {
-          "claim": "Track every initiative through annual public reporting on units built, affordability, and impact",
           "source": "mcpherson-housing.txt.json",
           "quote": "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact."
         }
-      ]
+      ],
+      "headline": "Declare a National Housing Emergency and put public builders, co-ops, and Indigenous-led solutions at the centre with public accountability."
     },
     {
       "issueId": "tenant-protection-rent-control",
       "summary": [
         {
-          "claim": "Stop profiteering and end corporate control of housing",
           "source": "mcpherson-housing.txt.json",
           "quote": "Stop Profiteering: End Corporate Control of Housing"
         },
         {
-          "claim": "Provide security for renters and hope for buyers",
           "source": "mcpherson-housing.txt.json",
           "quote": "Make It Fair: Security for Renters, Hope for Buyers"
         }
-      ]
+      ],
+      "headline": "End corporate profiteering in housing."
     },
     {
       "issueId": "climate-transition-strategy",
       "summary": [
         {
-          "claim": "Meet existing climate commitments, and do more",
           "source": "mcpherson-environment.txt.json",
           "quote": "Yes, we have to meet those commitments, but Canada can and should do more."
         },
         {
-          "claim": "End subsidies to polluters, invest in green infrastructure, support workers, and build the public transit system Canada needs",
           "source": "mcpherson-environment.txt.json",
           "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs"
         },
         {
-          "claim": "Commit to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples",
           "source": "mcpherson-environment.txt.json",
           "quote": "we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
         },
         {
-          "claim": "Create good, union jobs through critical minerals, renewable energy, sustainable forestry, and clean manufacturing, while protecting the planet",
           "source": "mcpherson-environment.txt.json",
           "quote": "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
         }
-      ]
+      ],
+      "headline": "Exceed Paris commitments by ending polluter subsidies, investing in green infrastructure, and creating union jobs in clean industries."
     },
     {
       "issueId": "labour-rights-union-power",
       "summary": [
         {
-          "claim": "Table legislation to protect workers' fundamental right to be represented by a union that is democratic and independent",
           "source": "mcpherson-updates.txt.json",
           "quote": "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent"
         },
         {
-          "claim": "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach",
           "source": "mcpherson-internal_democracy.txt.json",
           "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach."
         }
-      ]
+      ],
+      "headline": "Protect workers' right to democratic, independent union representation and integrate labour into local organizing."
     },
     {
       "issueId": "public-ownership-market-competition",
@@ -93,16 +85,15 @@
       "issueId": "fossil-fuel-sector-future",
       "summary": [
         {
-          "claim": "End subsidies to polluters",
           "source": "mcpherson-environment.txt.json",
           "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers"
         },
         {
-          "claim": "Commit to a green future and end profiting from the climate crisis",
           "source": "mcpherson-environment.txt.json",
           "quote": "Commit to a Green Future and End Profiting from the Climate Crisis"
         }
-      ]
+      ],
+      "headline": "End subsidies to polluters and commit to ending profits from the climate crisis."
     },
     {
       "issueId": "migrant-worker-rights-immigration",
@@ -112,51 +103,49 @@
       "issueId": "guaranteed-employment-income-floor",
       "summary": [
         {
-          "claim": "Guarantee every young Canadian access to real jobs, real experience, and a clear bridge to long-term careers",
           "source": "mcpherson-youth_jobs.txt.json",
           "quote": "Canada must guarantee access to real jobs, real experience, and a clear bridge to long-term careers"
         },
         {
-          "claim": "Create a year-round community work placement for young Canadians",
           "source": "mcpherson-youth_jobs.txt.json",
           "quote": "A Year-Round Community Work Placement for Young Canadians"
         },
         {
-          "claim": "Recognise systemic barriers and provide targeted support so every young person can access training, mentorship, and meaningful work",
           "source": "mcpherson-youth_jobs.txt.json",
           "quote": "By recognizing systemic barriers and providing targeted support, this plan guarantees that every young person can access training, mentorship, and meaningful work."
         }
-      ]
+      ],
+      "headline": "Guarantee every young Canadian access to real jobs, year-round community placements, and targeted support to overcome systemic barriers."
     },
     {
       "issueId": "electoral-democratic-reform",
       "summary": [
         {
-          "claim": "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots",
           "source": "mcpherson-internal_democracy.txt.json",
           "quote": "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots where our movement lives."
         }
-      ]
+      ],
+      "headline": "Rebuild the party from the ground up by returning power and resources to the grassroots."
     },
     {
       "issueId": "healthcare-expansion-delivery",
       "summary": [
         {
-          "claim": "Advanced legislation to defend public health care",
           "source": "mcpherson-home.txt.json",
           "quote": "advanced legislation to ... defend public health care"
         }
-      ]
+      ],
+      "headline": "Defend public healthcare through legislation."
     },
     {
       "issueId": "economic-growth-model",
       "summary": [
         {
-          "claim": "Assert that protecting the environment and creating good jobs are not competing priorities but the same fight",
           "source": "mcpherson-environment.txt.json",
           "quote": "protecting our environment and creating good jobs aren't competing priorities. They are the same fight."
         }
-      ]
+      ],
+      "headline": "Frame environmental protection and good job creation as the same fight, not competing priorities."
     },
     {
       "issueId": "us-tariffs-economic-sovereignty",
@@ -166,36 +155,33 @@
       "issueId": "palestine-foreign-policy",
       "summary": [
         {
-          "claim": "Speak out against the genocide taking place in Gaza",
           "source": "mcpherson-updates.txt.json",
           "quote": "speaking out against the genocide that is taking place in Gaza"
         },
         {
-          "claim": "Honour the Palestinian-Canadian community and Palestinian people around the world",
           "source": "mcpherson-updates.txt.json",
           "quote": "I honour the Palestinian-Canadian community and Palestinian people around the world."
         }
-      ]
+      ],
+      "headline": "Speak out against the genocide in Gaza and honour Palestinian communities worldwide."
     },
     {
       "issueId": "party-renewal-electoral-strategy",
       "summary": [
         {
-          "claim": "Shift power and resources to local organizers, engage members as leaders, and turn every riding association into a community of organizing",
           "source": "mcpherson-internal_democracy.txt.json",
           "quote": "shifting power and resources to local organizers, engaging members as leaders, and turning every riding association into a community of organizing"
         },
         {
-          "claim": "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach",
           "source": "mcpherson-internal_democracy.txt.json",
           "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach."
         },
         {
-          "claim": "Adopt a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy",
           "source": "mcpherson-internal_democracy.txt.json",
           "quote": "a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy."
         }
-      ]
+      ],
+      "headline": "Shift power to local organizers and members, embed labour in local organizing, and adopt transparent, team-based politics."
     },
     {
       "issueId": "pharmacare-dental-implementation",

@@ -10,42 +10,92 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Triple the construction of public, co-op, and non-profit homes",
-          "Bring more private land into public ownership for the construction of non-profit, affordable homes, prioritising land close to rapid public transit",
-          "Modernize zoning to allow duplexes, triplexes, and gentle density in every community",
-          "Build dedicated starter homes only for first-time buyers, not investors"
+        "headline": "Expand public and non-profit housing, acquire private land, modernize zoning, and build starter homes for first-time buyers.",
+        "statements": [
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Triple the construction of public, co-op, and non-profit homes — homes that stay affordable forever"
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Bring more private land into public ownership for the construction of non-profit, affordable homes. Prioritize the land close to rapid public transit."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Modernize zoning to allow duplexes, triplexes, and gentle density in every community."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Build dedicated starter homes only for first-time buyers, not investors."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Implement a national strategy to ensure secure, adequate, accessible and affordable housing, in partnership with provinces, municipalities, Indigenous communities, and nonprofit and private sector housing providers",
-          "Support social and cooperative housing in cooperation with all levels of government"
+        "headline": "Partner with all levels of government to deliver affordable housing through social and co-operative providers.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Implementing a national strategy to ensure secure, adequate, accessible and affordable housing for Canadians in partnership with provinces, municipalities, Indigenous communities, nonprofit and private sector housing providers"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Supporting social and cooperative housing, in cooperation with all levels of government."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Build one million social, co-op, non-profit, and supportive homes via a public builder within five years",
-          "Establish a Federal Housing Secretariat to coordinate every federal housing lever",
-          "Launch a coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness",
-          "Work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects"
+        "headline": "Build one million public homes through a federal public builder, coordinate all housing levers, and pursue Indigenous-led housing.",
+        "statements": [
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "A public builder to deliver one million social, co-op, non-profit, and supportive homes within five years."
+          },
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "We will also establish a Federal Housing Secretariat – akin to the current Major Projects Office – to coordinate every federal housing lever"
+          },
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "A coordinated plan to end homelessness that brings together every level of government, with a particular focus on preventing youth homelessness"
+          },
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "We will work with Indigenous leadership on a national 'For Indigenous, By Indigenous Housing Strategy' that allocates resources adequately to urban, rural, and Northern Indigenous housing projects."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Declare a National Housing Emergency to marshal the necessary resources",
-          "Put public builders, co-ops, and communities back at the centre of Canada's housing story",
-          "Partner with Indigenous leadership on Indigenous-led housing solutions",
-          "Track every initiative through annual public reporting on units built, affordability, and impact"
+        "headline": "Declare a National Housing Emergency and put public builders, co-ops, and Indigenous-led solutions at the centre with public accountability.",
+        "statements": [
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "we will marshal the necessary resources by declaring a National Housing Emergency"
+          },
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "we will put public builders, co‑ops, and communities back at the centre of Canada's housing story."
+          },
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "Indigenous-Led Housing Solutions: Partner with Indigenous Leadership"
+          },
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "Every initiative in this plan will be tracked through annual public reporting on units built, affordability, and impact."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Redesign housing system to prioritise affordable, communal, and sustainable housing arrangements"
+        "headline": "Redesign the housing system to prioritize affordable, communal, and sustainable arrangements.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "Our housing system needs to be redesigned to prioritise affordable, communal, and sustainable housing arrangements."
+          }
         ]
       }
     ]
@@ -58,43 +108,96 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs",
-          "States that the climate crisis is real and that in Canada it is workers who are paying the price"
+        "headline": "Invest in clean energy, transit, and infrastructure to create jobs while addressing the climate crisis.",
+        "statements": [
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs"
+          },
+          {
+            "source": "ashton-news.txt.json",
+            "quote": "the climate crisis is real, and in Canada, it's workers who are paying the price."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Establish binding targets and clear standards to cut greenhouse gas emissions",
-          "Create a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government",
-          "Invest in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy",
-          "Halt nuclear expansion and upgrade the safety and security of current nuclear energy and waste management facilities"
+        "headline": "Set binding emission targets, create a carbon market, invest in renewables, and halt nuclear expansion.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing binding targets and clear standards to cut greenhouse gas emissions."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Creating a revenue-generating carbon market to ensure industry reduces greenhouse gas emissions to targets set by government."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "investing in solar, wind, wave, and geothermal sources, working with provinces and territories to share clean energy"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Halting nuclear expansion and upgrading the safety and security of current nuclear energy and waste management facilities."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency",
-          "Make a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing economic dependence on the US",
-          "Deliver free and fast public transit, public high-speed rail, and a public inter-community electric bus service",
-          "Front-load transition funding to protect workers in fossil-fuel reliant provinces first, ensuring no one in the industry is left behind"
+        "headline": "Invest 2% of GDP in a Green New Deal creating a million jobs, build a coast-to-coast clean energy grid, and protect fossil fuel workers in transition.",
+        "statements": [
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "We'll create over a million good paying union jobs by investing 2% of Canada's GDP in tackling the climate emergency."
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "a large-scale federal investment to build a coast-to-coast-to-coast clean energy grid, promoting renewable energy exports between provinces and reducing our economic dependence on the US"
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "Free and fast public transit, public high-speed rail, and a public inter-community electric bus service"
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "The funding would be front-loaded to protect workers in fossil-fuel reliant provinces first: no one who works in the industry will be left behind."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Meet existing climate commitments, and do more",
-          "End subsidies to polluters, invest in green infrastructure, support workers, and build the public transit system Canada needs",
-          "Commit to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples",
-          "Create good, union jobs through critical minerals, renewable energy, sustainable forestry, and clean manufacturing, while protecting the planet"
+        "headline": "Exceed Paris commitments by ending polluter subsidies, investing in green infrastructure, and creating union jobs in clean industries.",
+        "statements": [
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "Yes, we have to meet those commitments, but Canada can and should do more."
+          },
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers, and building the public transit system Canada needs"
+          },
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "we must be committed to respecting inherent and treaty rights, and the free, prior, and informed consent of Indigenous peoples."
+          },
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "We have everything we need to create good, union jobs while protecting our planet: critical minerals, renewable energy, sustainable forestry, and clean manufacturing."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Go beyond 'sustainability' by rebuilding what has been lost",
-          "Support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards"
+        "headline": "Go beyond sustainability to actively regenerate damaged ecosystems, including industrial sites and community spaces.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "It is no longer sufficient to push for 'sustainability' we must rebuild what has been lost."
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "support communities in implementing programs to regenerate inactive industrial sites, roadsides, and backyards."
+          }
         ]
       }
     ]
@@ -107,40 +210,84 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Guarantee a job for everyone who wants one — if you're ready to work, there will be a place for you",
-          "Jobs available will include building homes, building the infrastructure communities need, caring for others, restoring the environment, or strengthening communities",
-          "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse"
+        "headline": "Guarantee a job for everyone who wants one, such as in union-backed roles building homes, infrastructure, and communities.",
+        "statements": [
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "A job for everyone who wants one. If you're ready to work, there will be a place for you"
+          },
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "building homes, building the infrastructure our communities need, caring for others, restoring our environment, or strengthening our communities."
+          },
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "These will be good, union-backed jobs that force private employers to compete by paying and treating workers better — not worse."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Eliminate the two-week waiting period and bring the EI eligibility threshold back to a minimum of 360 working hours",
-          "Increase the EI benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period",
-          "Launch a national strategy to eliminate poverty in Canada, with a focus on the core priorities of income security, housing and social inclusion"
+        "headline": "Reform EI with lower thresholds and higher benefits, and launch a national poverty elimination strategy.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Eliminate the two-week waiting period; Bring the eligibility threshold back to a minimum of 360 working hours"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Increase the benefit rate to 60% and calculate benefits based on the best 12 weeks in the reference period"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Launching a national strategy to eliminate poverty in Canada, including: A focus on the core priorities of income security, housing and social inclusion"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall",
-          "Increase EI benefits to 75% of previous earnings and eliminate the 50-week limit on combined parental special benefits and regular benefits",
-          "Significantly expand the Youth Climate Corps to train and employ tens of thousands of young people in meaningful jobs in their communities"
+        "headline": "Establish a guaranteed liveable basic income, boost EI to 75%, and massively expand the Youth Climate Corps.",
+        "statements": [
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "Establish a national framework for a guaranteed liveable basic income to establish a social floor below which no one can fall."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Increase EI benefits to 75% of previous earnings, and eliminate the 50-week limit on combined parental special benefits and regular benefits."
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "We will also significantly expand the Youth Climate Corps, to train and employ tens of thousands of young people in meaningful jobs in their communities."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Guarantee every young Canadian access to real jobs, real experience, and a clear bridge to long-term careers",
-          "Create a year-round community work placement for young Canadians",
-          "Recognise systemic barriers and provide targeted support so every young person can access training, mentorship, and meaningful work"
+        "headline": "Guarantee every young Canadian access to real jobs, year-round community placements, and targeted support to overcome systemic barriers.",
+        "statements": [
+          {
+            "source": "mcpherson-youth_jobs.txt.json",
+            "quote": "Canada must guarantee access to real jobs, real experience, and a clear bridge to long-term careers"
+          },
+          {
+            "source": "mcpherson-youth_jobs.txt.json",
+            "quote": "A Year-Round Community Work Placement for Young Canadians"
+          },
+          {
+            "source": "mcpherson-youth_jobs.txt.json",
+            "quote": "By recognizing systemic barriers and providing targeted support, this plan guarantees that every young person can access training, mentorship, and meaningful work."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Establish a Universal Basic Income to ensure nobody falls through the cracks"
+        "headline": "Establish a Universal Basic Income so nobody falls through the cracks.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "We also need to establish a Universal Basic Income (UBI) to ensure nobody falls through the cracks."
+          }
         ]
       }
     ]
@@ -153,35 +300,64 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Supports electoral reform and proportional representation, and calls for pushing to have the voices of every Canadian heard and represented in elections"
+        "headline": "Supports electoral reform and proportional representation to ensure every Canadian voice is heard.",
+        "statements": [
+          {
+            "source": "ashton-news.txt.json",
+            "quote": "I support electoral reform and proportional representation. We must push to have the voices of every Canadian heard and represented in our elections."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Reform Canada's electoral system through mixed member proportional representation",
-          "Lower the legal voting age from 18 years to 16 years",
-          "Abolish the unelected and unnecessary Senate"
+        "headline": "Adopt mixed member proportional representation, lower the voting age to 16, and abolish the Senate.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Reforming Canada's electoral system through mixed member proportional representation."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Lowering the legal voting age from 18 years to 16 years."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Abolishing the unelected and unnecessary Senate."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Re-democratise the NDP party by going back to the base with humility"
+        "headline": "Re-democratize the NDP by returning power to the grassroots base.",
+        "statements": [
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots"
+        "headline": "Rebuild the party from the ground up by returning power and resources to the grassroots.",
+        "statements": [
+          {
+            "source": "mcpherson-internal_democracy.txt.json",
+            "quote": "Rebuild from the ground up by shifting resources, authority, and energy back to the grassroots where our movement lives."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Adopt a proportional representation electoral system so that everyone's vote counts",
-          "Until PR is achieved, strategically cooperate with the Greens, the Bloc, and whoever else will help"
+        "headline": "Adopt proportional representation and cooperate strategically with the Greens and Bloc until it is achieved.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "Canada needs a proportional representation electoral system so that everyone's vote counts"
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "Until, then we need to strategically cooperate with the Greens, the Bloc, and whoever else will help us"
+          }
         ]
       }
     ]
@@ -194,38 +370,72 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Pursue massive public investments in housing, transit, clean energy, and community infrastructure to create hundreds of thousands of jobs"
+        "headline": "Drive growth through public investment in housing, transit, clean energy, and infrastructure.",
+        "statements": [
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "Massive public investments in housing, transit, clean energy, and community infrastructure will create hundreds of thousands of jobs"
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Invest in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development",
-          "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
-          "Establish a ministry of Cooperative and Community Economic Development"
+        "headline": "Build a green economy with Buy Canadian procurement, union job creation, and a cooperative economic development ministry.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Investing in job creation by developing a green economy with appropriate support for transition programs, prioritizing union jobs, and for research and development."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing \"Buy Canadian\" procurement policies and fostering Canadian ownership and control of our major sectors."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing a ministry of Cooperative and Community Economic Development."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Champion a Canadian Green New Deal to address both climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs",
-          "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
-          "Establish a new generation of public enterprises to build and deploy clean energy technology"
+        "headline": "Champion a Green New Deal creating a million jobs, pause AI data centres, and build new public clean energy enterprises.",
+        "statements": [
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "champion a Canadian Green New Deal to address both our climate and economic crises at once, with bold national solutions that will create over a million good-paying jobs"
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health and wellbeing first."
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "We will establish a new generation of public enterprises to build and deploy this technology."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Assert that protecting the environment and creating good jobs are not competing priorities but the same fight"
+        "headline": "Frame environmental protection and good job creation as the same fight, not competing priorities.",
+        "statements": [
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "protecting our environment and creating good jobs aren't competing priorities. They are the same fight."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Fundamentally redesign the economy to better fit within the carrying capacity of the planet",
-          "Stop chasing infinite growth, which is both impossible and certain not to benefit the average Canadian",
-          "Use a Holistic Goal for Canada to manage the economy so it serves Canadians"
+        "headline": "Reject infinite growth and redesign the economy to fit within the planet's carrying capacity.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "our economy needs to be fundamentally redesigned to allow us to better fit within the carrying capacity of our planet."
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "For too long we have been chasing infinite growth that is both impossible and certain to not benefit the average Canadian."
+          }
         ]
       }
     ]
@@ -238,32 +448,66 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Implement real rent control that stops rent-gouging",
-          "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes",
-          "End renovictions and fixed-term lease tricks used to force people out",
-          "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants"
+        "headline": "Legislate rent control, ban algorithmic rent-fixing, end renovictions, and cut federal support for abusive landlords.",
+        "statements": [
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Real rent control that stops rent-gouging."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "End renovictions and fixed-term lease tricks used to force people out."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "End federal subsidies, tax breaks, and CMHC backing for any landlord that renovicts, price-gouges, or abuses tenants."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Focus on income security, housing, and social inclusion as core priorities of the national poverty elimination strategy"
+        "headline": "Tackle poverty by focusing on income security, housing, and social inclusion.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "A focus on the core priorities of income security, housing and social inclusion"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Introduce a national cap on rent increases to end outrageous rent hikes",
-          "Enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing",
-          "Tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners"
+        "headline": "Cap rent increases nationally, enshrine anti-renoviction protections, and tax corporate landlords and investment properties.",
+        "statements": [
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "A national cap on rent increases to give power back to renters and make life more affordable by putting an end to outrageous rent hikes."
+          },
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "We will enshrine new protections against renovictions and displacement into law, ensure access to legal services, and support tenant organizing so renters can defend their rights."
+          },
+          {
+            "source": "lewis-ideas-housing.txt.json",
+            "quote": "It's time to tax big corporate landlords and fairly tax investment properties that are driving up costs for renters and homeowners."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Stop profiteering and end corporate control of housing",
-          "Provide security for renters and hope for buyers"
+        "headline": "End corporate profiteering in housing.",
+        "statements": [
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "Stop Profiteering: End Corporate Control of Housing"
+          },
+          {
+            "source": "mcpherson-housing.txt.json",
+            "quote": "Make It Fair: Security for Renters, Hope for Buyers"
+          }
         ]
       }
     ]
@@ -276,36 +520,82 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Bring back one-step union certification and crack down on union-busting tactics",
-          "Protect the right to strike by repealing section 107",
-          "Deliver fair pay for government contract workers and implement sectoral bargaining",
-          "Require worker seats on corporate boards"
+        "headline": "Simplify union certification, protect right to strike, introduce sectoral bargaining, and put workers on corporate boards.",
+        "statements": [
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "bringing back one-step union certification and crack down on union-busting tactics."
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "Protect the Right to Strike – by repealing section 107."
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "Deliver Bigger Paycheques – with Fair pay for government contract and sectoral bargaining."
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "Worker Representation on Corporate Boards – by requiring worker seats on corporate boards."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Implement a federal minimum wage of at least $20 per hour, indexed to inflation",
-          "Ban scab labour in all disputes under federal jurisdiction",
-          "Support workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work",
-          "Require employers to ensure worker safety is not compromised and limit job loss"
+        "headline": "Set minimum wage to $20/hr, indexed to inflation. Ban scab labour, strengthen union rights, and protect worker safety.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Implementing a federal minimum wage of at least $20 per hour and indexed to inflation"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "banning scab labour in all disputes under federal jurisdiction."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Supporting workers in forming and joining unions for collective bargaining, better wages, benefits and a voice at work."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "requiring employers to ensure worker safety is not compromised and limit job loss."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace",
-          "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate",
-          "Defend the right to strike and make it easier for workers to form a union",
-          "Enact a bill of rights for gig workers"
+        "headline": "Give workers the right of first refusal to buy their workplaces, create a worker ownership fund, and protect gig workers.",
+        "statements": [
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Pass Right of First Refusal legislation to give workers the first chance to purchase their workplace."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Create a National Worker Ownership Fund to help employees buy out businesses when owners retire, sell, or relocate."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Defend the right to strike and make it easier for workers to form a union."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "A bill of rights for gig workers."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Table legislation to protect workers' fundamental right to be represented by a union that is democratic and independent",
-          "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach"
+        "headline": "Protect workers' right to democratic, independent union representation and integrate labour into local organizing.",
+        "statements": [
+          {
+            "source": "mcpherson-updates.txt.json",
+            "quote": "tabled legislation to protect workers' fundamental right to be represented by a union that is democratic and independent"
+          },
+          {
+            "source": "mcpherson-internal_democracy.txt.json",
+            "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach."
+          }
         ]
       }
     ]
@@ -318,34 +608,74 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Require every corporation that takes public money to protect Canadian jobs and treat workers with respect",
-          "No more subsidies for CEOs who pocket bonuses while laying off staff, and no more blank cheques to the ruling class"
+        "headline": "Attach conditions to corporate subsidies requiring job protection and fair treatment of workers.",
+        "statements": [
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "Every public dollar will come with strings attached. If a corporation takes public money, it must protect Canadian jobs and treat workers with respect."
+          },
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "No more subsidies for CEOs who pocket bonuses while laying off staff. No more blank cheques to the ruling class."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Re-establish a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post",
-          "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada",
-          "Halt public private partnerships (PPPs), which are wasteful and inefficient models for delivering public services",
-          "Create a publicly owned telecommunications Crown corporation with the mandate to increase access to internet and cell phone service at affordable prices"
+        "headline": "Create public options in banking, telecom, and pharmaceuticals, and end public-private partnerships.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Re-establishing a publicly owned and operated basic banking service accessible to all Canadians under the purview of Canada Post."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Halting public private partnerships (PPP) which are wasteful and inefficient models for delivering public services."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "The creation of a publicly owned telecommunications crown corporation with the mandate to increase access to internet and cell phone service at affordable prices"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Create a low-cost public alternative to the big grocery chains using a high-volume, warehouse-style model that could cut grocery costs by as much as 30–40%",
-          "Introduce a range of public options to lower telecom prices, including a network of public telecom service providers inspired by Saskatchewan's publicly-owned SaskTel",
-          "Introduce postal banking to break the payday lenders' monopoly, keep more money in the local economy, and protect the most vulnerable",
-          "Establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains"
+        "headline": "Launch public alternatives in groceries, telecom, banking, and pharmaceuticals to break corporate oligopolies.",
+        "statements": [
+          {
+            "source": "lewis-ideas-public-options.txt.json",
+            "quote": "A low-cost public alternative to the big grocery chains. By using a high volume, warehouse style model with subsidized rent and utilities, and backed up by networked local and regional food hubs to bring in local foods, grocery costs could be cut by as much as 30-40%."
+          },
+          {
+            "source": "lewis-ideas-public-options.txt.json",
+            "quote": "A range of public options to lower telecom prices across the country, including a network of public telecom service providers —inspired by the success of Saskatchewan's publicly-owned SaskTel"
+          },
+          {
+            "source": "lewis-ideas-public-options.txt.json",
+            "quote": "Postal banking breaks the payday lenders' monopoly, keeps more money in the local economy and protects the most vulnerable."
+          },
+          {
+            "source": "lewis-ideas-public-options.txt.json",
+            "quote": "We will establish Connaught 2.0 to rebuild vaccine production capacity while reducing reliance on multinational pharma and foreign supply chains"
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Focus on small-scale, sustainable, community-led projects that meet the needs of communities",
-          "Connect rural Canadians with the services in their communities through non-profit rideshare programs"
+        "headline": "Focus on small-scale, community-led projects and non-profit rural rideshare programs rather than large state enterprises.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "We need to focus on small-scale, sustainable, community-led projects that meet the needs of communities."
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "connect rural Canadians with the services in their communities through non-profit rideshare programs"
+          }
         ]
       }
     ]
@@ -358,33 +688,70 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Change the Bank of Canada's mandate so its job is not just to protect investors from inflation but to make sure everyone who wants to work can find a good job"
+        "headline": "Make the Bank of Canada prioritize full employment alongside inflation.",
+        "statements": [
+          {
+            "source": "ashton-robs-good-jobs-promise.txt.json",
+            "quote": "The Bank of Canada's job won't just be to protect investors from inflation. Its job will be to make sure everyone who wants to work can find a good job"
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Implement a marginal tax rate of 80% on annual personal income over $1,000,000",
-          "Apply a 1% annual ultra-wealth tax to fortunes over $20 million",
-          "Restore the corporate tax rate to 18%",
-          "Establish a Pandemic and Disaster Excess Profit Tax of at least double the tax rate, applied to increased corporate profits during times of crisis"
+        "headline": "Tax $1m+ incomes at 80%, apply an ultra-wealth tax to over $20m, restore the corporate rate to 18%, and impose crisis profit taxes.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Implementing a marginal tax rate of 80% to annual personal income over $1,000,000."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Applying a 1% annual ultra-wealth tax to fortunes over $20 million."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Restoring the corporate tax rate to 18%."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing a Pandemic and Disaster Excess Profit Tax of at least double the tax rate to be applied to increased corporate profits during times of crisis."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Implement a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year",
-          "Treat capital gains the same as employment income",
-          "Implement a tax on inheritance of wealth over $5 million",
-          "Impose a tax on excess corporate profits and crack down on tax havens that are starving essential public services of much-needed funds"
+        "headline": "Implement a 1–3% wealth tax on the richest, tax capital gains as income, add an inheritance tax, and crack down on tax havens.",
+        "statements": [
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "With a wealth tax of 1% on the top 1%, rising to 3% on the largest fortunes, which could generate $40 billion a year."
+          },
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "Treat capital gains the same as employment income."
+          },
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "implementing a tax on inheritance of wealth over $5 million."
+          },
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "A tax on excess corporate profits, a crackdown on tax havens that are starving our essential public services of much-needed funds"
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Implement a progressive wealth tax",
-          "Close tax loopholes that elites use to avoid paying what they owe"
+        "headline": "Implement a progressive wealth tax and close the loopholes that let elites avoid paying their share.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "implementing a progressive wealth tax and closing tax loopholes that elites use to avoid paying what they owe."
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "closing tax loopholes that elites use to avoid paying what they owe."
+          }
         ]
       }
     ]
@@ -397,31 +764,62 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Rescind tax breaks and subsidies for fossil fuel industries, while protecting workers, communities and the surrounding environment",
-          "Discourage bulk exports of unprocessed natural resources and fossil fuels and support responsible upgrading, refining and petrochemical manufacturing in Canada"
+        "headline": "End fossil fuel subsidies while supporting affected workers, and discourage bulk exports of unprocessed resources.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Rescinding tax breaks and subsidies for fossil fuel industries, while protecting workers, communities and the surrounding environment."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Discouraging bulk exports of our unprocessed natural resources and fossil fuels and providing, responsible upgrading, refining and petrochemical manufacturing in Canada"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "No federal approvals for new pipelines, offshore oil projects, or liquified natural gas terminals",
-          "Institute a windfall profits tax to help finance the energy transition and sustainable jobs",
-          "End fossil fuel subsidies",
-          "Canada cannot keep increasing fossil fuel production; government dependence on fossil fuel revenues is itself an addiction"
+        "headline": "Block all new pipelines, offshore oil, and LNG terminals, impose a windfall profits tax, and end fossil fuel subsidies.",
+        "statements": [
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "No federal approvals for new pipelines, offshore oil projects or liquified natural gas terminals."
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "institute a windfall profits tax to help finance the energy transition and sustainable jobs."
+          },
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "End fossil fuel subsidies and keep costly consultants out of the public service."
+          },
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "We cannot keep increasing fossil fuel production in this country. It is as much an addiction to the revenues from fossil fuels from provincial and federal governments as it is an addiction to the substance itself."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "End subsidies to polluters",
-          "Commit to a green future and end profiting from the climate crisis"
+        "headline": "End subsidies to polluters and commit to ending profits from the climate crisis.",
+        "statements": [
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "By ending subsidies to polluters, investing in green infrastructure, supporting workers"
+          },
+          {
+            "source": "mcpherson-environment.txt.json",
+            "quote": "Commit to a Green Future and End Profiting from the Climate Crisis"
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "His approach prioritizes renewable energy over resource depletion"
+        "headline": "Prioritize renewable energy over continued resource depletion.",
+        "statements": [
+          {
+            "source": "mcquail-about-tony.txt.json",
+            "quote": "prioritizes cooperation over division, renewable energy over resource depletion"
+          }
         ]
       }
     ]
@@ -434,31 +832,62 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
-          "Eliminate profit from long-term care and build more publicly owned and operated long-term care homes",
-          "Fight the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act"
+        "headline": "Expand public healthcare to all medically necessary services. End for-profit care and fight privatization.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Eliminating profit from long-term care. Building more publicly owned and operated long-term care homes."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Fighting the privatization of public health care services, including through the use of existing mechanisms within the Canada Health Act."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
-          "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act",
-          "Ensure access to primary health care teams in every community",
-          "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services"
+        "headline": "Bring pharmacare, dental, vision, hearing, and mental health into the public system, end for-profit long-term care, and expand harm reduction.",
+        "statements": [
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Remove profit-making from the sector and bring long-term care into the public and non-profit system, regulating it under the Canada Health Act."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Ensure access to primary health care teams in every community."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Advanced legislation to defend public health care"
+        "headline": "Defend public healthcare through legislation.",
+        "statements": [
+          {
+            "source": "mcpherson-home.txt.json",
+            "quote": "advanced legislation to ... defend public health care"
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Expand universal healthcare system to include dental care, pharmacare, and mental health"
+        "headline": "Expand universal healthcare to include dental, pharmacare, and mental health.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "We need to expand our universal healthcare system to include dental care, pharmacare, and mental health."
+          }
         ]
       }
     ]
@@ -471,32 +900,66 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Acknowledge that the NDP wasn't showing up in the way people needed, and commit to owning the criticisms that will come",
-          "Raise the question of why the NDP couldn't make a deal with the Greens similar to the deal made with the Liberals",
-          "Name First Nations, Metis, Inuit, seniors, veterans, the 2SLGBTQIA community, and people of invisible and visible disabilities as communities the NDP should serve"
+        "headline": "Own past shortcomings, explore cooperation with the Greens, and recommit to serving marginalized communities.",
+        "statements": [
+          {
+            "source": "johnston-home.txt.json",
+            "quote": "We weren't showing up in the way that they needed us to, and so we need to return, own the criticisms that are going to come at us"
+          },
+          {
+            "source": "johnston-home.txt.json",
+            "quote": "if we can make a deal like that with liberals, what's stopping us from making a deal like that with the greens?"
+          },
+          {
+            "source": "johnston-home.txt.json",
+            "quote": "Our First Nations, our Metis, our Inuit, our seniors population, our veterans, our 2SLGBTQIA community, our people of invisible and visible disabilities"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Go back to the party base with humility and focus on re-democratising the party",
-          "Questions whether Canada really wants to become a two-party system like the US"
+        "headline": "Go back to the base with humility and re-democratize the party to prevent a US-style two-party system.",
+        "statements": [
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "We're going back to our base with our humility, and we're going to focus on re-democratizing the party."
+          },
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "Do we really want to be a two-party system like the U.S.?"
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Shift power and resources to local organizers, engage members as leaders, and turn every riding association into a community of organizing",
-          "Bring workplace leaders, union stewards, and labour councils into local organizing to strengthen roots and reach",
-          "Adopt a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy"
+        "headline": "Shift power to local organizers and members, embed labour in local organizing, and adopt transparent, team-based politics.",
+        "statements": [
+          {
+            "source": "mcpherson-internal_democracy.txt.json",
+            "quote": "shifting power and resources to local organizers, engaging members as leaders, and turning every riding association into a community of organizing"
+          },
+          {
+            "source": "mcpherson-internal_democracy.txt.json",
+            "quote": "When we bring workplace leaders, union stewards, and labour councils into local organizing, we strengthen our roots and our reach."
+          },
+          {
+            "source": "mcpherson-internal_democracy.txt.json",
+            "quote": "a new way of doing politics that is transparent, inclusive, and based on teamwork instead of hierarchy."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "His Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse",
-          "Strategically cooperate with the Greens, the Bloc, and whoever else will help build a more fair, regenerative and representative society"
+        "headline": "Unite progressive forces through a Green Progressive Movement and cooperate strategically with other parties.",
+        "statements": [
+          {
+            "source": "mcquail-about-tony.txt.json",
+            "quote": "Green Progressive Movement calls for uniting progressive forces to address the root causes of inequality and environmental collapse."
+          },
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "strategically cooperate with the Greens, the Bloc, and whoever else will help us build a more fair, regenerative and representative society."
+          }
         ]
       }
     ]
@@ -509,26 +972,56 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Repeal and replace the Temporary Foreign Workers Program with a fair program built from the ground up to protect all workers, their status and their labour",
-          "Migrant workers will have a clean path to permanency, open work permits, and can join unions and organize without fear",
-          "When everyone doing the job earns the same fair wage, no one can be used to drag paycheques down",
-          "Employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legitimate"
+        "headline": "Replace the Temporary Foreign Workers Program. Promote open work permits, paths to permanency, equal pay, and union oversight.",
+        "statements": [
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "Repeal and Replace the Temporary Foreign Workers Program – with a fair program, built from the ground up to protect all workers, their status and their labour."
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "migrant workers will have clean path to permanency, open work permits, they can join unions and organize without fear"
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "when everyone doing the job earns the same fair wage, no one can be used to drag paycheques down."
+          },
+          {
+            "source": "ashton-worker-power-plan.txt.json",
+            "quote": "employers must prove they can't find qualified Canadian workers, with unions checking to make sure it's legit."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Build a Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs",
-          "Implement a regularization program with a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated"
+        "headline": "Prioritize permanent immigration over temporary worker programs and regularize non-status workers with a deportation moratorium.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "A Canadian immigration system that prioritizes nation building and access to permanent immigration over temporary worker programs."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Implementing a regularization program that would allow for a moratorium on deportations of non-status workers and their families until their individual cases are adjudicated"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Eliminate exploitative work permit restrictions",
-          "Build a single-tier immigration system based on permanent resident status for all and equal rights",
-          "Be super welcoming to progressive people who want to flee American fascism and come to Canada"
+        "headline": "End exploitative work permits and build a single-tier permanent resident immigration system with equal rights for all.",
+        "statements": [
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Eliminate exploitative work permit restrictions."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Build a single-tier immigration system based on permanent resident status for all and equal rights."
+          },
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
+          }
         ]
       }
     ]
@@ -541,24 +1034,48 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "States that certain actions are dangerous, direct, and need a serious response",
-          "Use Canadian steel, cement, lumber, and manufactured products"
+        "headline": "Respond seriously to US threats and prioritize Canadian-made materials in public projects.",
+        "statements": [
+          {
+            "source": "ashton-news.txt.json",
+            "quote": "These kinds of actions are dangerous, direct, and need serious response."
+          },
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Use Canadian steel, cement, lumber, and manufactured products."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Establish 'Buy Canadian' procurement policies and foster Canadian ownership and control of major sectors",
-          "Subject all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process"
+        "headline": "Establish Buy Canadian procurement and require Parliamentary ratification of all trade agreements and treaties.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing \"Buy Canadian\" procurement policies and fostering Canadian ownership and control of our major sectors."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Subjecting all proposed international trade agreements and international treaties to a Parliamentary vote and ratification through the legislative process."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Push back against Trump's tariffs with a tax on oil and gas exports to the US",
-          "Promote renewable energy exports between provinces and reduce economic dependence on the US",
-          "No more blank cheques for corporations that take public money and move production south of the border or overseas"
+        "headline": "Counter US tariffs with an oil and gas export tax, promote interprovincial renewable energy trade, and end corporate blank cheques.",
+        "statements": [
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "An Avi-led NDP will push back against Trump's tariffs with a tax on oil and gas exports to the US"
+          },
+          {
+            "source": "lewis-ideas-green-new-deal.txt.json",
+            "quote": "promoting renewable energy exports between provinces and reducing our economic dependence on the US"
+          },
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "No more blank cheques for corporations that take our money and move production south of the border or overseas."
+          }
         ]
       }
     ]
@@ -571,22 +1088,40 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Expand the public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care",
-          "Reestablish and maintain a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis"
+        "headline": "Expand public healthcare to include dental and establish a public pharma manufacturer.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Expanding our public healthcare system to include all medically necessary healthcare services, including dental, mental health, pharmaceutical, auditory and vision care."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Reestablishing and maintaining a Crown Corporation to manufacture vaccines, pharmaceuticals and medical devices in Canada and for Canada, which will sell or license its products on a cost-recovery basis."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system",
-          "End the long waitlists and expand $10-a-day childcare in communities large and small"
+        "headline": "Bring pharmacare, dental, and other essential care into the universal public system and expand $10-a-day childcare.",
+        "statements": [
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Introduce truly universal healthcare, bringing pharmacare, dental, vision, hearing, and mental health care under the public system."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "we need thousands more early childhood educators, to end the long waitlists and expand $10-a-day childcare in communities large and small."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Expand universal healthcare system to include dental care, pharmacare, and mental health"
+        "headline": "Expand the universal healthcare system to include dental care, pharmacare, and mental health.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "We need to expand our universal healthcare system to include dental care, pharmacare, and mental health."
+          }
         ]
       }
     ]
@@ -599,23 +1134,44 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Make peace building the top military priority and affirm that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies",
-          "Stop the militarisation of development aid",
-          "Stand against nuclear arms build-up and reject any ballistic missile defence program",
-          "Subject any proposed military intervention to a Parliamentary vote"
+        "headline": "Prioritize peacekeeping, stop militarizing aid, reject nuclear build-up, and require Parliamentary votes on military action.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Peace building will be the top military priority of a New Democrat government. Affirming that the primary purpose of the Canadian Forces is peace-keeping, defence and support during emergencies."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Stopping the militarisation of development aid."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Standing against nuclear arms build-up and rejecting any ballistic missile defence program."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Subjecting any proposed military intervention to a Parliamentary vote."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Opposes driving up military spending while slashing public spending and tax revenue"
+        "headline": "Opposes increasing military spending while cutting public services and tax revenue.",
+        "statements": [
+          {
+            "source": "lewis-ideas-tax-policy.txt.json",
+            "quote": "the dangerous and divisive fiscal crisis PM Carney is creating by driving up military spending while slashing public spending and tax revenue."
+          }
         ]
       },
       {
         "candidateId": "mcquail",
-        "summary": [
-          "Do not buy tanks and bombs as Carney is doing; invest instead in the real needs of Canadians"
+        "headline": "Redirect military spending away from tanks and bombs toward the real needs of Canadians.",
+        "statements": [
+          {
+            "source": "mcquail-four-rs.txt.json",
+            "quote": "we can't buy tanks and bombs like Carney is doing, we need to invest in the real needs of Canadians."
+          }
         ]
       }
     ]
@@ -628,24 +1184,48 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "ashton",
-        "summary": [
-          "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes"
+        "headline": "Ban algorithmic rent-fixing tools that landlords use to coordinate rent hikes.",
+        "statements": [
+          {
+            "source": "ashton-housing.txt.json",
+            "quote": "Ban rent-fixing algorithms and other AI tools landlords use to coordinate rent hikes."
+          }
         ]
       },
       {
         "candidateId": "johnston",
-        "summary": [
-          "Hold employers accountable for the use of AI and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces",
-          "Prioritise people and planet over Artificial Intelligence (AI)"
+        "headline": "Hold employers accountable for AI use in the workplace.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Strong policies that hold employers accountable for the use of Artificial Intelligence (AI) and algorithmic management tools, ensuring that workers and unions are engaged before and during the potential implementation of AI in their workplaces"
+          },
+          {
+            "source": "johnston-platform.txt.json",
+            "quote": "People & Planet First Over Artificial Intelligence (AI)"
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Pause the expansion of AI data centres in Canada to protect clean water and preserve energy for human health and wellbeing first",
-          "Ensure transparency and consent for the use of AI in the workplace",
-          "When generative AI puts entry-level jobs at risk, push back with a humans-first AI policy",
-          "Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services"
+        "headline": "Pause AI data centre expansion, ensure workplace AI transparency, adopt a humans-first policy, and guarantee access to real people in federal services.",
+        "statements": [
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Pause the expansion of AI data centres in Canada to protect our clean water and preserve our energy for human health and wellbeing first."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Ensure transparency and consent for the use of AI in the workplace."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "when generative AI puts entry level jobs at risk, we'll push back with a humans-first AI policy."
+          },
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Provide a public-service \"human guarantee\" so that you will always be able to talk to a real person when accessing federal services."
+          }
         ]
       }
     ]
@@ -658,18 +1238,38 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Suspend the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld",
-          "End all trade and economic cooperation with illegal settlements in Israel-Palestine",
-          "Refer to the deaths as part of 'this genocide' and acknowledge those continuing to live under occupation",
-          "Prohibit the sale of arms to a country unless there is no risk of those arms being used to commit violations of human rights"
+        "headline": "Suspend arms trade with Israel, end settlement cooperation, name the genocide, and restrict arms sales more generally.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Suspending the bilateral trade of all arms and related materials with the State of Israel until Palestinian rights are upheld."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Ending all trade and economic cooperation with illegal settlements in Israel-Palestine"
+          },
+          {
+            "source": "johnston-updates.txt.json",
+            "quote": "we remember those killed in this genocide and those who continue to live under occupation."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Prohibiting the sale of arms to a country unless there is no risk of those arms being used to commit violations of human rights."
+          }
         ]
       },
       {
         "candidateId": "mcpherson",
-        "summary": [
-          "Speak out against the genocide taking place in Gaza",
-          "Honour the Palestinian-Canadian community and Palestinian people around the world"
+        "headline": "Speak out against the genocide in Gaza and honour Palestinian communities worldwide.",
+        "statements": [
+          {
+            "source": "mcpherson-updates.txt.json",
+            "quote": "speaking out against the genocide that is taking place in Gaza"
+          },
+          {
+            "source": "mcpherson-updates.txt.json",
+            "quote": "I honour the Palestinian-Canadian community and Palestinian people around the world."
+          }
         ]
       }
     ]
@@ -682,16 +1282,30 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Adopt a harm reduction approach to substance abuse and permit the use of marijuana for medicinal purposes",
-          "Decriminalize marijuana possession with the goal of removing its production and distribution from the control of organized crime",
-          "Make mental health and substance use healthcare services available to everyone in Canada through the universal, public healthcare system"
+        "headline": "Adopt harm reduction, decriminalize marijuana, and integrate mental health and substance use care into the public system.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Adopting a harm reduction approach to substance abuse and permitting the use of marijuana for medicinal purposes."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Decriminalizing marijuana possession with the goal of removing its production and distribution from the control of organized crime."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Making mental health and substance use healthcare services available to everyone in Canada through our universal, public healthcare system."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services"
+        "headline": "Guarantee and expand access to life-saving harm reduction services to address the toxic drug crisis.",
+        "statements": [
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Address the toxic drug crisis by guaranteeing and expanding access to life-saving harm reduction services."
+          }
         ]
       }
     ]
@@ -704,17 +1318,34 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Set an annual immigration level of 1% of the population to meet workforce needs and family reunification requests",
-          "Promote the reunification of families as the main priority of Canadian immigration policy",
-          "Eliminate application and landing fees"
+        "headline": "Set immigration at 1% of population, prioritize family reunification, eliminate application fees.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "An annual immigration level of 1% of the population to meet workforce needs and family reunification requests."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Promoting the reunification of families as the main priority of the Canadian immigration policy"
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Eliminating application and landing fees."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Build a single-tier immigration system based on permanent resident status for all and equal rights",
-          "Be super welcoming to progressive people who want to flee American fascism and come to Canada"
+        "headline": "Build a single-tier permanent resident system and welcome progressive Americans fleeing fascism.",
+        "statements": [
+          {
+            "source": "lewis-ideas-dignified-work.txt.json",
+            "quote": "Build a single-tier immigration system based on permanent resident status for all and equal rights."
+          },
+          {
+            "source": "lewis-news.txt.json",
+            "quote": "When a lot of progressive people want to flee American fascism and come here, we should be super welcoming to them"
+          }
         ]
       }
     ]
@@ -727,17 +1358,34 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Establish a law to protect childcare by enshrining it in legislation, through a Canadian Early Childhood Learning and Care Act — to be a cornerstone of Canada, like the Canada Health Act",
-          "Ensure federal funding provides high-quality, accessible, affordable, non-profit universal services"
+        "headline": "Enshrine childcare in law and ensure universal, affordable, non-profit services.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Establishing a law which will protect childcare by enshrining it in legislation, with a Canadian Early Childhood Learning and Care Act – to be a cornerstone of Canada, like the Canada Health Act."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Ensuring federal funding provides high-quality, accessible, affordable, non-profit universal services."
+          }
         ]
       },
       {
         "candidateId": "lewis",
-        "summary": [
-          "Double the number of high-quality childcare spaces in the public and non-profit sectors",
-          "Rapidly expand the number of people working as nurses, personal support workers, in childcare, and other essential carework roles by streamlining foreign credential recognition, increasing wages and benefits, and making post-secondary education tuition-free",
-          "Improve access to culturally-appropriate childcare"
+        "headline": "Double public childcare spaces, expand the care workforce through tuition-free education, and improve culturally-appropriate care.",
+        "statements": [
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Double the number of high-quality spaces in the public and non-profit sectors."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Rapidly expand the number of people in Canada working as nurses, personal support workers, in childcare and other essential carework roles by streamlining recognition of foreign credentials, increasing wages and benefits, and making post-secondary education tuition-free."
+          },
+          {
+            "source": "lewis-ideas-health-and-care-economy.txt.json",
+            "quote": "Improve access to culturally-appropriate childcare."
+          }
         ]
       }
     ]
@@ -750,10 +1398,20 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "End racial profiling and cancel measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens",
-          "Prohibit any reinstatement of the death penalty",
-          "Stop the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns"
+        "headline": "End racial profiling, prohibit reinstatement of the death penalty, and stop illegal firearms smuggling.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Ending racial profiling and cancelling measures such as the Anti-Terrorism Act, which arbitrarily restrict the freedom of Canadian citizens."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Prohibiting any reinstatement of the death penalty."
+          },
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Stopping the smuggling of illegal firearms and enable all municipalities, provinces, and territories to implement a ban on handguns."
+          }
         ]
       }
     ]
@@ -766,8 +1424,12 @@ export const issues: Issue[] = [
     "bundles": [
       {
         "candidateId": "johnston",
-        "summary": [
-          "Affirm asymmetrical federalism, recognize Quebec's need for appropriate tools to meet its unique challenges, and recognize that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction"
+        "headline": "Affirm asymmetrical federalism and recognize Quebec's right to opt out of federal programs with compensation.",
+        "statements": [
+          {
+            "source": "johnston-2024-04-11_Policy-EN-2023-V2.pdf.json",
+            "quote": "Affirming asymmetrical federalism, recognizing Quebec's need for appropriate tools to meet its unique challenges. Recognizing that Quebec can withdraw, with compensation, from federal programs that fall within its jurisdiction."
+          }
         ]
       }
     ]

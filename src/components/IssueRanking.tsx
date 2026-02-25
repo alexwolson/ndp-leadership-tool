@@ -13,7 +13,7 @@ function shuffle<T>(arr: T[]): T[] {
   const a = [...arr]
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
-    ;[a[i], a[j]] = [a[j], a[i]]
+      ;[a[i], a[j]] = [a[j], a[i]]
   }
   return a
 }
@@ -84,18 +84,18 @@ export default function IssueRanking() {
   }
 
   return (
-    <div className="min-h-screen bg-orange-50 flex flex-col">
+    <div className="min-h-screen bg-canvas flex flex-col">
       {/* Progress bar */}
-      <div className="bg-white border-b border-gray-200 px-6 py-4">
+      <div className="bg-surface border-b border-stroke px-6 py-4">
         <div className="max-w-2xl mx-auto flex items-center justify-between mb-2">
-          <span className="text-sm text-gray-500">
+          <span className="text-sm text-muted">
             Issue {currentIndex + 1} of {issues.length}
           </span>
-          <span className="text-sm text-gray-500">Leadership Compass</span>
+          <span className="text-sm text-muted">Leadership Compass</span>
         </div>
-        <div className="max-w-2xl mx-auto bg-gray-200 rounded-full h-2">
+        <div className="max-w-2xl mx-auto bg-stroke rounded-full h-2">
           <div
-            className="bg-orange-600 h-2 rounded-full transition-all"
+            className="bg-ember h-2 rounded-full transition-all"
             style={{ width: `${((currentIndex + 1) / issues.length) * 100}%` }}
           />
         </div>
@@ -104,11 +104,10 @@ export default function IssueRanking() {
       <main className="flex-1 px-6 py-8">
         <div className="max-w-2xl mx-auto">
           {/* Problem heading */}
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">{issue.problem}</h2>
-
+          <h2 className="font-serif text-2xl font-bold text-prose mb-2">{issue.problem}</h2>
 
           {/* Instruction */}
-          <p className="text-sm text-gray-500 mb-4">
+          <p className="text-sm text-muted mb-4">
             Tap the approaches you find most compelling, in order of preference. Tap again to deselect.
           </p>
 
@@ -125,45 +124,43 @@ export default function IssueRanking() {
                   tabIndex={0}
                   onClick={() => toggleCard(bundle.candidateId)}
                   onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleCard(bundle.candidateId) } }}
-                  className={`w-full text-left p-4 rounded-xl border-2 transition-colors cursor-pointer ${
-                    isRanked
-                      ? 'border-orange-400 bg-orange-50'
-                      : 'border-gray-200 bg-white hover:border-gray-300'
-                  }`}
+                  className={`w-full text-left p-4 rounded-xl border-2 transition-colors cursor-pointer ${isRanked
+                    ? 'border-ember bg-ember-soft'
+                    : 'border-stroke bg-surface hover:border-muted'
+                    }`}
                 >
                   <div className="flex items-start gap-3">
                     {/* Rank badge */}
                     <div
-                      className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold transition-colors ${
-                        isRanked
-                          ? 'bg-orange-500 text-white'
-                          : 'bg-gray-100 text-gray-400'
-                      }`}
+                      className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-bold transition-colors ${isRanked
+                        ? 'bg-ember text-white'
+                        : 'bg-stroke text-muted'
+                        }`}
                     >
                       {isRanked ? rankIndex + 1 : '·'}
                     </div>
 
-                    {/* Summary bullets */}
-                    <ul className="flex-1 space-y-1">
-                      {(expandedCards.has(bundle.candidateId)
-                        ? bundle.summary
-                        : bundle.summary.slice(0, 1)
-                      ).map((point: string, i: number) => (
-                        <li key={i} className="text-sm text-gray-700 leading-snug">
-                          {point}
-                        </li>
-                      ))}
-                      {bundle.summary.length > 1 && (
-                        <li>
-                          <button
-                            onClick={e => toggleExpand(e, bundle.candidateId)}
-                            className="text-xs text-orange-600 hover:underline mt-1"
-                          >
-                            {expandedCards.has(bundle.candidateId) ? 'show less ↑' : 'show more ↓'}
-                          </button>
-                        </li>
+                    {/* Headline + expandable statements */}
+                    <div className="flex-1">
+                      <p className="text-sm text-prose leading-snug">{bundle.headline}</p>
+                      {bundle.statements.length > 0 && (
+                        <button
+                          onClick={e => toggleExpand(e, bundle.candidateId)}
+                          className="text-xs text-ember hover:underline mt-1"
+                        >
+                          {expandedCards.has(bundle.candidateId) ? 'hide quotes ↑' : 'show quotes ↓'}
+                        </button>
                       )}
-                    </ul>
+                      {expandedCards.has(bundle.candidateId) && (
+                        <ul className="mt-1 space-y-1">
+                          {bundle.statements.map((s, i) => (
+                            <li key={i} className="text-xs text-muted leading-snug italic">
+                              "{s.quote}"
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
                   </div>
                 </div>
               )
@@ -175,7 +172,7 @@ export default function IssueRanking() {
             {currentIndex > 0 && (
               <button
                 onClick={() => setCurrentIndex(i => i - 1)}
-                className="px-6 py-3 rounded-xl border border-gray-200 text-gray-600 hover:border-gray-400 transition-colors"
+                className="px-6 py-3 rounded-xl border border-stroke text-muted hover:border-muted transition-colors"
               >
                 ← Back
               </button>
@@ -183,7 +180,7 @@ export default function IssueRanking() {
             <button
               onClick={proceed}
               disabled={!canProceed}
-              className="flex-1 bg-orange-600 hover:bg-orange-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-semibold py-3 rounded-xl transition-colors"
+              className="flex-1 bg-ember hover:bg-ember-deep disabled:opacity-40 disabled:cursor-not-allowed text-white font-semibold py-3 rounded-xl transition-colors"
             >
               {canProceed
                 ? isLast
